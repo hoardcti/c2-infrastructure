@@ -331,11 +331,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-15T11:15:36Z",
-            "last_error": {
-                "occurred_at": "2026-11-21T09:35:30Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-11-29T08:37:02Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T11:15:36Z",
@@ -385,16 +381,84 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-11-29T08:37:02Z",
+                    "last_observed": "2026-11-29T08:37:02Z",
+                    "data": {
+                        "org": "1337 Services GmbH",
+                        "isp": "services-1337-gmbh 1337 Services GmbH",
+                        "asn": "AS210558",
+                        "os": "Windows Server 2022 (build 10.0.20348)",
+                        "country_code": "US",
+                        "hostnames": [
+                            "193.26.115.35.powered.by.rdp.sh"
+                        ],
+                        "domains": [
+                            "rdp.sh"
+                        ],
+                        "tags": [
+                            "c2",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.20348",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "14d14d16d14d14d08c14d14d14d14dfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "31732033f477edf15dfaf2265dfaf7dd2c1baca8d7268d23b26a71a0bc5a3b58",
+                                "certificate_subject": "enchanting-dew",
+                                "certificate_issuer": "enchanting-dew"
+                            },
+                            {
+                                "port": 5357,
+                                "transport": "tcp",
+                                "http_title": "Service Unavailable"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            },
+                            {
+                                "port": 50050,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike C2",
+                                "tags": [
+                                    "c2",
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+                                "certificate_sha256": "62abf9a87d4432dc211be249239d747d43c3d39749b2bef6480f7433a4332ec4",
+                                "certificate_subject": "Major Cobalt Strike",
+                                "certificate_organisation": "cobaltstrike",
+                                "certificate_issuer": "Major Cobalt Strike"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-11-28T01:20:38Z",
+            "last_checked": "2026-11-29T08:27:18Z",
             "observations": [
                 {
                     "key": "193.26.115.0/24",
                     "first_observed": "2026-10-15T11:06:59Z",
-                    "last_observed": "2026-11-28T01:20:38Z",
+                    "last_observed": "2026-11-29T08:27:18Z",
                     "data": {
                         "cidr": "193.26.115.0/24",
                         "sblid": "SBL687501",

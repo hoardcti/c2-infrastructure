@@ -250,11 +250,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-06T15:00:26Z",
-            "last_error": {
-                "occurred_at": "2026-11-21T17:22:09Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-11-29T08:37:20Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T15:00:26Z",
@@ -283,11 +279,55 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-11-29T08:37:20Z",
+                    "last_observed": "2026-11-29T08:37:20Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": "Linux",
+                        "country_code": "CA",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.0p2 Debian 7+deb13u4",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "503 Service Temporarily Unavailable"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-11-28T01:20:38Z",
+            "last_checked": "2026-11-29T08:27:18Z",
             "observations": []
         },
         "threatfox": {

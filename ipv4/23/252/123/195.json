@@ -215,14 +215,65 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-11-21T09:34:06Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-11-29T08:35:38Z",
+            "observations": [
+                {
+                    "first_observed": "2026-11-29T08:35:38Z",
+                    "last_observed": "2026-11-29T08:35:38Z",
+                    "data": {
+                        "org": "WebNX, Inc.",
+                        "isp": "WebNX, Inc.",
+                        "asn": "AS18450",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "mptcp",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8"
+                            },
+                            {
+                                "port": 53,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "mptcp",
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "jarm": "40d40d40d00000000043d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "1543ab69dde001ff8206e6ae43b195cd8f739f5d4e629349d311ce43bde25922",
+                                "certificate_subject": "cdn",
+                                "certificate_issuer": "cdn"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
-            "last_checked": "2026-11-28T01:20:38Z",
+            "last_checked": "2026-11-29T08:27:18Z",
             "observations": []
         },
         "threatfox": {
