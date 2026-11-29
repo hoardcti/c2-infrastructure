@@ -310,11 +310,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-29T18:59:19Z",
-            "last_error": {
-                "occurred_at": "2026-11-21T01:21:39Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-11-29T00:26:38Z",
             "observations": [
                 {
                     "first_observed": "2026-10-29T18:59:19Z",
@@ -355,6 +351,147 @@
                                 "certificate_sha256": "8c1bbcce416443a17c6beff0f99bcaf7ef3acf65ceda15528f82a1bc9b48d479",
                                 "certificate_subject": "vm-m-peter-2389",
                                 "certificate_issuer": "vm-m-peter-2389"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-11-29T00:26:38Z",
+                    "last_observed": "2026-11-29T00:26:38Z",
+                    "data": {
+                        "org": "remarks: Geofeed: https://api.geofeed.space/5efe61b5-767b-44f1-9a21-23059bb32948/geofeed.csv",
+                        "isp": "VPS Dedicated LLC",
+                        "asn": "AS197769",
+                        "os": null,
+                        "country_code": "NG",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "self-signed",
+                            "starttls"
+                        ],
+                        "vulns": [
+                            "CVE-2023-51766",
+                            "CVE-2024-39929",
+                            "CVE-2025-30232",
+                            "CVE-2025-67896",
+                            "CVE-2026-40684",
+                            "CVE-2026-40685",
+                            "CVE-2026-40686",
+                            "CVE-2026-40687",
+                            "CVE-2026-45185",
+                            "CVE-2026-48840",
+                            "CVE-2026-66140",
+                            "CVE-2026-66141",
+                            "CVE-2026-94054",
+                            "CVE-2026-94055",
+                            "CVE-2026-94056",
+                            "CVE-2026-94057"
+                        ],
+                        "services": [
+                            {
+                                "port": 21,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20"
+                            },
+                            {
+                                "port": 25,
+                                "transport": "tcp",
+                                "product": "Exim smtpd",
+                                "version": "4.97",
+                                "tags": [
+                                    "self-signed",
+                                    "starttls"
+                                ],
+                                "certificate_sha256": "9b66a149acdfe2073fc4c06c54bf39ba44fccf93e89dc01c4b79d0c3f4024585",
+                                "certificate_subject": "etc",
+                                "certificate_organisation": "CompanyName",
+                                "certificate_issuer": "etc"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.6",
+                                "http_title": "FASTPANEL"
+                            },
+                            {
+                                "port": 110,
+                                "transport": "tcp",
+                                "tags": [
+                                    "self-signed",
+                                    "starttls"
+                                ],
+                                "certificate_sha256": "dc8388959fc975e492b058e37204cffc905df1547630b1a65b04050446c8b343",
+                                "certificate_subject": "vm-m-f1y84wqt",
+                                "certificate_issuer": "vm-m-f1y84wqt"
+                            },
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.6",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "http_title": "FASTPANEL",
+                                "jarm": "2ad2ad0002ad2ad00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+                                "certificate_sha256": "51d89bea299d1ad278cfcc26a20a56004e88ef53215e860cb7c1de85594815b5",
+                                "certificate_subject": "parking",
+                                "certificate_organisation": "FASTPANEL",
+                                "certificate_issuer": "parking"
+                            },
+                            {
+                                "port": 587,
+                                "transport": "tcp",
+                                "product": "Exim smtpd",
+                                "version": "4.97",
+                                "tags": [
+                                    "self-signed",
+                                    "starttls"
+                                ],
+                                "certificate_sha256": "9b66a149acdfe2073fc4c06c54bf39ba44fccf93e89dc01c4b79d0c3f4024585",
+                                "certificate_subject": "etc",
+                                "certificate_organisation": "CompanyName",
+                                "certificate_issuer": "etc"
+                            },
+                            {
+                                "port": 993,
+                                "transport": "tcp",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "0003fd00021d21d00042d43d000000e1eb348128a1eb0eda1c719dd71f6145",
+                                "certificate_sha256": "dc8388959fc975e492b058e37204cffc905df1547630b1a65b04050446c8b343",
+                                "certificate_subject": "vm-m-f1y84wqt",
+                                "certificate_issuer": "vm-m-f1y84wqt"
+                            },
+                            {
+                                "port": 995,
+                                "transport": "tcp",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "0003fd00021d21d00042d43d000000e1eb348128a1eb0eda1c719dd71f6145",
+                                "certificate_sha256": "dc8388959fc975e492b058e37204cffc905df1547630b1a65b04050446c8b343",
+                                "certificate_subject": "vm-m-f1y84wqt",
+                                "certificate_issuer": "vm-m-f1y84wqt"
+                            },
+                            {
+                                "port": 7777,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "FASTPANEL"
                             }
                         ]
                     }

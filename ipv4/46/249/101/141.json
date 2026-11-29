@@ -287,11 +287,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-16T09:01:38Z",
-            "last_error": {
-                "occurred_at": "2026-11-21T01:22:25Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-11-29T00:27:02Z",
             "observations": [
                 {
                     "first_observed": "2026-10-16T09:01:38Z",
@@ -360,6 +356,105 @@
                                 "port": 8001,
                                 "transport": "tcp",
                                 "http_title": "پنل مدیریت فروشگاه"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-11-29T00:27:02Z",
+                    "last_observed": "2026-11-29T00:27:02Z",
+                    "data": {
+                        "org": "Deployish Limited",
+                        "isp": "BitCommand LLC",
+                        "asn": "AS212552",
+                        "os": "Windows",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "jjmobile.ir"
+                        ],
+                        "domains": [
+                            "jjmobile.ir"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2020-0796",
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419",
+                            "CVE-2026-10723",
+                            "CVE-2026-10822",
+                            "CVE-2026-11331",
+                            "CVE-2026-11622",
+                            "CVE-2026-11721",
+                            "CVE-2026-12617",
+                            "CVE-2026-13204",
+                            "CVE-2026-13321",
+                            "CVE-2026-1519",
+                            "CVE-2026-3039",
+                            "CVE-2026-3592",
+                            "CVE-2026-5946",
+                            "CVE-2026-5950"
+                        ],
+                        "services": [
+                            {
+                                "port": 53,
+                                "transport": "tcp",
+                                "product": "ISC BIND",
+                                "version": "9.18.39"
+                            },
+                            {
+                                "port": 53,
+                                "transport": "udp",
+                                "product": "ISC BIND",
+                                "version": "9.18.39"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "Microsoft IIS httpd",
+                                "version": "10.0",
+                                "http_title": "IIS Windows Server"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!",
+                                "jarm": "15d3fd16d29d29d00042d43d000000fe02290512647416dcf0a400ccbc0b6b",
+                                "certificate_sha256": "264a75fc4e6f2f0d4f3d7945736b48f84e93d3b38770056f183ef2dbce70eda3",
+                                "certificate_subject": "jjmobile.ir",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            },
+                            {
+                                "port": 5986,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "http_title": "Not Found",
+                                "jarm": "2ad2ad00000000022c0000000000000daf8512f1afb4642b76b4dfdb33f354",
+                                "certificate_sha256": "09c54b3ddec7fd3d0a39e99562483f2a0a529ccf68cdfb91b798f2fde95fd604",
+                                "certificate_subject": "Cloudbase-Init WinRM",
+                                "certificate_issuer": "Cloudbase-Init WinRM"
                             }
                         ]
                     }
