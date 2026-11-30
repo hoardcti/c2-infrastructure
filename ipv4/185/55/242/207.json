@@ -1,0 +1,176 @@
+{
+    "schema_version": 2,
+    "ip": "185.55.242.207",
+    "first_seen": "2026-11-30T20:58:55Z",
+    "last_seen": "2026-11-30T20:58:55Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-11-30T21:03:54Z",
+            "observations": [
+                {
+                    "first_observed": "2026-11-30T21:03:54Z",
+                    "last_observed": "2026-11-30T21:03:54Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "One Host LTD",
+                        "domain": "one-host.net",
+                        "country_code": "DE",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-11-30T21:01:04Z",
+            "observations": []
+        },
+        "ipinfo": {
+            "last_checked": "2026-11-30T20:59:03Z",
+            "observations": [
+                {
+                    "first_observed": "2026-11-30T20:59:03Z",
+                    "last_observed": "2026-11-30T20:59:03Z",
+                    "data": {
+                        "asn": "AS209272",
+                        "as_name": "Alviva Holding Limited",
+                        "as_domain": "digi-cloud.net",
+                        "country_code": "DE",
+                        "country": "Germany",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-11-30T21:06:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-11-30T21:06:39Z",
+                    "last_observed": "2026-11-30T21:06:39Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS12586 ghostnet gmbh",
+                        "country_code": "DE",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-11-30T21:09:15Z",
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-11-30T20:59:01Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-11-30T20:58:55Z",
+            "observations": [
+                {
+                    "key": "2061261",
+                    "first_observed": "2026-11-30T20:58:55Z",
+                    "last_observed": "2026-11-30T20:58:55Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "185.55.242.207:31337",
+                        "port": 31337,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 100,
+                        "first_seen": "2026-11-30T11:22:58Z",
+                        "reference": null,
+                        "tags": [
+                            "c2",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-11-30T21:03:06Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-11-30T21:11:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-11-30T21:11:39Z",
+                    "last_observed": "2026-11-30T21:11:39Z",
+                    "data": {
+                        "as_owner": "Alviva Holding Limited",
+                        "asn": 209272,
+                        "network": "185.55.242.0/24",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 1,
+                            "undetected": 36,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "3fd3fd20d00000006c43d43d00043d204204071741c36579e355f830d285a5",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
