@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "212.28.186.226",
     "first_seen": "2026-11-24T17:16:18Z",
-    "last_seen": "2026-12-01T09:51:36Z",
+    "last_seen": "2026-12-02T07:42:26Z",
     "flags": [
         "evilginx"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-24T17:19:22Z",
+            "last_checked": "2026-12-02T07:47:33Z",
             "observations": [
                 {
                     "first_observed": "2026-11-24T17:19:22Z",
-                    "last_observed": "2026-11-24T17:19:22Z",
+                    "last_observed": "2026-12-02T07:47:33Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -33,7 +33,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-11-24T17:16:31Z",
+            "last_checked": "2026-12-02T07:44:39Z",
             "observations": [
                 {
                     "first_observed": "2026-11-24T17:16:31Z",
@@ -41,6 +41,26 @@
                     "data": {
                         "ports": [
                             22
+                        ],
+                        "hostnames": [
+                            "vmi3219978.contaboserver.net"
+                        ],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-02T07:44:39Z",
+                    "last_observed": "2026-12-02T07:44:39Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            53,
+                            80
                         ],
                         "hostnames": [
                             "vmi3219978.contaboserver.net"
@@ -74,11 +94,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-11-24T17:20:41Z",
+            "last_checked": "2026-12-02T07:51:57Z",
             "observations": [
                 {
                     "first_observed": "2026-11-24T17:20:41Z",
-                    "last_observed": "2026-11-24T17:20:41Z",
+                    "last_observed": "2026-12-02T07:51:57Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS12468 abaco informatica s.r.l.",
@@ -91,6 +111,10 @@
         },
         "shodan": {
             "last_checked": "2026-11-24T17:24:41Z",
+            "last_error": {
+                "occurred_at": "2026-12-02T07:52:54Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-24T17:24:41Z",
@@ -122,16 +146,16 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-11-30T20:59:01Z",
+            "last_checked": "2026-12-02T07:42:32Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-01T09:51:36Z",
+            "last_checked": "2026-12-02T07:42:26Z",
             "observations": [
                 {
                     "key": "2048504",
                     "first_observed": "2026-11-24T17:16:18Z",
-                    "last_observed": "2026-12-01T09:51:36Z",
+                    "last_observed": "2026-12-02T07:42:26Z",
                     "flags": [
                         "evilginx"
                     ],
@@ -153,7 +177,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-11-24T17:18:34Z",
+            "last_checked": "2026-12-02T07:46:45Z",
             "observations": []
         },
         "virustotal": {

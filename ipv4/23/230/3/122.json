@@ -1,0 +1,234 @@
+{
+    "schema_version": 2,
+    "ip": "23.230.3.122",
+    "first_seen": "2026-12-02T07:42:26Z",
+    "last_seen": "2026-12-02T07:42:26Z",
+    "flags": [
+        "unknown stealer"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-02T07:47:21Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-02T07:47:21Z",
+                    "last_observed": "2026-12-02T07:47:21Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "SPARKED HOST LLC",
+                        "domain": "sparkedhost.com",
+                        "country_code": "US",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-02T07:44:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-02T07:44:33Z",
+                    "last_observed": "2026-12-02T07:44:33Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            3001,
+                            4000
+                        ],
+                        "hostnames": [
+                            "cust.23.230.3.122.sparked.cloud",
+                            "sspanel.world"
+                        ],
+                        "cpes": [],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-02T07:42:34Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-02T07:42:34Z",
+                    "last_observed": "2026-12-02T07:42:34Z",
+                    "data": {
+                        "asn": "AS397032",
+                        "as_name": "SPARKED HOST LLC",
+                        "as_domain": "sparkedhost.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-02T07:49:53Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-02T07:49:53Z",
+                    "last_observed": "2026-12-02T07:49:53Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS18779 egihosting",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-02T07:52:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-02T07:52:42Z",
+                    "last_observed": "2026-12-02T07:52:42Z",
+                    "data": {
+                        "org": "SPARKED HOST LLC",
+                        "isp": "SPARKED HOST LLC",
+                        "asn": "AS397032",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "cust.23.230.3.122.sparked.cloud",
+                            "sspanel.world"
+                        ],
+                        "domains": [
+                            "sparked.cloud",
+                            "sspanel.world"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "1fb0ec52a68e896b6fd20121ff0880762833a61bfbc9e6a9e25e9a725c5091a2",
+                                "certificate_subject": "sspanel.world",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 3000,
+                                "transport": "tcp",
+                                "http_title": "Steam Support"
+                            },
+                            {
+                                "port": 3001,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 4000,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-02T07:42:32Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-02T07:42:26Z",
+            "observations": [
+                {
+                    "key": "2065236",
+                    "first_observed": "2026-12-02T07:42:26Z",
+                    "last_observed": "2026-12-02T07:42:26Z",
+                    "flags": [
+                        "unknown stealer"
+                    ],
+                    "data": {
+                        "ioc": "23.230.3.122:3000",
+                        "port": 3000,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown Stealer",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-02T06:45:08Z",
+                        "reference": "https://bazaar.abuse.ch/sample/33a805029cce74ba5e3fbf78ddcff94ead39903a96c34edda05b87ad7265cff7/",
+                        "tags": [
+                            "Loader",
+                            "c2",
+                            "ps1",
+                            "stealer"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-02T07:46:33Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-02T07:54:40Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-02T07:54:40Z",
+                    "last_observed": "2026-12-02T07:54:40Z",
+                    "data": {
+                        "as_owner": "SPARKED HOST LLC",
+                        "asn": 397032,
+                        "network": "23.230.3.0/24",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 0,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
