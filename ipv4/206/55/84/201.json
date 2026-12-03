@@ -1,0 +1,254 @@
+{
+    "schema_version": 2,
+    "ip": "206.55.84.201",
+    "first_seen": "2026-12-03T09:59:33Z",
+    "last_seen": "2026-12-03T09:59:33Z",
+    "flags": [
+        "meterpreter"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-03T10:04:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-03T10:04:30Z",
+                    "last_observed": "2026-12-03T10:04:30Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": "2025-10-11T06:56:08Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "Beanfield Technologies Inc.",
+                        "domain": "beanfield.com",
+                        "country_code": "CA",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-03T10:01:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-03T10:01:42Z",
+                    "last_observed": "2026-12-03T10:01:42Z",
+                    "data": {
+                        "ports": [
+                            135,
+                            137,
+                            445
+                        ],
+                        "hostnames": [
+                            "206-55-84-201.beanfield.net"
+                        ],
+                        "cpes": [],
+                        "tags": [],
+                        "vulns": [
+                            "CVE-2020-0796"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-03T09:59:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-03T09:59:41Z",
+                    "last_observed": "2026-12-03T09:59:41Z",
+                    "data": {
+                        "asn": "AS21548",
+                        "as_name": "Beanfield Technologies Inc.",
+                        "as_domain": "beanfield.com",
+                        "country_code": "CA",
+                        "country": "Canada",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-03T10:05:48Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-03T10:05:48Z",
+                    "last_observed": "2026-12-03T10:05:48Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS21548 beanfield technologies inc.",
+                        "country_code": "CA",
+                        "pulse_count": 4,
+                        "pulses": [
+                            {
+                                "id": "6542f3562ea4fc122932b47b",
+                                "name": "Metasploit Framework C2 IPs",
+                                "created": "2023-11-02T00:54:46.049Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "65774e103e2bad41d3eecf01",
+                                "name": "Blocklist 1",
+                                "created": "2023-12-11T17:59:44.479Z",
+                                "tlp": "white",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "67a996b37654f8e62a67b95f",
+                                "name": "Metasploit C2",
+                                "created": "2025-02-10T06:03:31.077Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "Metasploit",
+                                    "c2"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6a0d9a4f8483b05cec5346b4",
+                                "name": "Hunting New C2 Frameworks - Nexus C2, Shipped with Creds",
+                                "created": "2026-05-20T11:26:07.59Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "azure",
+                                    "beeline",
+                                    "c2 panel",
+                                    "hosting ip",
+                                    "proxyam",
+                                    "russia",
+                                    "technology llc",
+                                    "vimpelcom",
+                                    "wiki"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-03T10:09:48Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-03T09:59:40Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-03T09:59:33Z",
+            "observations": [
+                {
+                    "key": "2065646",
+                    "first_observed": "2026-12-03T09:59:33Z",
+                    "last_observed": "2026-12-03T09:59:33Z",
+                    "flags": [
+                        "meterpreter"
+                    ],
+                    "data": {
+                        "ioc": "206.55.84.201:9080",
+                        "port": 9080,
+                        "threat_type": "botnet_cc",
+                        "malware": "Meterpreter",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.meterpreter",
+                        "confidence_level": 75,
+                        "first_seen": "2026-12-02T12:56:14Z",
+                        "reference": null,
+                        "tags": [
+                            "Meterpreter",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-03T10:03:42Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-03T10:12:00Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-03T10:12:00Z",
+                    "last_observed": "2026-12-03T10:12:00Z",
+                    "data": {
+                        "as_owner": "Beanfield Technologies Inc.",
+                        "asn": 21548,
+                        "network": "206.55.80.0/20",
+                        "country": "CA",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 7,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 49,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "LevelBlue",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "2ad2ad0002ad2ad0002ad2ad2ad2ad755a2cec4b52fb1bce1ac7f1e48c8a7d",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

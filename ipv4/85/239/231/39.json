@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "85.239.231.39",
     "first_seen": "2026-11-18T21:12:18Z",
-    "last_seen": "2026-12-02T07:42:26Z",
+    "last_seen": "2026-12-03T09:59:33Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-25T22:17:03Z",
+            "last_checked": "2026-12-03T10:04:42Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:15:21Z",
@@ -49,11 +49,31 @@
                             "vmi3294431.contaboserver.net"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-03T10:04:42Z",
+                    "last_observed": "2026-12-03T10:04:42Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-11-01T19:01:49Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Contabo GmbH",
+                        "domain": "contabo.com",
+                        "country_code": "US",
+                        "hostnames": [
+                            "vmi3294431.contaboserver.net"
+                        ]
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-11-25T22:14:15Z",
+            "last_checked": "2026-12-03T10:01:48Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:12:29Z",
@@ -71,6 +91,23 @@
                             "cpe:/o:linux:linux_kernel"
                         ],
                         "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-03T10:01:48Z",
+                    "last_observed": "2026-12-03T10:01:48Z",
+                    "data": {
+                        "ports": [
+                            31337
+                        ],
+                        "hostnames": [
+                            "vmi3294431.contaboserver.net"
+                        ],
+                        "cpes": [],
+                        "tags": [
+                            "c2"
+                        ],
                         "vulns": []
                     }
                 }
@@ -95,11 +132,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-11-25T22:18:21Z",
+            "last_checked": "2026-12-03T10:06:09Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:16:39Z",
-                    "last_observed": "2026-11-25T22:18:21Z",
+                    "last_observed": "2026-12-03T10:06:09Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS15685 casablanca int",
@@ -112,6 +149,10 @@
         },
         "shodan": {
             "last_checked": "2026-11-25T22:22:21Z",
+            "last_error": {
+                "occurred_at": "2026-12-03T10:10:00Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-25T22:22:21Z",
@@ -151,16 +192,16 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-02T07:42:32Z",
+            "last_checked": "2026-12-03T09:59:40Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-02T07:42:26Z",
+            "last_checked": "2026-12-03T09:59:33Z",
             "observations": [
                 {
                     "key": "2034135",
                     "first_observed": "2026-11-18T21:12:18Z",
-                    "last_observed": "2026-12-02T07:42:26Z",
+                    "last_observed": "2026-12-03T09:59:33Z",
                     "flags": [
                         "sliver"
                     ],
@@ -182,7 +223,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-11-25T22:16:15Z",
+            "last_checked": "2026-12-03T10:03:54Z",
             "observations": []
         },
         "virustotal": {
