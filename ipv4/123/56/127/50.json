@@ -1,0 +1,261 @@
+{
+    "schema_version": 2,
+    "ip": "123.56.127.50",
+    "first_seen": "2026-12-04T07:07:20Z",
+    "last_seen": "2026-12-04T07:07:20Z",
+    "flags": [
+        "havoc"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-04T07:12:18Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-04T07:12:18Z",
+                    "last_observed": "2026-12-04T07:12:18Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": "2025-09-15T18:38:49Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Aliyun Computing Co., LTD",
+                        "domain": "alibabacloud.com",
+                        "country_code": "CN",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-04T07:09:28Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-04T07:09:28Z",
+                    "last_observed": "2026-12-04T07:09:28Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-04T07:07:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-04T07:07:27Z",
+                    "last_observed": "2026-12-04T07:07:27Z",
+                    "data": {
+                        "asn": "AS37963",
+                        "as_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "as_domain": "alibabagroup.com",
+                        "country_code": "CN",
+                        "country": "China",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-04T07:13:36Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-04T07:13:36Z",
+                    "last_observed": "2026-12-04T07:13:36Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS37963 hangzhou alibaba advertising co. ltd.",
+                        "country_code": "CN",
+                        "pulse_count": 1,
+                        "pulses": [
+                            {
+                                "id": "672f6ed2b564f00b7c5cb13f",
+                                "name": "Threatfox Recent Additions",
+                                "created": "2024-11-09T14:16:50.032Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-04T07:16:54Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-04T07:16:54Z",
+                    "last_observed": "2026-12-04T07:16:54Z",
+                    "data": {
+                        "org": "Aliyun Computing Co., LTD",
+                        "isp": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "asn": "AS37963",
+                        "os": null,
+                        "country_code": "CN",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.0p2 Debian 8"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "jarm": "21d19d00021d21d00042d43d0000005ad20eceaf7f71ae0887d2ff117bf97f",
+                                "certificate_sha256": "ca046b022349522c39902d4fd1a66219fb8152c31fee3e80a7c8b808b060bd3f",
+                                "certificate_subject": "123.56.127.50",
+                                "certificate_issuer": "123.56.127.50"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-04T07:07:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-04T07:07:20Z",
+            "observations": [
+                {
+                    "key": "2068197",
+                    "first_observed": "2026-12-04T07:07:20Z",
+                    "last_observed": "2026-12-04T07:07:20Z",
+                    "flags": [
+                        "havoc"
+                    ],
+                    "data": {
+                        "ioc": "123.56.127.50:8081",
+                        "port": 8081,
+                        "threat_type": "botnet_cc",
+                        "malware": "Havoc",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.havoc",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-03T12:24:53Z",
+                        "reference": null,
+                        "tags": [
+                            "Havoc",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-04T07:11:30Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-04T07:19:18Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-04T07:19:18Z",
+                    "last_observed": "2026-12-04T07:19:18Z",
+                    "data": {
+                        "as_owner": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "asn": 37963,
+                        "network": "123.56.0.0/15",
+                        "country": "CN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -12,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 2,
+                            "undetected": 33,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Seclookup",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 2
+                        },
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "jarm": "21d19d00021d21d00042d43d0000005ad20eceaf7f71ae0887d2ff117bf97f",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Cluster25",
+                                "title": "Activity related to HAVOC",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

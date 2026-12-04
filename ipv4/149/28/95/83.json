@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "149.28.95.83",
     "first_seen": "2026-11-26T23:35:25Z",
-    "last_seen": "2026-12-03T09:59:33Z",
+    "last_seen": "2026-12-04T07:07:20Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-26T23:38:27Z",
+            "last_checked": "2026-12-04T07:12:26Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:38:27Z",
-                    "last_observed": "2026-11-26T23:38:27Z",
+                    "last_observed": "2026-12-04T07:12:26Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -33,7 +33,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-11-26T23:35:37Z",
+            "last_checked": "2026-12-04T07:09:32Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:35:37Z",
@@ -52,6 +52,35 @@
                             "cloud"
                         ],
                         "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-04T07:09:32Z",
+                    "last_observed": "2026-12-04T07:09:32Z",
+                    "data": {
+                        "ports": [
+                            123,
+                            443,
+                            7443
+                        ],
+                        "hostnames": [
+                            "149.28.95.83"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.25.5",
+                            "cpe:/a:f5:nginx:1.31.10",
+                            "cpe:/a:ntp:ntp:3"
+                        ],
+                        "tags": [
+                            "c2",
+                            "cloud",
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2025-23419"
+                        ]
                     }
                 }
             ]
@@ -75,11 +104,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-11-26T23:39:46Z",
+            "last_checked": "2026-12-04T07:13:44Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:39:46Z",
-                    "last_observed": "2026-11-26T23:39:46Z",
+                    "last_observed": "2026-12-04T07:13:44Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS20473 the constant company  llc",
@@ -91,7 +120,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-26T23:43:23Z",
+            "last_checked": "2026-12-04T07:17:02Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:43:23Z",
@@ -148,6 +177,82 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-04T07:17:02Z",
+                    "last_observed": "2026-12-04T07:17:02Z",
+                    "data": {
+                        "org": "Vultr Holdings, LLC",
+                        "isp": "The Constant Company, LLC",
+                        "asn": "AS20473",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "149.28.95.83"
+                        ],
+                        "domains": [
+                            "149.28.95.83"
+                        ],
+                        "tags": [
+                            "c2",
+                            "cloud",
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 123,
+                                "transport": "udp",
+                                "product": "ntpd",
+                                "version": "3",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.31.10",
+                                "tags": [
+                                    "cloud",
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "jarm": "21d19d00021d21d00042d43d0000005ad20eceaf7f71ae0887d2ff117bf97f",
+                                "certificate_sha256": "07897b20be8e6e16bd3445ca438527ecf53253e7f94d2199ccf24452c8fe58e7",
+                                "certificate_subject": "149.28.95.83",
+                                "certificate_issuer": "149.28.95.83"
+                            },
+                            {
+                                "port": 7443,
+                                "transport": "tcp",
+                                "product": "Mythic",
+                                "tags": [
+                                    "c2",
+                                    "cloud",
+                                    "eol-product",
+                                    "self-signed"
+                                ],
+                                "http_title": "Mythic",
+                                "jarm": "21d19d00021d21d00042d43d0000005ad20eceaf7f71ae0887d2ff117bf97f",
+                                "certificate_sha256": "54b686839ce052edcd9f0724e0005c14bdf981c707dd64a0682388dbaaebb77b",
+                                "certificate_subject": "mythic.local",
+                                "certificate_issuer": "mythic.local"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -156,12 +261,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-03T09:59:33Z",
+            "last_checked": "2026-12-04T07:07:20Z",
             "observations": [
                 {
                     "key": "2054494",
                     "first_observed": "2026-11-26T23:35:25Z",
-                    "last_observed": "2026-12-03T09:59:33Z",
+                    "last_observed": "2026-12-04T07:07:20Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -183,7 +288,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-11-26T23:37:39Z",
+            "last_checked": "2026-12-04T07:11:38Z",
             "observations": []
         },
         "virustotal": {
