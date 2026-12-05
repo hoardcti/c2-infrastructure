@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "95.179.159.159",
     "first_seen": "2026-11-28T09:58:48Z",
-    "last_seen": "2026-12-05T06:53:07Z",
+    "last_seen": "2026-12-05T16:13:20Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-28T10:02:09Z",
+            "last_checked": "2026-12-05T16:16:39Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T10:02:09Z",
-                    "last_observed": "2026-11-28T10:02:09Z",
+                    "last_observed": "2026-12-05T16:16:39Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -33,7 +33,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-11-28T09:59:11Z",
+            "last_checked": "2026-12-05T16:13:41Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T09:59:11Z",
@@ -49,6 +49,27 @@
                         ],
                         "cpes": [
                             "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "cloud"
+                        ],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-05T16:13:41Z",
+                    "last_observed": "2026-12-05T16:13:41Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            8080
+                        ],
+                        "hostnames": [
+                            "95.179.159.159"
+                        ],
+                        "cpes": [
                             "cpe:/a:openbsd:openssh:8.9p1",
                             "cpe:/o:canonical:ubuntu_linux"
                         ],
@@ -79,7 +100,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-11-28T10:03:27Z",
+            "last_checked": "2026-12-05T16:17:57Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T10:03:27Z",
@@ -178,12 +199,102 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-05T16:17:57Z",
+                    "last_observed": "2026-12-05T16:17:57Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS20473 the constant company  llc",
+                        "country_code": "NL",
+                        "pulse_count": 4,
+                        "pulses": [
+                            {
+                                "id": "672f6ed2b564f00b7c5cb13f",
+                                "name": "Threatfox Recent Additions",
+                                "created": "2024-11-09T14:16:50.032Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6762fc1041a0f096f0057ea3",
+                                "name": "Unknown malware",
+                                "created": "2024-12-18T16:45:04.66Z",
+                                "tlp": "white",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6aba10a5777c6ea6490a3de5",
+                                "name": "Lunex Unmasked: A New Information Stealer Deployed Through BYOVD",
+                                "created": "2026-09-28T07:00:53.721Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "algorithm hash",
+                                    "authentihash",
+                                    "backdoor",
+                                    "block",
+                                    "both",
+                                    "byovd",
+                                    "chrome",
+                                    "cobalt strike",
+                                    "crypt32",
+                                    "east",
+                                    "exodus",
+                                    "fofa",
+                                    "internal",
+                                    "ioctl",
+                                    "july",
+                                    "june",
+                                    "levelblue",
+                                    "loader",
+                                    "lunex",
+                                    "lunex panel",
+                                    "lunex platform",
+                                    "lunexstealer",
+                                    "mind",
+                                    "moscow",
+                                    "null",
+                                    "open threat",
+                                    "random",
+                                    "rhys downing",
+                                    "rust",
+                                    "september",
+                                    "stage",
+                                    "strings",
+                                    "theft",
+                                    "third",
+                                    "type",
+                                    "type indicator",
+                                    "value",
+                                    "warsaw",
+                                    "windows"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6abb6b4b5b417eeb701591a6",
+                                "name": "EbeeSep2026 Pt5",
+                                "created": "2026-09-29T07:39:55.711Z",
+                                "adversary": "CARBONATO, Psychedelic Stealer, ShinyHunters, NeedyMantis, RemControl, RemotePanel and BoundSiphon",
+                                "tlp": "white",
+                                "tags": [
+                                    "filehashmd5",
+                                    "filehashsha1",
+                                    "filehashsha256",
+                                    "filepath"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "shodan": {
             "last_error": {
-                "occurred_at": "2026-11-28T10:06:56Z",
+                "occurred_at": "2026-12-05T16:21:27Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": []
@@ -193,12 +304,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-05T06:53:07Z",
+            "last_checked": "2026-12-05T16:13:20Z",
             "observations": [
                 {
                     "key": "2056221",
                     "first_observed": "2026-11-28T09:58:48Z",
-                    "last_observed": "2026-12-05T06:53:07Z",
+                    "last_observed": "2026-12-05T16:13:20Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -221,7 +332,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-11-28T10:01:21Z",
+            "last_checked": "2026-12-05T16:15:51Z",
             "observations": []
         },
         "virustotal": {

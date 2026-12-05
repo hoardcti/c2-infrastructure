@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "69.28.61.70",
     "first_seen": "2026-11-02T20:40:11Z",
-    "last_seen": "2026-12-05T06:53:07Z",
+    "last_seen": "2026-12-05T16:13:20Z",
     "flags": [
         "unknown malware"
     ],
@@ -80,12 +80,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-05T06:53:07Z",
+            "last_checked": "2026-12-05T16:13:20Z",
             "observations": [
                 {
                     "key": "2010645",
                     "first_observed": "2026-11-02T20:40:11Z",
-                    "last_observed": "2026-12-05T06:53:07Z",
+                    "last_observed": "2026-12-05T16:13:20Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -112,7 +112,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-04T00:07:37Z",
+            "last_checked": "2026-12-05T16:27:48Z",
             "observations": [
                 {
                     "first_observed": "2026-11-04T00:07:37Z",
@@ -133,6 +133,49 @@
                             "timeout": 0
                         },
                         "flagging_vendors": [
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-05T16:27:48Z",
+                    "last_observed": "2026-12-05T16:27:48Z",
+                    "data": {
+                        "as_owner": "Zenlayer Inc",
+                        "asn": 21859,
+                        "network": "69.28.56.0/21",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
                             {
                                 "vendor": "SOCRadar",
                                 "category": "suspicious",
