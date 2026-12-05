@@ -164,7 +164,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-03T18:29:30Z",
+            "last_checked": "2026-12-05T07:05:07Z",
             "observations": [
                 {
                     "first_observed": "2026-11-03T18:29:30Z",
@@ -185,6 +185,66 @@
                             "timeout": 0
                         },
                         "flagging_vendors": [
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Synthient",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 2
+                        },
+                        "tags": [],
+                        "jarm": "15d3fd16d29d29d00042d43d0000009e5d3a316e7cccd6bbfaf756c222effa",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Synthient",
+                                "title": "Proxyware.FleetSDK",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-05T07:05:07Z",
+                    "last_observed": "2026-12-05T07:05:07Z",
+                    "data": {
+                        "as_owner": "Hetzner Online GmbH",
+                        "asn": 24940,
+                        "network": "49.12.0.0/15",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -12,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lumu",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
                             {
                                 "vendor": "SOCRadar",
                                 "category": "suspicious",
