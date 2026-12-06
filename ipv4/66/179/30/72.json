@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "66.179.30.72",
     "first_seen": "2026-11-06T20:45:11Z",
-    "last_seen": "2026-12-06T13:02:02Z",
+    "last_seen": "2026-12-06T21:40:22Z",
     "flags": [
         "sliver"
     ],
@@ -124,11 +124,11 @@
             ]
         },
         "ipinfo": {
-            "last_checked": "2026-11-06T20:45:19Z",
+            "last_checked": "2026-12-06T21:40:32Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T20:45:19Z",
-                    "last_observed": "2026-11-06T20:45:19Z",
+                    "last_observed": "2026-12-06T21:40:32Z",
                     "data": {
                         "asn": "AS399629",
                         "as_name": "BL Networks",
@@ -194,12 +194,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-06T13:02:02Z",
+            "last_checked": "2026-12-06T21:40:22Z",
             "observations": [
                 {
                     "key": "2018026",
                     "first_observed": "2026-11-06T20:45:11Z",
-                    "last_observed": "2026-12-06T13:02:02Z",
+                    "last_observed": "2026-12-06T21:40:22Z",
                     "flags": [
                         "sliver"
                     ],
@@ -226,7 +226,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-06T20:56:58Z",
+            "last_checked": "2026-12-06T21:54:04Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T20:56:58Z",
@@ -249,6 +249,55 @@
                         "flagging_vendors": [
                             {
                                 "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-06T21:54:04Z",
+                    "last_observed": "2026-12-06T21:54:04Z",
+                    "data": {
+                        "as_owner": "BL Networks",
+                        "asn": 399629,
+                        "network": "66.179.30.0/23",
+                        "country": "SG",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 2,
+                            "undetected": 35,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
                                 "category": "suspicious",
                                 "result": "suspicious"
                             }

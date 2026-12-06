@@ -1,0 +1,227 @@
+{
+    "schema_version": 2,
+    "ip": "104.233.150.224",
+    "first_seen": "2026-12-06T21:40:22Z",
+    "last_seen": "2026-12-06T21:40:22Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-06T21:43:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-06T21:43:35Z",
+                    "last_observed": "2026-12-06T21:43:35Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "PEG TECH INC",
+                        "domain": "peg-tech.it",
+                        "country_code": "US",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-06T21:40:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-06T21:40:41Z",
+                    "last_observed": "2026-12-06T21:40:41Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            2000
+                        ],
+                        "hostnames": [
+                            "maciaujc.com",
+                            "www.maciaujc.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.30.6"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-06T21:40:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-06T21:40:30Z",
+                    "last_observed": "2026-12-06T21:40:30Z",
+                    "data": {
+                        "asn": "AS54600",
+                        "as_name": "PEG TECH INC",
+                        "as_domain": "raksmart.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-06T21:44:53Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-06T21:44:53Z",
+                    "last_observed": "2026-12-06T21:44:53Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS54600 peg tech inc",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-06T21:48:29Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-06T21:48:29Z",
+                    "last_observed": "2026-12-06T21:48:29Z",
+                    "data": {
+                        "org": "PEG TECH INC",
+                        "isp": "PEG-SV - PEG TECH INC",
+                        "asn": "AS54600",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "maciaujc.com",
+                            "www.maciaujc.com"
+                        ],
+                        "domains": [
+                            "maciaujc.com"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.6",
+                                "http_title": "黑洞iOS系统"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.6",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "黑洞iOS系统",
+                                "jarm": "21d19d00021d21d00042d43d00000091f9827a8676a9d9f27d421962a09b5d",
+                                "certificate_sha256": "2768ecf86c2c49fbe790233b1fa09f74a90fa4aff3ce693dc50b350c57c12852",
+                                "certificate_subject": "maciaujc.com",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 2000,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.6"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-06T21:40:29Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-06T21:40:22Z",
+            "observations": [
+                {
+                    "key": "2078103",
+                    "first_observed": "2026-12-06T21:40:22Z",
+                    "last_observed": "2026-12-06T21:40:22Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "104.233.150.224:2000",
+                        "port": 2000,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-06T18:41:15Z",
+                        "reference": null,
+                        "tags": [
+                            "54600",
+                            "DarkSword",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-06T21:42:44Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-06T21:51:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-06T21:51:19Z",
+                    "last_observed": "2026-12-06T21:51:19Z",
+                    "data": {
+                        "as_owner": "PEG TECH INC",
+                        "asn": 54600,
+                        "network": "104.233.144.0/21",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 0,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 56,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "21d19d00021d21d00042d43d00000091f9827a8676a9d9f27d421962a09b5d",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
