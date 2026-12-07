@@ -186,14 +186,60 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-11-28T10:08:20Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-07T03:17:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T03:17:45Z",
+                    "last_observed": "2026-12-07T03:17:45Z",
+                    "data": {
+                        "org": "Amazon Data Services UK",
+                        "isp": "Amazon.com, Inc.",
+                        "asn": "AS16509",
+                        "os": null,
+                        "country_code": "GB",
+                        "hostnames": [
+                            "ec2-3-11-71-133.eu-west-2.compute.amazonaws.com"
+                        ],
+                        "domains": [
+                            "amazonaws.com"
+                        ],
+                        "tags": [
+                            "c2",
+                            "cloud",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike Beacon",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 50050,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike C2",
+                                "tags": [
+                                    "c2",
+                                    "cloud",
+                                    "self-signed"
+                                ],
+                                "jarm": "00000000000000000000000000000000000000000000000000000000000000",
+                                "certificate_sha256": "5423c4cbe27d5c6784300befc888eb281bd3a4eeed2ef5221410f1d219c8ea5d",
+                                "certificate_subject": "Major Cobalt Strike",
+                                "certificate_organisation": "cobaltstrike",
+                                "certificate_issuer": "Major Cobalt Strike"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-05T22:58:06Z",
+            "last_checked": "2026-12-07T03:08:18Z",
             "observations": []
         },
         "threatfox": {

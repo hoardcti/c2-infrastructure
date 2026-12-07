@@ -247,14 +247,83 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-11-28T10:08:22Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-07T03:17:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T03:17:47Z",
+                    "last_observed": "2026-12-07T03:17:47Z",
+                    "data": {
+                        "org": "Servury",
+                        "isp": "Servury",
+                        "asn": "AS395904",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "mptcp",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "mptcp",
+                                    "pqc"
+                                ],
+                                "http_title": "Open WebUI",
+                                "jarm": "40d40d40d00000000043d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "11e331a02f56ee660b7338e08442ef171719b65ec46d693d54f57384e8db53e5",
+                                "certificate_issuer": "Caddy Local Authority - ECC Intermediate"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike Beacon",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+                                "certificate_sha256": "b84631b39fa5232c2a3e012f58686b722681d3cbb0ecb69f2bf0fb023e949db0",
+                                "certificate_subject": "jquery.com",
+                                "certificate_organisation": "jQuery",
+                                "certificate_issuer": "jquery.com"
+                            },
+                            {
+                                "port": 50050,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike C2",
+                                "tags": [
+                                    "c2",
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+                                "certificate_sha256": "41d6630f134dfa0b698b6ed5be90a0c1fe856e51d947ebc64f0e126f4995186c",
+                                "certificate_subject": "Major Cobalt Strike",
+                                "certificate_organisation": "cobaltstrike",
+                                "certificate_issuer": "Major Cobalt Strike"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-05T22:58:06Z",
+            "last_checked": "2026-12-07T03:08:18Z",
             "observations": []
         },
         "threatfox": {
