@@ -1,0 +1,272 @@
+{
+    "schema_version": 2,
+    "ip": "104.251.181.84",
+    "first_seen": "2026-12-07T14:53:51Z",
+    "last_seen": "2026-12-07T14:53:51Z",
+    "flags": [
+        "remcos"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-07T14:56:54Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T14:56:54Z",
+                    "last_observed": "2026-12-07T14:56:54Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "SKN Subnet & Telecom Ltd",
+                        "domain": "skntelecom.com",
+                        "country_code": "CH",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-07T14:54:03Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T14:54:03Z",
+                    "last_observed": "2026-12-07T14:54:03Z",
+                    "data": {
+                        "ports": [
+                            445,
+                            3389,
+                            5985
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-07T14:53:58Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T14:53:58Z",
+                    "last_observed": "2026-12-07T14:53:58Z",
+                    "data": {
+                        "asn": "AS402253",
+                        "as_name": "SKN Subnet & Telecom Ltd",
+                        "as_domain": "skntelecom.com",
+                        "country_code": "CH",
+                        "country": "Switzerland",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-07T14:58:12Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T14:58:12Z",
+                    "last_observed": "2026-12-07T14:58:12Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-07T15:01:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T15:01:30Z",
+                    "last_observed": "2026-12-07T15:01:30Z",
+                    "data": {
+                        "org": "SKN Subnet & Telecom Ltd",
+                        "isp": "SKN Subnet & Telecom Ltd",
+                        "asn": "AS402253",
+                        "os": "Windows Server 2019 (version 1809) (build 10.0.17763)",
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "77a15108b272befd7416694842af76aafb260246483d00f13608cadcb0ec71c8",
+                                "certificate_subject": "WIN-TVJFV24LUKT",
+                                "certificate_issuer": "WIN-TVJFV24LUKT"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-07T14:53:57Z",
+            "observations": [
+                {
+                    "key": "104.251.180.0/22",
+                    "first_observed": "2026-12-07T14:53:57Z",
+                    "last_observed": "2026-12-07T14:53:57Z",
+                    "data": {
+                        "cidr": "104.251.180.0/22",
+                        "sblid": "SBL697039",
+                        "rir": "arin"
+                    }
+                }
+            ]
+        },
+        "threatfox": {
+            "last_checked": "2026-12-07T14:53:51Z",
+            "observations": [
+                {
+                    "key": "2078607",
+                    "first_observed": "2026-12-07T14:53:51Z",
+                    "last_observed": "2026-12-07T14:53:51Z",
+                    "flags": [
+                        "remcos"
+                    ],
+                    "data": {
+                        "ioc": "104.251.181.84:8732",
+                        "port": 8732,
+                        "threat_type": "botnet_cc",
+                        "malware": "Remcos",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-07T06:56:30Z",
+                        "reference": "https://bazaar.abuse.ch/sample/24d75b6886bb29d84babcaba9652ae035b881db7f31a3174f0ca6b34593ec554/",
+                        "tags": [
+                            "RAT",
+                            "Windows",
+                            "c2",
+                            "remcos"
+                        ]
+                    }
+                },
+                {
+                    "key": "2078608",
+                    "first_observed": "2026-12-07T14:53:51Z",
+                    "last_observed": "2026-12-07T14:53:51Z",
+                    "flags": [
+                        "remcos"
+                    ],
+                    "data": {
+                        "ioc": "104.251.181.84:8779",
+                        "port": 8779,
+                        "threat_type": "botnet_cc",
+                        "malware": "Remcos",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-07T06:56:29Z",
+                        "reference": "https://bazaar.abuse.ch/sample/72b817b0b8c93455d5aae4cee394752e141b974ffd8b1ad27b70d567d5e15554/",
+                        "tags": [
+                            "RAT",
+                            "Windows",
+                            "c2",
+                            "remcos"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-07T14:56:05Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-07T15:04:07Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-07T15:04:07Z",
+                    "last_observed": "2026-12-07T15:04:07Z",
+                    "data": {
+                        "as_owner": "SKN Subnet & Telecom Ltd",
+                        "asn": 402253,
+                        "network": "104.251.180.0/22",
+                        "country": "CH",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 2,
+                            "undetected": 36,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
