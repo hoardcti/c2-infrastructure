@@ -1,0 +1,180 @@
+{
+    "schema_version": 2,
+    "ip": "172.239.109.195",
+    "first_seen": "2026-12-08T04:07:17Z",
+    "last_seen": "2026-12-08T04:07:17Z",
+    "flags": [
+        "unknown stealer"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-08T04:10:17Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T04:10:17Z",
+                    "last_observed": "2026-12-08T04:10:17Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Linode",
+                        "domain": "linode.com",
+                        "country_code": "GB",
+                        "hostnames": [
+                            "172-239-109-195.ip.linodeusercontent.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-08T04:07:28Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T04:07:28Z",
+                    "last_observed": "2026-12-08T04:07:28Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443
+                        ],
+                        "hostnames": [
+                            "172-239-109-195.ip.linodeusercontent.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "cdn",
+                            "cloud",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-08T04:07:25Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T04:07:25Z",
+                    "last_observed": "2026-12-08T04:07:25Z",
+                    "data": {
+                        "asn": "AS63949",
+                        "as_name": "Akamai Connected Cloud",
+                        "as_domain": "linode.com",
+                        "country_code": "GB",
+                        "country": "United Kingdom",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-08T04:11:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T04:11:35Z",
+                    "last_observed": "2026-12-08T04:11:35Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS20940 akamai international b.v.",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-08T04:14:54Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-08T04:07:24Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-08T04:07:17Z",
+            "observations": [
+                {
+                    "key": "2081057",
+                    "first_observed": "2026-12-08T04:07:17Z",
+                    "last_observed": "2026-12-08T04:07:17Z",
+                    "flags": [
+                        "unknown stealer"
+                    ],
+                    "data": {
+                        "ioc": "172.239.109.195:443",
+                        "port": 443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown Stealer",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-07T17:50:38Z",
+                        "reference": "https://bazaar.abuse.ch/sample/3ebaf4a6b03a6d7b59585cd00c167b4849e71e252f83a52b54dde750b710ae35/",
+                        "tags": [
+                            "RustyStealer",
+                            "WeedHack",
+                            "Windows",
+                            "c2",
+                            "etherhiding"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-08T04:09:28Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-08T04:17:06Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T04:17:06Z",
+                    "last_observed": "2026-12-08T04:17:06Z",
+                    "data": {
+                        "as_owner": "Akamai Connected Cloud",
+                        "asn": 63949,
+                        "network": "172.236.0.0/14",
+                        "country": "GB",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 0,
+                            "suspicious": 0,
+                            "undetected": 38,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "27d27d27d00000000042d42d0000001f361a1bf80ed39a1e352adeb016a07b",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

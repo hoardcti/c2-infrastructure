@@ -49,7 +49,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-11-30T21:01:13Z",
+            "last_checked": "2026-12-08T04:07:40Z",
             "observations": [
                 {
                     "first_observed": "2026-11-02T10:44:09Z",
@@ -268,7 +268,7 @@
                 },
                 {
                     "first_observed": "2026-11-30T21:01:13Z",
-                    "last_observed": "2026-11-30T21:01:13Z",
+                    "last_observed": "2026-12-08T04:07:40Z",
                     "data": {
                         "ports": [
                             22,
@@ -330,11 +330,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-02T10:51:34Z",
-            "last_error": {
-                "occurred_at": "2026-11-30T21:09:33Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-08T04:15:18Z",
             "observations": [
                 {
                     "first_observed": "2026-11-02T10:51:34Z",
@@ -504,11 +500,83 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-08T04:15:18Z",
+                    "last_observed": "2026-12-08T04:15:18Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": null,
+                        "country_code": "GB",
+                        "hostnames": [
+                            "www.echolakefoods.net"
+                        ],
+                        "domains": [
+                            "echolakefoods.net"
+                        ],
+                        "tags": [
+                            "c2",
+                            "cloud",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike Beacon",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "jarm": "28d28d28d00028d00042d42d00042de0d120da90d5910c5de2af43b74a6bd8",
+                                "certificate_sha256": "2846b66ed1add8e37faddbf9f0084ed50ee8323e0110cc4547c35dfdc1ac2185",
+                                "certificate_subject": "www.echolakefoods.net",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 4443,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike Beacon",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "jarm": "28d28d28d00028d00042d42d00042de0d120da90d5910c5de2af43b74a6bd8",
+                                "certificate_sha256": "2846b66ed1add8e37faddbf9f0084ed50ee8323e0110cc4547c35dfdc1ac2185",
+                                "certificate_subject": "www.echolakefoods.net",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 5901,
+                                "transport": "tcp",
+                                "product": "VNC",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 50050,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike C2",
+                                "tags": [
+                                    "c2",
+                                    "cloud",
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+                                "certificate_sha256": "36001a53760d6e7dd70bc238b176c72ecc76464d1c8c24bb729571291ab400a8",
+                                "certificate_subject": "Major Cobalt Strike",
+                                "certificate_organisation": "cobaltstrike",
+                                "certificate_issuer": "Major Cobalt Strike"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-07T03:08:18Z",
+            "last_checked": "2026-12-08T04:07:24Z",
             "observations": []
         },
         "threatfox": {

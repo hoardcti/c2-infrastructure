@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "77.90.51.46",
     "first_seen": "2026-11-30T20:58:55Z",
-    "last_seen": "2026-12-07T14:53:51Z",
+    "last_seen": "2026-12-08T04:07:17Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-30T21:03:52Z",
+            "last_checked": "2026-12-08T04:10:21Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:03:52Z",
-                    "last_observed": "2026-11-30T21:03:52Z",
+                    "last_observed": "2026-12-08T04:10:21Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -33,7 +33,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-11-30T21:01:03Z",
+            "last_checked": "2026-12-08T04:07:30Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:01:03Z",
@@ -198,6 +198,34 @@
                             "CVE-2026-93546"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-08T04:07:30Z",
+                    "last_observed": "2026-12-08T04:07:30Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            3389
+                        ],
+                        "hostnames": [
+                            "46.51.90.77.hostbrr.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.28.3",
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
                 }
             ]
         },
@@ -220,11 +248,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-11-30T21:05:13Z",
+            "last_checked": "2026-12-08T04:11:39Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:05:13Z",
-                    "last_observed": "2026-11-30T21:05:13Z",
+                    "last_observed": "2026-12-08T04:11:39Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS12586 ghostnet gmbh",
@@ -236,7 +264,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-30T21:09:13Z",
+            "last_checked": "2026-12-08T04:14:58Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:09:13Z",
@@ -299,20 +327,88 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-08T04:14:58Z",
+                    "last_observed": "2026-12-08T04:14:58Z",
+                    "data": {
+                        "org": "GHOSTnet GmbH",
+                        "isp": "Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG",
+                        "asn": "AS48314",
+                        "os": "Linux",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "46.51.90.77.hostbrr.com"
+                        ],
+                        "domains": [
+                            "hostbrr.com"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.28.3",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "pqc"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "464c988b3e52bde7999cb76869e22b275da947b446d5b8b9a38019cded1d8bca",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "a253d7b20187ab22f26eb95290089aa0af59ad75bed720334e804800b99fbd5b",
+                                "certificate_subject": "WIN-SNF1RNF0I2T",
+                                "certificate_issuer": "WIN-SNF1RNF0I2T"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-07T03:08:18Z",
+            "last_checked": "2026-12-08T04:07:24Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-07T14:53:51Z",
+            "last_checked": "2026-12-08T04:07:17Z",
             "observations": [
                 {
                     "key": "2061320",
                     "first_observed": "2026-11-30T20:58:55Z",
-                    "last_observed": "2026-12-07T14:53:51Z",
+                    "last_observed": "2026-12-08T04:07:17Z",
                     "flags": [
                         "sliver"
                     ],
@@ -334,7 +430,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-11-30T21:03:04Z",
+            "last_checked": "2026-12-08T04:09:32Z",
             "observations": []
         },
         "virustotal": {
