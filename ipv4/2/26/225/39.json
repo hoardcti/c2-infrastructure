@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "2.26.225.39",
     "first_seen": "2026-11-08T10:00:13Z",
-    "last_seen": "2026-12-08T04:07:17Z",
+    "last_seen": "2026-12-08T16:24:05Z",
     "flags": [
         "unknown malware"
     ],
@@ -141,11 +141,11 @@
             ]
         },
         "ipinfo": {
-            "last_checked": "2026-11-08T10:00:20Z",
+            "last_checked": "2026-12-08T16:24:13Z",
             "observations": [
                 {
                     "first_observed": "2026-11-08T10:00:20Z",
-                    "last_observed": "2026-11-08T10:00:20Z",
+                    "last_observed": "2026-12-08T16:24:13Z",
                     "data": {
                         "asn": "AS201988",
                         "as_name": "VPSPay ASN",
@@ -200,12 +200,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-08T04:07:17Z",
+            "last_checked": "2026-12-08T16:24:05Z",
             "observations": [
                 {
                     "key": "2019390",
                     "first_observed": "2026-11-08T10:00:13Z",
-                    "last_observed": "2026-12-08T04:07:17Z",
+                    "last_observed": "2026-12-08T16:24:05Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -235,7 +235,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-08T10:10:25Z",
+            "last_checked": "2026-12-08T16:34:36Z",
             "observations": [
                 {
                     "first_observed": "2026-11-08T10:10:25Z",
@@ -263,6 +263,55 @@
                             },
                             {
                                 "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "28d28d28d00000000042d42d000000592e3a5efc1c92ee4819fe43787a9444",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-08T16:34:36Z",
+                    "last_observed": "2026-12-08T16:34:36Z",
+                    "data": {
+                        "as_owner": "VPSPay Networks LTD",
+                        "asn": 201988,
+                        "network": "2.26.224.0/22",
+                        "country": "PL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lionic",
                                 "category": "malicious",
                                 "result": "malicious"
                             },

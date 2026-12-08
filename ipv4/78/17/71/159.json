@@ -1,0 +1,272 @@
+{
+    "schema_version": 2,
+    "ip": "78.17.71.159",
+    "first_seen": "2026-12-08T16:24:05Z",
+    "last_seen": "2026-12-08T16:24:05Z",
+    "flags": [
+        "meterpreter"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-08T16:27:06Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T16:27:06Z",
+                    "last_observed": "2026-12-08T16:27:06Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "RCS Technologies FZE LLC",
+                        "domain": "rcstech.ae",
+                        "country_code": "NL",
+                        "hostnames": [
+                            "159.71.17.78.nl210.servers.guru"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-08T16:24:16Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T16:24:16Z",
+                    "last_observed": "2026-12-08T16:24:16Z",
+                    "data": {
+                        "ports": [
+                            135,
+                            445,
+                            1234,
+                            3790,
+                            5985
+                        ],
+                        "hostnames": [
+                            "159.71.17.78.nl210.servers.guru"
+                        ],
+                        "cpes": [
+                            "cpe:/a:backbone_project:backbone",
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:jquery:jquery:2.1.1",
+                            "cpe:/a:jqueryui:jquery_ui:1.8.18",
+                            "cpe:/a:ruby-lang:ruby",
+                            "cpe:/a:rubyonrails:rails"
+                        ],
+                        "tags": [
+                            "c2"
+                        ],
+                        "vulns": [
+                            "CVE-2010-5312",
+                            "CVE-2015-9251",
+                            "CVE-2019-11358",
+                            "CVE-2020-11022",
+                            "CVE-2020-11023",
+                            "CVE-2021-41182",
+                            "CVE-2021-41183",
+                            "CVE-2021-41184",
+                            "CVE-2022-31160"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-08T16:24:12Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T16:24:12Z",
+                    "last_observed": "2026-12-08T16:24:12Z",
+                    "data": {
+                        "asn": "AS212477",
+                        "as_name": "RoyaleHosting BV",
+                        "as_domain": "royalehosting.net",
+                        "country_code": "NL",
+                        "country": "The Netherlands",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-08T16:28:24Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T16:28:24Z",
+                    "last_observed": "2026-12-08T16:28:24Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS2110 bt communications ireland limited",
+                        "country_code": "IE",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-08T16:31:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T16:31:42Z",
+                    "last_observed": "2026-12-08T16:31:42Z",
+                    "data": {
+                        "org": "RoyaleHosting BV",
+                        "isp": "RoyaleHosting BV",
+                        "asn": "AS212477",
+                        "os": null,
+                        "country_code": "IE",
+                        "hostnames": [
+                            "159.71.17.78.nl210.servers.guru"
+                        ],
+                        "domains": [
+                            "servers.guru"
+                        ],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 1234,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3790,
+                                "transport": "tcp",
+                                "product": "nginx"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-08T16:24:12Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-08T16:24:05Z",
+            "observations": [
+                {
+                    "key": "2081454",
+                    "first_observed": "2026-12-08T16:24:05Z",
+                    "last_observed": "2026-12-08T16:24:05Z",
+                    "flags": [
+                        "meterpreter"
+                    ],
+                    "data": {
+                        "ioc": "78.17.71.159:3790",
+                        "port": 3790,
+                        "threat_type": "botnet_cc",
+                        "malware": "Meterpreter",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.meterpreter",
+                        "confidence_level": 75,
+                        "first_seen": "2026-12-08T08:37:45Z",
+                        "reference": null,
+                        "tags": [
+                            "Meterpreter",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-08T16:26:17Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-08T16:34:07Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-08T16:34:07Z",
+                    "last_observed": "2026-12-08T16:34:07Z",
+                    "data": {
+                        "as_owner": "RoyaleHosting BV",
+                        "asn": 212477,
+                        "network": "78.17.70.0/23",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 3,
+                            "undetected": 34,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": [
+                            {
+                                "source": "Cluster25",
+                                "title": "Activity related to METASPLOIT",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
