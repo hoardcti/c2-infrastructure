@@ -230,11 +230,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-21T09:34:28Z",
-            "last_error": {
-                "occurred_at": "2026-11-29T08:36:00Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-09T02:30:23Z",
             "observations": [
                 {
                     "first_observed": "2026-10-29T19:00:01Z",
@@ -324,6 +320,58 @@
                                     "eol-product"
                                 ],
                                 "http_title": "Apache2 Ubuntu Default Page: It works"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-09T02:30:23Z",
+                    "last_observed": "2026-12-09T02:30:23Z",
+                    "data": {
+                        "org": "Tencent cloud computing (Beijing) Co., Ltd.",
+                        "isp": "Shenzhen Tencent Computer Systems Company Limited",
+                        "asn": "AS45090",
+                        "os": null,
+                        "country_code": "CN",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.15",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "站点公告 · HOPE AI"
+                            },
+                            {
+                                "port": 1443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "Welcome to nginx!"
                             },
                             {
                                 "port": 8080,
