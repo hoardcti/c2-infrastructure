@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "217.60.63.238",
     "first_seen": "2026-11-10T09:29:52Z",
-    "last_seen": "2026-12-09T02:22:12Z",
+    "last_seen": "2026-12-09T16:10:12Z",
     "flags": [
         "cobalt strike"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-02T07:47:43Z",
+            "last_checked": "2026-12-09T16:14:25Z",
             "observations": [
                 {
                     "first_observed": "2026-11-10T09:32:49Z",
-                    "last_observed": "2026-12-02T07:47:43Z",
+                    "last_observed": "2026-12-09T16:14:25Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,11 +31,11 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-02T07:44:44Z",
+            "last_checked": "2026-12-09T16:11:02Z",
             "observations": [
                 {
                     "first_observed": "2026-11-17T12:55:08Z",
-                    "last_observed": "2026-12-02T07:44:44Z",
+                    "last_observed": "2026-12-09T16:11:02Z",
                     "data": {
                         "ports": [
                             80,
@@ -85,11 +85,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-10T09:38:08Z",
-            "last_error": {
-                "occurred_at": "2026-12-02T07:53:04Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-09T16:19:01Z",
             "observations": [
                 {
                     "first_observed": "2026-11-10T09:38:08Z",
@@ -118,20 +114,66 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-09T16:19:01Z",
+                    "last_observed": "2026-12-09T16:19:01Z",
+                    "data": {
+                        "org": "CGI GLOBAL LIMITED",
+                        "isp": "AS56971 CGI GLOBAL LIMITED",
+                        "asn": "AS56971",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "philatyev.ru",
+                            "svrphil.ddns.net",
+                            "svrphil.duckdns.org"
+                        ],
+                        "domains": [
+                            "ddns.net",
+                            "duckdns.org",
+                            "philatyev.ru"
+                        ],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8000,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "jarm": "40d40d40d00000000043d43d00043d61d8552a16bfc27547764c757449d228",
+                                "certificate_sha256": "d5070af227d2cc8c8cbbedc43d25ca2be7278883fdf28340fa86b88cbbe28c75",
+                                "certificate_subject": "philatyev.ru",
+                                "certificate_issuer": "YE1"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-08T04:07:24Z",
+            "last_checked": "2026-12-09T16:10:19Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-09T02:22:12Z",
+            "last_checked": "2026-12-09T16:10:12Z",
             "observations": [
                 {
                     "key": "2022444",
                     "first_observed": "2026-11-10T09:29:52Z",
-                    "last_observed": "2026-12-09T02:22:12Z",
+                    "last_observed": "2026-12-09T16:10:12Z",
                     "flags": [
                         "cobalt strike"
                     ],

@@ -1,0 +1,216 @@
+{
+    "schema_version": 2,
+    "ip": "103.27.108.106",
+    "first_seen": "2026-12-09T16:10:12Z",
+    "last_seen": "2026-12-09T16:10:12Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-09T16:13:29Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:13:29Z",
+                    "last_observed": "2026-12-09T16:13:29Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Wah Tat Industrial Centre,Block C, 8-10 Wah Sing Road,Kwai Chung,Kowloon,HK",
+                        "domain": "topidc.hk",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-09T16:10:34Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:10:34Z",
+                    "last_observed": "2026-12-09T16:10:34Z",
+                    "data": {
+                        "ports": [
+                            2121,
+                            8081,
+                            9443
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-09T16:10:22Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:10:22Z",
+                    "last_observed": "2026-12-09T16:10:22Z",
+                    "data": {
+                        "asn": "AS132883",
+                        "as_name": "TOPWAY GLOBAL LIMITED",
+                        "as_domain": "topidc.hk",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-09T16:14:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:14:47Z",
+                    "last_observed": "2026-12-09T16:14:47Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS132883 topway global limited",
+                        "country_code": "HK",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-09T16:18:05Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:18:05Z",
+                    "last_observed": "2026-12-09T16:18:05Z",
+                    "data": {
+                        "org": "TOPWAY GLOBAL LIMITED",
+                        "isp": "TOPWAY GLOBAL LIMITED",
+                        "asn": "AS132883",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3"
+                            },
+                            {
+                                "port": 2121,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8081,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 9443,
+                                "transport": "tcp",
+                                "jarm": "00000000000000000000000000000000000000000000000000000000000000",
+                                "certificate_sha256": "b915f1091f47651a29df65e0ce1a5f057069a777d258ecc86a4720f9d26c5f08",
+                                "certificate_subject": "103.27.108.106"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-09T16:10:19Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-09T16:10:12Z",
+            "observations": [
+                {
+                    "key": "2086150",
+                    "first_observed": "2026-12-09T16:10:12Z",
+                    "last_observed": "2026-12-09T16:10:12Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "103.27.108.106:31337",
+                        "port": 31337,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-09T12:06:00Z",
+                        "reference": null,
+                        "tags": [
+                            "c2",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-09T16:12:41Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-09T16:21:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:21:47Z",
+                    "last_observed": "2026-12-09T16:21:47Z",
+                    "data": {
+                        "as_owner": "TOPWAY GLOBAL LIMITED",
+                        "asn": 132883,
+                        "network": "103.27.108.0/22",
+                        "country": "HK",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "2ad2ad0002ad2ad22c2ad2ad2ad2adce7a321e4956e8298ba917e9f2c22849",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

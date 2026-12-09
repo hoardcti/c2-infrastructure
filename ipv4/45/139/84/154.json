@@ -1,0 +1,247 @@
+{
+    "schema_version": 2,
+    "ip": "45.139.84.154",
+    "first_seen": "2026-12-09T16:10:12Z",
+    "last_seen": "2026-12-09T16:10:12Z",
+    "flags": [
+        "stealc"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-09T16:13:17Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:13:17Z",
+                    "last_observed": "2026-12-09T16:13:17Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "MHost LLC",
+                        "domain": "mhost.ee",
+                        "country_code": "PL",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-09T16:10:28Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:10:28Z",
+                    "last_observed": "2026-12-09T16:10:28Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            443
+                        ],
+                        "hostnames": [
+                            "kapdep-panelka.duckdns.org",
+                            "svc-22301-feldspar-violane.mhost.ee"
+                        ],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-09T16:10:21Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:10:21Z",
+                    "last_observed": "2026-12-09T16:10:21Z",
+                    "data": {
+                        "asn": "AS200823",
+                        "as_name": "MHost LLC",
+                        "as_domain": "mhost.ee",
+                        "country_code": "PL",
+                        "country": "Poland",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-09T16:14:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:14:35Z",
+                    "last_observed": "2026-12-09T16:14:35Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS60781 leaseweb netherlands b.v.",
+                        "country_code": "NO",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-09T16:17:53Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:17:53Z",
+                    "last_observed": "2026-12-09T16:17:53Z",
+                    "data": {
+                        "org": "MHost LLC",
+                        "isp": "MHost LLC",
+                        "asn": "AS200823",
+                        "os": null,
+                        "country_code": "NL",
+                        "hostnames": [
+                            "kapdep-panelka.duckdns.org",
+                            "svc-22301-feldspar-violane.mhost.ee"
+                        ],
+                        "domains": [
+                            "duckdns.org",
+                            "mhost.ee"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00000000043d43d00043d61d8552a16bfc27547764c757449d228",
+                                "certificate_sha256": "d7a70679f92ea076acfeb3618937bdc9d3f731e533331b443abad628fd731fa1",
+                                "certificate_subject": "kapdep-panelka.duckdns.org",
+                                "certificate_issuer": "YE2"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-09T16:10:19Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-09T16:10:12Z",
+            "observations": [
+                {
+                    "key": "2085931",
+                    "first_observed": "2026-12-09T16:10:12Z",
+                    "last_observed": "2026-12-09T16:10:12Z",
+                    "flags": [
+                        "stealc"
+                    ],
+                    "data": {
+                        "ioc": "45.139.84.154:80",
+                        "port": 80,
+                        "threat_type": "botnet_cc",
+                        "malware": "Stealc",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.stealc",
+                        "confidence_level": 90,
+                        "first_seen": "2026-12-09T11:12:23Z",
+                        "reference": "https://bazaar.abuse.ch/sample/8a88ed0dbd69ac288eedd598256a94bb66813a574642d7f3026105e1f58042ad/",
+                        "tags": [
+                            "Stealc",
+                            "c2",
+                            "exe"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-09T16:12:29Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-09T16:20:17Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:20:17Z",
+                    "last_observed": "2026-12-09T16:20:17Z",
+                    "data": {
+                        "as_owner": "MHost LLC",
+                        "asn": 200823,
+                        "network": "45.139.84.0/24",
+                        "country": "SC",
+                        "continent": "AF",
+                        "regional_internet_registry": "AFRINIC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 5,
+                            "suspicious": 2,
+                            "undetected": 34,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "ESET",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Netcraft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "40d40d40d00000000043d43d00043d61d8552a16bfc27547764c757449d228",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

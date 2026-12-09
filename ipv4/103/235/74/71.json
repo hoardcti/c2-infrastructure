@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "103.235.74.71",
     "first_seen": "2026-11-17T12:54:58Z",
-    "last_seen": "2026-12-09T02:22:12Z",
+    "last_seen": "2026-12-09T16:10:12Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-02T07:47:39Z",
+            "last_checked": "2026-12-09T16:14:21Z",
             "observations": [
                 {
                     "first_observed": "2026-11-17T12:57:58Z",
@@ -65,11 +65,29 @@
                             "103-235-74-71.indovm.com"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-09T16:14:21Z",
+                    "last_observed": "2026-12-09T16:14:21Z",
+                    "data": {
+                        "abuse_confidence_score": 32,
+                        "total_reports": 39,
+                        "distinct_reporters": 26,
+                        "last_reported_at": "2026-12-01T09:45:34Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "PT Ikubaru Indonesia",
+                        "domain": "ikubaru.co.id",
+                        "country_code": "ID",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-02T07:44:42Z",
+            "last_checked": "2026-12-09T16:11:00Z",
             "observations": [
                 {
                     "first_observed": "2026-11-17T12:55:06Z",
@@ -194,6 +212,81 @@
                             80,
                             443,
                             5985,
+                            8080,
+                            8090,
+                            8091,
+                            8099,
+                            8181,
+                            8888,
+                            8899,
+                            31337
+                        ],
+                        "hostnames": [
+                            "103-235-74-71.indovm.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:apache:http_server:2.4.69",
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/a:php:php:8.3.36",
+                            "cpe:/a:python:python:3.12.3",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:debian:debian_linux"
+                        ],
+                        "tags": [
+                            "c2",
+                            "open-dir",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2007-3205",
+                            "CVE-2007-4723",
+                            "CVE-2009-0796",
+                            "CVE-2009-2299",
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2011-1176",
+                            "CVE-2011-2688",
+                            "CVE-2012-3526",
+                            "CVE-2012-4001",
+                            "CVE-2012-4360",
+                            "CVE-2013-0941",
+                            "CVE-2013-0942",
+                            "CVE-2013-2220",
+                            "CVE-2013-2765",
+                            "CVE-2013-4365",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052",
+                            "CVE-2023-27043",
+                            "CVE-2024-6232",
+                            "CVE-2024-7592",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2026-0864",
+                            "CVE-2026-106023",
+                            "CVE-2026-109163",
+                            "CVE-2026-119618",
+                            "CVE-2026-15308",
+                            "CVE-2026-3087",
+                            "CVE-2026-3644",
+                            "CVE-2026-4519",
+                            "CVE-2026-6019",
+                            "CVE-2026-7210"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-09T16:11:00Z",
+                    "last_observed": "2026-12-09T16:11:00Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
                             8080,
                             8090,
                             8091,
@@ -480,6 +573,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-02T07:53:00Z",
+            "last_error": {
+                "occurred_at": "2026-12-09T16:18:57Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-24T17:24:45Z",
@@ -766,16 +863,16 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-08T04:07:24Z",
+            "last_checked": "2026-12-09T16:10:19Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-09T02:22:12Z",
+            "last_checked": "2026-12-09T16:10:12Z",
             "observations": [
                 {
                     "key": "2031878",
                     "first_observed": "2026-11-17T12:54:58Z",
-                    "last_observed": "2026-12-09T02:22:12Z",
+                    "last_observed": "2026-12-09T16:10:12Z",
                     "flags": [
                         "sliver"
                     ],

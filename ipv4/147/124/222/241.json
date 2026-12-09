@@ -1,0 +1,241 @@
+{
+    "schema_version": 2,
+    "ip": "147.124.222.241",
+    "first_seen": "2026-12-09T16:10:12Z",
+    "last_seen": "2026-12-09T16:10:12Z",
+    "flags": [
+        "redline stealer"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-09T16:13:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:13:39Z",
+                    "last_observed": "2026-12-09T16:13:39Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Majestic Hosting Solutions, LLC",
+                        "domain": "spinservers.com",
+                        "country_code": "US",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-09T16:10:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:10:39Z",
+                    "last_observed": "2026-12-09T16:10:39Z",
+                    "data": {
+                        "ports": [
+                            443
+                        ],
+                        "hostnames": [
+                            "chapterboard.store"
+                        ],
+                        "cpes": [],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-09T16:10:23Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:10:23Z",
+                    "last_observed": "2026-12-09T16:10:23Z",
+                    "data": {
+                        "asn": "AS396073",
+                        "as_name": "Majestic Hosting Solutions, LLC",
+                        "as_domain": "spinservers.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-09T16:14:57Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:14:57Z",
+                    "last_observed": "2026-12-09T16:14:57Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS396073 majestic hosting solutions  llc",
+                        "country_code": "US",
+                        "pulse_count": 1,
+                        "pulses": [
+                            {
+                                "id": "681161dd83ad4d5343931229",
+                                "name": "Twitter Feed - skocherhan - 29-04-2025",
+                                "created": "2025-04-29T23:33:49.318Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "RedLine",
+                                    "malware",
+                                    "phishing"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-09T16:18:15Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:18:15Z",
+                    "last_observed": "2026-12-09T16:18:15Z",
+                    "data": {
+                        "org": "Majestic Hosting Solutions, LLC",
+                        "isp": "Majestic Hosting Solutions, LLC",
+                        "asn": "AS396073",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "chapterboard.store"
+                        ],
+                        "domains": [
+                            "chapterboard.store"
+                        ],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "http_title": "\r\n\tScreenConnect Remote Support Software\r\n",
+                                "jarm": "2ad2ad16d00000022c2ad2ad2ad2ad46ff59a659b30fd8aeaa6755c67691b4",
+                                "certificate_sha256": "79cf78d60727d47839f106bfcbc64d0b346baac0b972633edc9491ce2cc1e828",
+                                "certificate_subject": "chapterboard.store",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "e7d696de6f2479a8f6f601a6a3037788b85c4b66f019f7fa2b0ded1ef1ed20ea",
+                                "certificate_subject": "WIN-B8DFVLJU22B",
+                                "certificate_issuer": "WIN-B8DFVLJU22B"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-09T16:10:19Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-09T16:10:12Z",
+            "observations": [
+                {
+                    "key": "2085927",
+                    "first_observed": "2026-12-09T16:10:12Z",
+                    "last_observed": "2026-12-09T16:10:12Z",
+                    "flags": [
+                        "redline stealer"
+                    ],
+                    "data": {
+                        "ioc": "147.124.222.241:47056",
+                        "port": 47056,
+                        "threat_type": "botnet_cc",
+                        "malware": "RedLine Stealer",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.redline_stealer",
+                        "confidence_level": 90,
+                        "first_seen": "2026-12-09T11:12:25Z",
+                        "reference": "https://bazaar.abuse.ch/sample/b2a54962c45f5dbd7af447a5ab4cf8cea752f8c667d4dc504e1834da94ac4514/",
+                        "tags": [
+                            "RedLineStealer",
+                            "c2",
+                            "exe"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-09T16:12:51Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-09T16:23:02Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-09T16:23:02Z",
+                    "last_observed": "2026-12-09T16:23:02Z",
+                    "data": {
+                        "as_owner": "Majestic Hosting Solutions, LLC",
+                        "asn": 396073,
+                        "network": "147.124.208.0/20",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 2,
+                            "undetected": 32,
+                            "harmless": 56,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "2ad2ad16d00000022c2ad2ad2ad2ad46ff59a659b30fd8aeaa6755c67691b4",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

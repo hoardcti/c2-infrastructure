@@ -8,11 +8,11 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-02T07:47:49Z",
+            "last_checked": "2026-12-09T16:14:31Z",
             "observations": [
                 {
                     "first_observed": "2026-11-03T10:39:49Z",
-                    "last_observed": "2026-12-02T07:47:49Z",
+                    "last_observed": "2026-12-09T16:14:31Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -33,7 +33,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-02T07:44:47Z",
+            "last_checked": "2026-12-09T16:11:05Z",
             "observations": [
                 {
                     "first_observed": "2026-11-03T10:37:00Z",
@@ -148,6 +148,35 @@
                         ],
                         "vulns": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-09T16:11:05Z",
+                    "last_observed": "2026-12-09T16:11:05Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            993,
+                            2087,
+                            2096
+                        ],
+                        "hostnames": [
+                            "mail.documentary-art.net",
+                            "mail.muziriscapital.com",
+                            "server170-5.web-hosting.com",
+                            "web-hosting.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openresty:lua-nginx-module:1.31.1.1",
+                            "cpe:/a:openresty:openresty:1.31.1.1"
+                        ],
+                        "tags": [
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
                 }
             ]
         },
@@ -212,6 +241,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-02T07:53:10Z",
+            "last_error": {
+                "occurred_at": "2026-12-09T16:19:07Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-25T02:11:31Z",
@@ -371,7 +404,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-08T04:07:24Z",
+            "last_checked": "2026-12-09T16:10:19Z",
             "observations": []
         },
         "threatfox": {
