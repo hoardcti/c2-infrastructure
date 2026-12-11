@@ -1,0 +1,223 @@
+{
+    "schema_version": 2,
+    "ip": "177.2.190.78",
+    "first_seen": "2026-12-11T14:20:42Z",
+    "last_seen": "2026-12-11T14:20:42Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-11T14:23:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-11T14:23:45Z",
+                    "last_observed": "2026-12-11T14:23:45Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "JT TELECOM INTERNATIONAL PTE.LTD.",
+                        "domain": "jtti.cc",
+                        "country_code": "JP",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-11T14:20:54Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-11T14:20:54Z",
+                    "last_observed": "2026-12-11T14:20:54Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            888,
+                            3306,
+                            8020,
+                            8888
+                        ],
+                        "hostnames": [
+                            "admin6.fa736.xyz",
+                            "ap.fa736.xyz",
+                            "c2.fa736.xyz",
+                            "fa736.xyz",
+                            "www.fa736.xyz"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/a:oracle:mysql",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "database"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-11T14:20:50Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-11T14:20:50Z",
+                    "last_observed": "2026-12-11T14:20:50Z",
+                    "data": {
+                        "asn": "AS137535",
+                        "as_name": "JT TELECOM INTERNATIONAL PTE.LTD.",
+                        "as_domain": "jtti.cc",
+                        "country_code": "JP",
+                        "country": "Japan",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-11T14:25:03Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-11T14:25:03Z",
+                    "last_observed": "2026-12-11T14:25:03Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS8167 brasil telecom comunicacao multimidia s.a",
+                        "country_code": "BR",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-11T14:28:56Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-11T14:20:49Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-11T14:20:42Z",
+            "observations": [
+                {
+                    "key": "2089298",
+                    "first_observed": "2026-12-11T14:20:42Z",
+                    "last_observed": "2026-12-11T14:20:42Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "177.2.190.78:8888",
+                        "port": 8888,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-11T06:18:18Z",
+                        "reference": null,
+                        "tags": [
+                            "137535",
+                            "DarkSword",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-11T14:22:57Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-11T14:31:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-11T14:31:33Z",
+                    "last_observed": "2026-12-11T14:31:33Z",
+                    "data": {
+                        "as_owner": "JT TELECOM INTERNATIONAL PTE.LTD.",
+                        "asn": 137535,
+                        "network": "177.2.184.0/21",
+                        "country": "JP",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 6,
+                            "suspicious": 2,
+                            "undetected": 33,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "21d19d00021d21d00042d43d00000091f9827a8676a9d9f27d421962a09b5d",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

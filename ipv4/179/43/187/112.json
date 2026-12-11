@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "179.43.187.112",
     "first_seen": "2026-11-26T23:35:25Z",
-    "last_seen": "2026-12-10T23:52:10Z",
+    "last_seen": "2026-12-11T14:20:42Z",
     "flags": [
         "unknown stealer"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-04T07:12:32Z",
+            "last_checked": "2026-12-11T14:24:11Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:38:33Z",
@@ -47,11 +47,31 @@
                         "country_code": "CH",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-11T14:24:11Z",
+                    "last_observed": "2026-12-11T14:24:11Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "PRIVATE LAYER INC",
+                        "domain": "privatelayer.com",
+                        "country_code": "CH",
+                        "hostnames": [
+                            "hostedby.privatelayer.com"
+                        ]
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-04T07:09:35Z",
+            "last_checked": "2026-12-11T14:21:07Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:35:40Z",
@@ -60,6 +80,32 @@
                         "ports": [
                             22,
                             443
+                        ],
+                        "hostnames": [
+                            "hostedby.privatelayer.com",
+                            "self.laferraricorp.bond"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.30.6",
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-11T14:21:07Z",
+                    "last_observed": "2026-12-11T14:21:07Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            443,
+                            8080
                         ],
                         "hostnames": [
                             "hostedby.privatelayer.com",
@@ -99,11 +145,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-04T07:13:50Z",
+            "last_checked": "2026-12-11T14:25:29Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:39:52Z",
-                    "last_observed": "2026-12-04T07:13:50Z",
+                    "last_observed": "2026-12-11T14:25:29Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS51852 private layer inc",
@@ -116,7 +162,7 @@
         },
         "shodan": {
             "last_error": {
-                "occurred_at": "2026-12-04T07:17:08Z",
+                "occurred_at": "2026-12-11T14:29:22Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": []
@@ -126,12 +172,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-10T23:52:10Z",
+            "last_checked": "2026-12-11T14:20:42Z",
             "observations": [
                 {
                     "key": "2054063",
                     "first_observed": "2026-11-26T23:35:25Z",
-                    "last_observed": "2026-12-10T23:52:10Z",
+                    "last_observed": "2026-12-11T14:20:42Z",
                     "flags": [
                         "unknown stealer"
                     ],
@@ -156,7 +202,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-04T07:11:44Z",
+            "last_checked": "2026-12-11T14:23:23Z",
             "observations": []
         },
         "virustotal": {
