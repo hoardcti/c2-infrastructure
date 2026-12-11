@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "45.86.62.71",
     "first_seen": "2026-11-25T12:21:13Z",
-    "last_seen": "2026-12-10T06:39:02Z",
+    "last_seen": "2026-12-10T23:52:10Z",
     "flags": [
         "meterpreter"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-03T10:04:36Z",
+            "last_checked": "2026-12-10T23:55:29Z",
             "observations": [
                 {
                     "first_observed": "2026-11-25T12:24:13Z",
-                    "last_observed": "2026-12-03T10:04:36Z",
+                    "last_observed": "2026-12-10T23:55:29Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-03T10:01:45Z",
+            "last_checked": "2026-12-10T23:52:31Z",
             "observations": [
                 {
                     "first_observed": "2026-11-25T12:21:22Z",
@@ -56,6 +56,28 @@
                             "CVE-2020-0796"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-10T23:52:31Z",
+                    "last_observed": "2026-12-10T23:52:31Z",
+                    "data": {
+                        "ports": [
+                            135,
+                            445,
+                            3389,
+                            3790
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-os",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
                 }
             ]
         },
@@ -78,11 +100,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-03T10:05:54Z",
+            "last_checked": "2026-12-10T23:56:47Z",
             "observations": [
                 {
                     "first_observed": "2026-11-25T12:25:31Z",
-                    "last_observed": "2026-12-03T10:05:54Z",
+                    "last_observed": "2026-12-10T23:56:47Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS35913 dedipath",
@@ -94,7 +116,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-03T10:09:54Z",
+            "last_checked": "2026-12-11T00:00:13Z",
             "observations": [
                 {
                     "first_observed": "2026-11-25T12:29:13Z",
@@ -215,20 +237,80 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-11T00:00:13Z",
+                    "last_observed": "2026-12-11T00:00:13Z",
+                    "data": {
+                        "org": "UOWH LLC",
+                        "isp": "Local-as Local NCC Ltd.",
+                        "asn": "AS212171",
+                        "os": "Windows (build 10.0.19041)",
+                        "country_code": "GB",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "eol-os",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2020-0796"
+                        ],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.19041",
+                                "tags": [
+                                    "eol-os",
+                                    "self-signed"
+                                ],
+                                "jarm": "14d14d16d14d14d08c14d14d14d14dfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "f078c70e30ab05fb1a1f22c8492e6bbeb91331b5bc0761cf8a5ce666ac6a901e",
+                                "certificate_subject": "DESKTOP-TCRDU4C",
+                                "certificate_issuer": "DESKTOP-TCRDU4C"
+                            },
+                            {
+                                "port": 3790,
+                                "transport": "tcp",
+                                "product": "Metasploit",
+                                "tags": [
+                                    "c2"
+                                ],
+                                "http_title": "Metasploit",
+                                "jarm": "29d29d00029d29d00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+                                "certificate_sha256": "831fee0c2cddd79dcfb73dd73f907bf17003bfcb1b45395bf918f736c7a067d0",
+                                "certificate_subject": "localhost",
+                                "certificate_organisation": "Rapid7",
+                                "certificate_issuer": "MetasploitSelfSignedCA"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-09T16:10:19Z",
+            "last_checked": "2026-12-10T23:52:17Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-10T06:39:02Z",
+            "last_checked": "2026-12-10T23:52:10Z",
             "observations": [
                 {
                     "key": "2051117",
                     "first_observed": "2026-11-25T12:21:13Z",
-                    "last_observed": "2026-12-10T06:39:02Z",
+                    "last_observed": "2026-12-10T23:52:10Z",
                     "flags": [
                         "meterpreter"
                     ],
@@ -250,7 +332,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-03T10:03:48Z",
+            "last_checked": "2026-12-10T23:54:41Z",
             "observations": []
         },
         "virustotal": {

@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "206.55.84.201",
     "first_seen": "2026-12-03T09:59:33Z",
-    "last_seen": "2026-12-10T06:39:02Z",
+    "last_seen": "2026-12-10T23:52:10Z",
     "flags": [
         "meterpreter"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-03T10:04:30Z",
+            "last_checked": "2026-12-10T23:55:23Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:04:30Z",
@@ -27,11 +27,31 @@
                         "country_code": "CA",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-10T23:55:23Z",
+                    "last_observed": "2026-12-10T23:55:23Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": "2025-10-11T06:56:08Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "Beanfield Technologies Inc.",
+                        "domain": "beanfield.com",
+                        "country_code": "CA",
+                        "hostnames": [
+                            "206-55-84-201.beanfield.net"
+                        ]
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-03T10:01:42Z",
+            "last_checked": "2026-12-10T23:52:28Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:01:42Z",
@@ -47,6 +67,30 @@
                         ],
                         "cpes": [],
                         "tags": [],
+                        "vulns": [
+                            "CVE-2020-0796"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-10T23:52:28Z",
+                    "last_observed": "2026-12-10T23:52:28Z",
+                    "data": {
+                        "ports": [
+                            135,
+                            137,
+                            445,
+                            3001
+                        ],
+                        "hostnames": [
+                            "206-55-84-201.beanfield.net"
+                        ],
+                        "cpes": [
+                            "cpe:/a:apache:http_server"
+                        ],
+                        "tags": [
+                            "c2"
+                        ],
                         "vulns": [
                             "CVE-2020-0796"
                         ]
@@ -73,11 +117,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-03T10:05:48Z",
+            "last_checked": "2026-12-10T23:56:41Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:05:48Z",
-                    "last_observed": "2026-12-03T10:05:48Z",
+                    "last_observed": "2026-12-10T23:56:41Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS21548 beanfield technologies inc.",
@@ -136,22 +180,22 @@
         },
         "shodan": {
             "last_error": {
-                "occurred_at": "2026-12-03T10:09:48Z",
+                "occurred_at": "2026-12-11T00:00:07Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-09T16:10:19Z",
+            "last_checked": "2026-12-10T23:52:17Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-10T06:39:02Z",
+            "last_checked": "2026-12-10T23:52:10Z",
             "observations": [
                 {
                     "key": "2065646",
                     "first_observed": "2026-12-03T09:59:33Z",
-                    "last_observed": "2026-12-10T06:39:02Z",
+                    "last_observed": "2026-12-10T23:52:10Z",
                     "flags": [
                         "meterpreter"
                     ],
@@ -173,7 +217,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-03T10:03:42Z",
+            "last_checked": "2026-12-10T23:54:35Z",
             "observations": []
         },
         "virustotal": {

@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "144.24.15.130",
     "first_seen": "2026-11-18T21:12:18Z",
-    "last_seen": "2026-12-10T06:39:02Z",
+    "last_seen": "2026-12-10T23:52:10Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-03T10:04:46Z",
+            "last_checked": "2026-12-10T23:55:39Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:15:24Z",
-                    "last_observed": "2026-12-03T10:04:46Z",
+                    "last_observed": "2026-12-10T23:55:39Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,11 +31,11 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-03T10:01:50Z",
+            "last_checked": "2026-12-10T23:52:36Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:01:50Z",
-                    "last_observed": "2026-12-03T10:01:50Z",
+                    "last_observed": "2026-12-10T23:52:36Z",
                     "data": {
                         "ports": [
                             22,
@@ -79,11 +79,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-03T10:06:13Z",
+            "last_checked": "2026-12-10T23:57:05Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:16:43Z",
-                    "last_observed": "2026-12-03T10:06:13Z",
+                    "last_observed": "2026-12-10T23:57:05Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS31898 oracle corporation",
@@ -95,7 +95,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-03T10:10:04Z",
+            "last_checked": "2026-12-11T00:00:23Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:10:04Z",
@@ -149,20 +149,75 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-11T00:00:23Z",
+                    "last_observed": "2026-12-11T00:00:23Z",
+                    "data": {
+                        "org": "Oracle Svenska AB",
+                        "isp": "Oracle Corporation",
+                        "asn": "AS31898",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "cloud",
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 3333,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 7443,
+                                "transport": "tcp",
+                                "product": "Mythic",
+                                "tags": [
+                                    "c2",
+                                    "cloud",
+                                    "eol-product"
+                                ],
+                                "http_title": "Mythic",
+                                "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "d6d9960e8a947f40596ec77d54142172687dba580d1a72094e346c5813fc1200",
+                                "certificate_organisation": "Mythic"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-09T16:10:19Z",
+            "last_checked": "2026-12-10T23:52:17Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-10T06:39:02Z",
+            "last_checked": "2026-12-10T23:52:10Z",
             "observations": [
                 {
                     "key": "2034144",
                     "first_observed": "2026-11-18T21:12:18Z",
-                    "last_observed": "2026-12-10T06:39:02Z",
+                    "last_observed": "2026-12-10T23:52:10Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -184,7 +239,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-03T10:03:58Z",
+            "last_checked": "2026-12-10T23:54:51Z",
             "observations": []
         },
         "virustotal": {

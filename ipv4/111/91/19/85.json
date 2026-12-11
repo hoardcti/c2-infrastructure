@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "111.91.19.85",
     "first_seen": "2026-11-25T12:21:13Z",
-    "last_seen": "2026-12-10T06:39:02Z",
+    "last_seen": "2026-12-10T23:52:10Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-03T10:04:39Z",
+            "last_checked": "2026-12-10T23:55:31Z",
             "observations": [
                 {
                     "first_observed": "2026-11-25T12:24:15Z",
-                    "last_observed": "2026-12-03T10:04:39Z",
+                    "last_observed": "2026-12-10T23:55:31Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-03T10:01:46Z",
+            "last_checked": "2026-12-10T23:52:32Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:01:46Z",
@@ -46,6 +46,105 @@
                             "pqc"
                         ],
                         "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-10T23:52:32Z",
+                    "last_observed": "2026-12-10T23:52:32Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            53,
+                            443,
+                            8444,
+                            8899,
+                            31337
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:8.8",
+                            "cpe:/a:python:python:3.9.9"
+                        ],
+                        "tags": [
+                            "c2",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2007-2768",
+                            "CVE-2007-4559",
+                            "CVE-2008-3844",
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2015-20107",
+                            "CVE-2016-3189",
+                            "CVE-2018-25032",
+                            "CVE-2019-12900",
+                            "CVE-2020-10735",
+                            "CVE-2020-29396",
+                            "CVE-2021-28861",
+                            "CVE-2021-32052",
+                            "CVE-2021-36368",
+                            "CVE-2022-26488",
+                            "CVE-2022-37454",
+                            "CVE-2022-42919",
+                            "CVE-2022-45061",
+                            "CVE-2023-24329",
+                            "CVE-2023-27043",
+                            "CVE-2023-36632",
+                            "CVE-2023-38408",
+                            "CVE-2023-40217",
+                            "CVE-2023-48795",
+                            "CVE-2023-51385",
+                            "CVE-2023-51767",
+                            "CVE-2024-6232",
+                            "CVE-2024-6387",
+                            "CVE-2024-7592",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2025-26465",
+                            "CVE-2025-32728",
+                            "CVE-2026-0864",
+                            "CVE-2026-106552",
+                            "CVE-2026-106553",
+                            "CVE-2026-106555",
+                            "CVE-2026-106582",
+                            "CVE-2026-106583",
+                            "CVE-2026-106584",
+                            "CVE-2026-106585",
+                            "CVE-2026-106586",
+                            "CVE-2026-106587",
+                            "CVE-2026-123158",
+                            "CVE-2026-15308",
+                            "CVE-2026-2297",
+                            "CVE-2026-3087",
+                            "CVE-2026-35385",
+                            "CVE-2026-35387",
+                            "CVE-2026-35388",
+                            "CVE-2026-35414",
+                            "CVE-2026-3644",
+                            "CVE-2026-4224",
+                            "CVE-2026-4519",
+                            "CVE-2026-4786",
+                            "CVE-2026-59995",
+                            "CVE-2026-59996",
+                            "CVE-2026-59997",
+                            "CVE-2026-59998",
+                            "CVE-2026-59999",
+                            "CVE-2026-60000",
+                            "CVE-2026-60001",
+                            "CVE-2026-60002",
+                            "CVE-2026-6019",
+                            "CVE-2026-6100",
+                            "CVE-2026-7210",
+                            "CVE-2026-73281",
+                            "CVE-2026-73282",
+                            "CVE-2026-73283"
+                        ]
                     }
                 }
             ]
@@ -69,11 +168,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-03T10:05:56Z",
+            "last_checked": "2026-12-10T23:56:49Z",
             "observations": [
                 {
                     "first_observed": "2026-11-25T12:25:33Z",
-                    "last_observed": "2026-12-03T10:05:56Z",
+                    "last_observed": "2026-12-10T23:56:49Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS38457 honesty net solution",
@@ -86,22 +185,22 @@
         },
         "shodan": {
             "last_error": {
-                "occurred_at": "2026-12-03T10:09:57Z",
+                "occurred_at": "2026-12-11T00:00:15Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-09T16:10:19Z",
+            "last_checked": "2026-12-10T23:52:17Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-10T06:39:02Z",
+            "last_checked": "2026-12-10T23:52:10Z",
             "observations": [
                 {
                     "key": "2050393",
                     "first_observed": "2026-11-25T12:21:13Z",
-                    "last_observed": "2026-12-10T06:39:02Z",
+                    "last_observed": "2026-12-10T23:52:10Z",
                     "flags": [
                         "sliver"
                     ],
@@ -123,7 +222,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-03T10:03:50Z",
+            "last_checked": "2026-12-10T23:54:43Z",
             "observations": []
         },
         "virustotal": {

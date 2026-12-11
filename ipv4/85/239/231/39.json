@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "85.239.231.39",
     "first_seen": "2026-11-18T21:12:18Z",
-    "last_seen": "2026-12-10T06:39:02Z",
+    "last_seen": "2026-12-10T23:52:10Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-03T10:04:42Z",
+            "last_checked": "2026-12-10T23:55:35Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:15:21Z",
@@ -52,7 +52,7 @@
                 },
                 {
                     "first_observed": "2026-12-03T10:04:42Z",
-                    "last_observed": "2026-12-03T10:04:42Z",
+                    "last_observed": "2026-12-10T23:55:35Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 1,
@@ -73,7 +73,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-03T10:01:48Z",
+            "last_checked": "2026-12-10T23:52:34Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:12:29Z",
@@ -110,6 +110,28 @@
                         ],
                         "vulns": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-10T23:52:34Z",
+                    "last_observed": "2026-12-10T23:52:34Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            31337
+                        ],
+                        "hostnames": [
+                            "vmi3294431.contaboserver.net"
+                        ],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "c2"
+                        ],
+                        "vulns": []
+                    }
                 }
             ]
         },
@@ -132,11 +154,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-03T10:06:09Z",
+            "last_checked": "2026-12-10T23:57:01Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:16:39Z",
-                    "last_observed": "2026-12-03T10:06:09Z",
+                    "last_observed": "2026-12-10T23:57:01Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS15685 casablanca int",
@@ -148,11 +170,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-25T22:22:21Z",
-            "last_error": {
-                "occurred_at": "2026-12-03T10:10:00Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-11T00:00:19Z",
             "observations": [
                 {
                     "first_observed": "2026-11-25T22:22:21Z",
@@ -188,20 +206,66 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-11T00:00:19Z",
+                    "last_observed": "2026-12-11T00:00:19Z",
+                    "data": {
+                        "org": "Contabo GmbH",
+                        "isp": "Contabo Inc.",
+                        "asn": "AS40021",
+                        "os": "Linux",
+                        "country_code": "US",
+                        "hostnames": [
+                            "vmi3294431.contaboserver.net"
+                        ],
+                        "domains": [
+                            "contaboserver.net"
+                        ],
+                        "tags": [
+                            "c2",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.0p2 Debian 7+deb13u4",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 31337,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "pqc"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "ae6559e72c3f4d4fb71f3980490f476ba9fdcf00fd5968e106aaba8355da638f",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-09T16:10:19Z",
+            "last_checked": "2026-12-10T23:52:17Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-10T06:39:02Z",
+            "last_checked": "2026-12-10T23:52:10Z",
             "observations": [
                 {
                     "key": "2034135",
                     "first_observed": "2026-11-18T21:12:18Z",
-                    "last_observed": "2026-12-10T06:39:02Z",
+                    "last_observed": "2026-12-10T23:52:10Z",
                     "flags": [
                         "sliver"
                     ],
@@ -223,7 +287,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-03T10:03:54Z",
+            "last_checked": "2026-12-10T23:54:47Z",
             "observations": []
         },
         "virustotal": {
