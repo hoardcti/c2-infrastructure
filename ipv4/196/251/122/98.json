@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "196.251.122.98",
     "first_seen": "2026-12-04T16:43:48Z",
-    "last_seen": "2026-12-11T14:20:42Z",
+    "last_seen": "2026-12-12T07:30:02Z",
     "flags": [
         "unknown stealer"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-04T16:48:51Z",
+            "last_checked": "2026-12-12T07:33:23Z",
             "observations": [
                 {
                     "first_observed": "2026-12-04T16:48:51Z",
@@ -27,11 +27,29 @@
                         "country_code": "DE",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-12T07:33:23Z",
+                    "last_observed": "2026-12-12T07:33:23Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Internetsecurity-UIP",
+                        "domain": "netutil.io",
+                        "country_code": "GB",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-04T16:46:00Z",
+            "last_checked": "2026-12-12T07:30:24Z",
             "observations": [
                 {
                     "first_observed": "2026-12-04T16:46:00Z",
@@ -45,6 +63,26 @@
                         "cpes": [
                             "cpe:/a:caddyserver:caddy",
                             "cpe:/a:golang:go"
+                        ],
+                        "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-12T07:30:24Z",
+                    "last_observed": "2026-12-12T07:30:24Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:caddyserver:caddy",
+                            "cpe:/a:golang:go",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux"
                         ],
                         "tags": [],
                         "vulns": []
@@ -71,11 +109,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-04T16:50:09Z",
+            "last_checked": "2026-12-12T07:35:10Z",
             "observations": [
                 {
                     "first_observed": "2026-12-04T16:50:09Z",
-                    "last_observed": "2026-12-04T16:50:09Z",
+                    "last_observed": "2026-12-12T07:35:10Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS61317 digital energy technologies ltd.",
@@ -88,6 +126,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-04T16:53:27Z",
+            "last_error": {
+                "occurred_at": "2026-12-12T07:38:28Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-12-04T16:53:27Z",
@@ -118,12 +160,12 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-10T23:52:17Z",
+            "last_checked": "2026-12-12T07:30:08Z",
             "observations": [
                 {
                     "key": "196.251.64.0/18",
                     "first_observed": "2026-12-04T16:43:55Z",
-                    "last_observed": "2026-12-10T23:52:17Z",
+                    "last_observed": "2026-12-12T07:30:08Z",
                     "data": {
                         "cidr": "196.251.64.0/18",
                         "sblid": "SBL678968",
@@ -133,7 +175,7 @@
                 {
                     "key": "196.251.122.0/24",
                     "first_observed": "2026-12-04T16:43:55Z",
-                    "last_observed": "2026-12-10T23:52:17Z",
+                    "last_observed": "2026-12-12T07:30:08Z",
                     "data": {
                         "cidr": "196.251.122.0/24",
                         "sblid": "SBL699622",
@@ -143,12 +185,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-11T14:20:42Z",
+            "last_checked": "2026-12-12T07:30:02Z",
             "observations": [
                 {
                     "key": "2068987",
                     "first_observed": "2026-12-04T16:43:48Z",
-                    "last_observed": "2026-12-11T14:20:42Z",
+                    "last_observed": "2026-12-12T07:30:02Z",
                     "flags": [
                         "unknown stealer"
                     ],
@@ -173,7 +215,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-04T16:48:03Z",
+            "last_checked": "2026-12-12T07:32:35Z",
             "observations": []
         },
         "virustotal": {
