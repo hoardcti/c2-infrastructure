@@ -1,0 +1,218 @@
+{
+    "schema_version": 2,
+    "ip": "43.255.158.140",
+    "first_seen": "2026-12-14T22:07:10Z",
+    "last_seen": "2026-12-14T22:07:10Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-14T22:10:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:10:27Z",
+                    "last_observed": "2026-12-14T22:10:27Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "VH Global Limited",
+                        "domain": "vh-global.net",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-14T22:07:38Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:07:38Z",
+                    "last_observed": "2026-12-14T22:07:38Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-14T22:07:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:07:19Z",
+                    "last_observed": "2026-12-14T22:07:19Z",
+                    "data": {
+                        "asn": "AS42960",
+                        "as_name": "VH Global Limited",
+                        "as_domain": "vh-global.net",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-14T22:11:48Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:11:48Z",
+                    "last_observed": "2026-12-14T22:11:48Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "HK",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-14T22:15:06Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:15:06Z",
+                    "last_observed": "2026-12-14T22:15:06Z",
+                    "data": {
+                        "org": "VH Global Limited",
+                        "isp": "VH Global Limited",
+                        "asn": "AS42960",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Ncat http proxy"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-14T22:07:17Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-14T22:07:10Z",
+            "observations": [
+                {
+                    "key": "2095038",
+                    "first_observed": "2026-12-14T22:07:10Z",
+                    "last_observed": "2026-12-14T22:07:10Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "43.255.158.140:31337",
+                        "port": 31337,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-13T22:09:47Z",
+                        "reference": null,
+                        "tags": [
+                            "c2",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-14T22:09:39Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-14T22:17:31Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:17:31Z",
+                    "last_observed": "2026-12-14T22:17:31Z",
+                    "data": {
+                        "as_owner": "VH Global Limited",
+                        "asn": 42960,
+                        "network": "43.255.156.0/22",
+                        "country": "HK",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 1,
+                            "undetected": 34,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "2ad2ad0002ad2ad00042d42d0000005d86ccb1a0567e012264097a0315d7a7",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

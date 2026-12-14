@@ -1,0 +1,202 @@
+{
+    "schema_version": 2,
+    "ip": "8.222.238.217",
+    "first_seen": "2026-12-14T22:07:10Z",
+    "last_seen": "2026-12-14T22:07:10Z",
+    "flags": [
+        "cobalt strike"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-14T22:10:23Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:10:23Z",
+                    "last_observed": "2026-12-14T22:10:23Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Alibaba Cloud (Singapore) Private Limited",
+                        "domain": "alibabacloud.com",
+                        "country_code": "SG",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-14T22:07:36Z",
+            "observations": []
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-14T22:07:18Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:07:18Z",
+                    "last_observed": "2026-12-14T22:07:18Z",
+                    "data": {
+                        "asn": "AS45102",
+                        "as_name": "Alibaba (US) Technology Co., Ltd.",
+                        "as_domain": "alibabagroup.com",
+                        "country_code": "SG",
+                        "country": "Singapore",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-14T22:11:44Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:11:44Z",
+                    "last_observed": "2026-12-14T22:11:44Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "SG",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-14T22:15:02Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:15:02Z",
+                    "last_observed": "2026-12-14T22:15:02Z",
+                    "data": {
+                        "org": "Alibaba Cloud (Singapore) Private Limited",
+                        "isp": "Alibaba (US) Technology Co., Ltd.",
+                        "asn": "AS45102",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud",
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+                                "certificate_sha256": "87f2085c32b6a2cc709b365f55873e207a9caa10bffecf2fd16d3cf9d94d390c"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-14T22:07:17Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-14T22:07:10Z",
+            "observations": [
+                {
+                    "key": "2095245",
+                    "first_observed": "2026-12-14T22:07:10Z",
+                    "last_observed": "2026-12-14T22:07:10Z",
+                    "flags": [
+                        "cobalt strike"
+                    ],
+                    "data": {
+                        "ioc": "8.222.238.217:443",
+                        "port": 443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Cobalt Strike",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-14T06:15:45Z",
+                        "reference": null,
+                        "tags": [
+                            "45102",
+                            "CobaltStrike",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-14T22:09:36Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-14T22:17:01Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-14T22:17:01Z",
+                    "last_observed": "2026-12-14T22:17:01Z",
+                    "data": {
+                        "as_owner": "Alibaba (US) Technology Co., Ltd.",
+                        "asn": 45102,
+                        "network": "8.222.0.0/15",
+                        "country": "SG",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 2,
+                            "undetected": 34,
+                            "harmless": 55,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "jarm": "29d29d00000000021c43d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
