@@ -71,7 +71,7 @@
         "shodan": {
             "last_checked": "2026-11-04T05:44:00Z",
             "last_error": {
-                "occurred_at": "2026-12-05T07:02:00Z",
+                "occurred_at": "2026-12-14T04:24:31Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": []
@@ -134,7 +134,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-07T14:04:06Z",
+            "last_checked": "2026-12-14T04:27:18Z",
             "observations": [
                 {
                     "first_observed": "2026-11-07T14:04:06Z",
@@ -157,6 +157,49 @@
                         "flagging_vendors": [
                             {
                                 "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-14T04:27:18Z",
+                    "last_observed": "2026-12-14T04:27:18Z",
+                    "data": {
+                        "as_owner": "Zenlayer Inc",
+                        "asn": 62610,
+                        "network": "107.151.248.0/21",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lumu",
                                 "category": "malicious",
                                 "result": "malicious"
                             },
