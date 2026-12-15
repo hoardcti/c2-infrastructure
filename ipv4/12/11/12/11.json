@@ -1,0 +1,183 @@
+{
+    "schema_version": 2,
+    "ip": "12.11.12.11",
+    "first_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-15T16:32:27Z",
+    "flags": [
+        "mirai"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-15T16:35:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:35:45Z",
+                    "last_observed": "2026-12-15T16:35:45Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "AT&T Enterprises, LLC",
+                        "domain": "att.com",
+                        "country_code": "US",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-15T16:32:53Z",
+            "observations": []
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-15T16:32:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:32:35Z",
+                    "last_observed": "2026-12-15T16:32:35Z",
+                    "data": {
+                        "asn": "AS7018",
+                        "as_name": "AT&T Enterprises, LLC",
+                        "as_domain": "att.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-15T16:37:03Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:37:03Z",
+                    "last_observed": "2026-12-15T16:37:03Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS7018 att services inc",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-15T16:40:21Z",
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-15T16:32:34Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-15T16:32:27Z",
+            "observations": [
+                {
+                    "key": "2097839",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "12.11.12.11:257",
+                        "port": 257,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:51:27Z",
+                        "reference": "https://bazaar.abuse.ch/sample/9008df169663a3987b7dd62d5ae24a5d2b61e650978abde357e43095fd91b2bf/",
+                        "tags": [
+                            "Mirai",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                },
+                {
+                    "key": "2097824",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "12.11.12.11:3083",
+                        "port": 3083,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:51:06Z",
+                        "reference": "https://bazaar.abuse.ch/sample/f37f4f332790b92ff222cd96d81232a473d9e40cf3fb0880f80a989cb3c4566d/",
+                        "tags": [
+                            "Mirai",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-15T16:34:57Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-15T16:43:11Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:43:11Z",
+                    "last_observed": "2026-12-15T16:43:11Z",
+                    "data": {
+                        "as_owner": "AT&T Enterprises, LLC",
+                        "asn": 7018,
+                        "network": "12.11.0.0/18",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 1,
+                            "undetected": 38,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

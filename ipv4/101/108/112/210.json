@@ -1,0 +1,157 @@
+{
+    "schema_version": 2,
+    "ip": "101.108.112.210",
+    "first_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-15T16:32:27Z",
+    "flags": [
+        "mirai"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-15T16:36:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:36:41Z",
+                    "last_observed": "2026-12-15T16:36:41Z",
+                    "data": {
+                        "abuse_confidence_score": 2,
+                        "total_reports": 6,
+                        "distinct_reporters": 6,
+                        "last_reported_at": "2026-11-29T01:03:36Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "Dynamic IP assignment for broadband service",
+                        "domain": "totidc.net",
+                        "country_code": "TH",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-15T16:33:21Z",
+            "observations": []
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-15T16:32:40Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:32:40Z",
+                    "last_observed": "2026-12-15T16:32:40Z",
+                    "data": {
+                        "asn": "AS23969",
+                        "as_name": "TOT Public Company Limited",
+                        "as_domain": "ntplc.co.th",
+                        "country_code": "TH",
+                        "country": "Thailand",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-15T16:37:59Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:37:59Z",
+                    "last_observed": "2026-12-15T16:37:59Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS23969 tot public company limited",
+                        "country_code": "TH",
+                        "pulse_count": 2,
+                        "pulses": [
+                            {
+                                "id": "6afcc006b7322d7e92ffaa37",
+                                "name": "Mirai - IOCs paquetes.xlsx 2026",
+                                "created": "2026-11-17T20:58:46.414Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "IOC",
+                                    "RENIC",
+                                    "malware",
+                                    "mirai"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b06741328475d0b113c3e77",
+                                "name": "Malware Filter - Botnet List - 24-11-2026 (Part 1)",
+                                "created": "2026-11-25T05:37:23.04Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-15T16:41:17Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:41:17Z",
+                    "last_observed": "2026-12-15T16:41:17Z",
+                    "data": {
+                        "org": "Dynamic IP assignment for broadband service",
+                        "isp": "TOT Public Company Limited",
+                        "asn": "AS23969",
+                        "os": null,
+                        "country_code": "TH",
+                        "hostnames": [
+                            "node-maa.pool-101-108.dynamic.nt-isp.net"
+                        ],
+                        "domains": [
+                            "nt-isp.net"
+                        ],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 7547,
+                                "transport": "tcp",
+                                "product": "Huawei Home Gateway TR-069"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-15T16:32:34Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-15T16:32:27Z",
+            "observations": [
+                {
+                    "key": "2097773",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "101.108.112.210:8080",
+                        "port": 8080,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:49:48Z",
+                        "reference": "https://bazaar.abuse.ch/sample/f5bf26420fc9ff50331e15626371212d7bfd4b73d5034655a073a0f669e1825b/",
+                        "tags": [
+                            "Mirai",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

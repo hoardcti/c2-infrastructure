@@ -1,0 +1,155 @@
+{
+    "schema_version": 2,
+    "ip": "131.123.50.104",
+    "first_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-15T16:32:27Z",
+    "flags": [
+        "mirai"
+    ],
+    "sources": {
+        "internetdb": {
+            "last_checked": "2026-12-15T16:33:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:33:33Z",
+                    "last_observed": "2026-12-15T16:33:33Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx"
+                        ],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-15T16:32:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:32:43Z",
+                    "last_observed": "2026-12-15T16:32:43Z",
+                    "data": {
+                        "asn": "AS200019",
+                        "as_name": "ALEXHOST S.R.L.",
+                        "as_domain": "alexhost.com",
+                        "country_code": "MD",
+                        "country": "Moldova",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-15T16:38:23Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:38:23Z",
+                    "last_observed": "2026-12-15T16:38:23Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS11050 kent state university",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-15T16:41:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:41:41Z",
+                    "last_observed": "2026-12-15T16:41:41Z",
+                    "data": {
+                        "org": "ALEXHOST S.R.L.",
+                        "isp": "ALEXHOST S.R.L.",
+                        "asn": "AS200019",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "400 The plain HTTP request was sent to HTTPS port"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-15T16:32:34Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-15T16:32:27Z",
+            "observations": [
+                {
+                    "key": "2097812",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "131.123.50.104:4444",
+                        "port": 4444,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:50:53Z",
+                        "reference": "https://bazaar.abuse.ch/sample/30c7d351e70323915566d2bb648b4313c9722b34252929a8c7050f6495ae14fc/",
+                        "tags": [
+                            "Mirai",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                },
+                {
+                    "key": "2097811",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "131.123.50.104:4454",
+                        "port": 4454,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:50:49Z",
+                        "reference": "https://bazaar.abuse.ch/sample/30c7d351e70323915566d2bb648b4313c9722b34252929a8c7050f6495ae14fc/",
+                        "tags": [
+                            "Mirai",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,132 @@
+{
+    "schema_version": 2,
+    "ip": "188.120.233.104",
+    "first_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-15T16:32:27Z",
+    "flags": [
+        "njrat"
+    ],
+    "sources": {
+        "internetdb": {
+            "last_checked": "2026-12-15T16:33:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:33:47Z",
+                    "last_observed": "2026-12-15T16:33:47Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            9312
+                        ],
+                        "hostnames": [
+                            "wizardgum.ru"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx"
+                        ],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-15T16:32:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:32:45Z",
+                    "last_observed": "2026-12-15T16:32:45Z",
+                    "data": {
+                        "asn": "AS29182",
+                        "as_name": "JSC IOT",
+                        "as_domain": "aoiot.ru",
+                        "country_code": "RU",
+                        "country": "Russia",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-15T16:38:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:38:51Z",
+                    "last_observed": "2026-12-15T16:38:51Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS29182 jsc iot",
+                        "country_code": "RU",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-15T16:42:09Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:42:09Z",
+                    "last_observed": "2026-12-15T16:42:09Z",
+                    "data": {
+                        "org": "RU-JSCIOT JSC IOT",
+                        "isp": "RU-JSCIOT JSC IOT",
+                        "asn": "AS29182",
+                        "os": null,
+                        "country_code": "RU",
+                        "hostnames": [
+                            "wizardgum.ru"
+                        ],
+                        "domains": [
+                            "wizardgum.ru"
+                        ],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "403 Forbidden"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-15T16:32:34Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-15T16:32:27Z",
+            "observations": [
+                {
+                    "key": "2097792",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "njrat"
+                    ],
+                    "data": {
+                        "ioc": "188.120.233.104:888",
+                        "port": 888,
+                        "threat_type": "botnet_cc",
+                        "malware": "NjRAT",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:50:08Z",
+                        "reference": "https://bazaar.abuse.ch/sample/9ed77b564219a22938882748a9589b8ac0ef497588844dd43721818b85ae23ca/",
+                        "tags": [
+                            "c2",
+                            "exe",
+                            "njrat"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

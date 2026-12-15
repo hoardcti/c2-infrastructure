@@ -1,0 +1,214 @@
+{
+    "schema_version": 2,
+    "ip": "146.103.40.186",
+    "first_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-15T16:32:27Z",
+    "flags": [
+        "bashlite"
+    ],
+    "sources": {
+        "internetdb": {
+            "last_checked": "2026-12-15T16:33:38Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:33:38Z",
+                    "last_observed": "2026-12-15T16:33:38Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            2222
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-15T16:32:44Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:32:44Z",
+                    "last_observed": "2026-12-15T16:32:44Z",
+                    "data": {
+                        "asn": "AS215311",
+                        "as_name": "Regxa Company for Information Technology Ltd",
+                        "as_domain": "regxa.iq",
+                        "country_code": "DE",
+                        "country": "Germany",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-15T16:38:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:38:33Z",
+                    "last_observed": "2026-12-15T16:38:33Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "BE",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-15T16:41:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:41:51Z",
+                    "last_observed": "2026-12-15T16:41:51Z",
+                    "data": {
+                        "org": "REGXA LLC",
+                        "isp": "Regxa Company for Information Technology Ltd",
+                        "asn": "AS215311",
+                        "os": "Linux",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "images.apple.com"
+                        ],
+                        "domains": [
+                            "apple.com"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "Not Found on Accelerator",
+                                "jarm": "2ad27d27d2ad27d22c42d42d000000b3f5637b66596acf2c1e3ea9e9a1b8ac",
+                                "certificate_sha256": "9c3d1364f59f3d6ed8f58c064c4ff59bbe4bfc11b13b49df823dc90c8a15b0f6",
+                                "certificate_subject": "images.apple.com",
+                                "certificate_organisation": "Apple Inc.",
+                                "certificate_issuer": "Apple Public EV Server ECC CA 1 - G1"
+                            },
+                            {
+                                "port": 2222,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 4443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00000000043d43d00043d61d8552a16bfc27547764c757449d228",
+                                "certificate_sha256": "242fb0e957710c737e510fda7b731f10b4b2d882c5a0edbb4f2b69637e249227",
+                                "certificate_issuer": "YE1"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-15T16:32:34Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-15T16:32:27Z",
+            "observations": [
+                {
+                    "key": "2097751",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "bashlite"
+                    ],
+                    "data": {
+                        "ioc": "146.103.40.186:14408",
+                        "port": 14408,
+                        "threat_type": "botnet_cc",
+                        "malware": "Bashlite",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.bashlite",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:49:27Z",
+                        "reference": "https://bazaar.abuse.ch/sample/36745739244692e943a6901ac68125e267e5c850ffd07b216368d8eb652a610b/",
+                        "tags": [
+                            "Gafgyt",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                },
+                {
+                    "key": "2097749",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "bashlite"
+                    ],
+                    "data": {
+                        "ioc": "146.103.40.186:57469",
+                        "port": 57469,
+                        "threat_type": "botnet_cc",
+                        "malware": "Bashlite",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.bashlite",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:49:25Z",
+                        "reference": "https://bazaar.abuse.ch/sample/5c0c39f265c03b449feba975f5cb7c11ed989ff367124d5a4d48a9ce3181e55c/",
+                        "tags": [
+                            "Gafgyt",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                },
+                {
+                    "key": "2097745",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "bashlite"
+                    ],
+                    "data": {
+                        "ioc": "146.103.40.186:4441",
+                        "port": 4441,
+                        "threat_type": "botnet_cc",
+                        "malware": "Bashlite",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.bashlite",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:49:20Z",
+                        "reference": "https://bazaar.abuse.ch/sample/ee1d3addb823b8c9f41be9da813465e396e1236d8e2f2d1db5f09c2ea78f47d9/",
+                        "tags": [
+                            "Gafgyt",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,172 @@
+{
+    "schema_version": 2,
+    "ip": "143.198.208.124",
+    "first_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-15T16:32:27Z",
+    "flags": [
+        "xworm"
+    ],
+    "sources": {
+        "internetdb": {
+            "last_checked": "2026-12-15T16:33:37Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:33:37Z",
+                    "last_observed": "2026-12-15T16:33:37Z",
+                    "data": {
+                        "ports": [
+                            25,
+                            111,
+                            123
+                        ],
+                        "hostnames": [
+                            "prod-rdnsresolver23.sgp1.internal.digitalocean.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:ntp:ntp:3",
+                            "cpe:/a:postfix:postfix"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "self-signed",
+                            "starttls"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-15T16:32:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:32:43Z",
+                    "last_observed": "2026-12-15T16:32:43Z",
+                    "data": {
+                        "asn": "AS14061",
+                        "as_name": "DigitalOcean, LLC",
+                        "as_domain": "digitalocean.com",
+                        "country_code": "SG",
+                        "country": "Singapore",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-15T16:38:31Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:38:31Z",
+                    "last_observed": "2026-12-15T16:38:31Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS14061 digitalocean  llc",
+                        "country_code": "SG",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-15T16:41:49Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-15T16:41:49Z",
+                    "last_observed": "2026-12-15T16:41:49Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [
+                            "prod-rdnsresolver23.sgp1.internal.digitalocean.com"
+                        ],
+                        "domains": [
+                            "digitalocean.com"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "self-signed",
+                            "starttls"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 25,
+                                "transport": "tcp",
+                                "product": "Postfix smtpd",
+                                "tags": [
+                                    "cloud",
+                                    "self-signed",
+                                    "starttls"
+                                ],
+                                "certificate_sha256": "c950ed653346f85214c04425479b4bce9784b3ea3140eefe4e3ec644a654e17e",
+                                "certificate_subject": "prod-rdnsresolver23.sgp1.internal.digitalocean.com",
+                                "certificate_issuer": "prod-rdnsresolver23.sgp1.internal.digitalocean.com"
+                            },
+                            {
+                                "port": 111,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 111,
+                                "transport": "udp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 123,
+                                "transport": "udp",
+                                "product": "ntpd",
+                                "version": "3",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-15T16:32:34Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-15T16:32:27Z",
+            "observations": [
+                {
+                    "key": "2097815",
+                    "first_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-15T16:32:27Z",
+                    "flags": [
+                        "xworm"
+                    ],
+                    "data": {
+                        "ioc": "143.198.208.124:1234",
+                        "port": 1234,
+                        "threat_type": "botnet_cc",
+                        "malware": "XWorm",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.xworm",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-15T00:50:56Z",
+                        "reference": "https://bazaar.abuse.ch/sample/1f002be3e2c89853aab023bcfac564bf6a2f0fe4d3ff936444594964413b6fba/",
+                        "tags": [
+                            "XWorm",
+                            "c2",
+                            "exe"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
