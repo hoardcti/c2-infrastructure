@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "159.223.38.12",
     "first_seen": "2026-12-09T16:10:12Z",
-    "last_seen": "2026-12-16T07:55:19Z",
+    "last_seen": "2026-12-16T18:45:10Z",
     "flags": [
         "asyncrat"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-09T16:13:45Z",
+            "last_checked": "2026-12-16T18:48:39Z",
             "observations": [
                 {
                     "first_observed": "2026-12-09T16:13:45Z",
-                    "last_observed": "2026-12-09T16:13:45Z",
+                    "last_observed": "2026-12-16T18:48:39Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-09T16:10:42Z",
+            "last_checked": "2026-12-16T18:45:34Z",
             "observations": [
                 {
                     "first_observed": "2026-12-09T16:10:42Z",
@@ -63,6 +63,38 @@
                             "CVE-2025-23419"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-16T18:45:34Z",
+                    "last_observed": "2026-12-16T18:45:34Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443
+                        ],
+                        "hostnames": [
+                            "ffg.best",
+                            "www.ffg.best"
+                        ],
+                        "cpes": [
+                            "cpe:/a:expressjs:express",
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/a:nodejs:node.js",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
                 }
             ]
         },
@@ -85,11 +117,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-09T16:15:03Z",
+            "last_checked": "2026-12-16T18:49:57Z",
             "observations": [
                 {
                     "first_observed": "2026-12-09T16:15:03Z",
-                    "last_observed": "2026-12-09T16:15:03Z",
+                    "last_observed": "2026-12-16T18:49:57Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS14061 digitalocean  llc",
@@ -101,7 +133,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-09T16:18:21Z",
+            "last_checked": "2026-12-16T18:53:15Z",
             "observations": [
                 {
                     "first_observed": "2026-12-09T16:18:21Z",
@@ -165,6 +197,71 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-16T18:53:15Z",
+                    "last_observed": "2026-12-16T18:53:15Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": "Ubuntu",
+                        "country_code": "SG",
+                        "hostnames": [
+                            "ffg.best",
+                            "www.ffg.best"
+                        ],
+                        "domains": [
+                            "ffg.best"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "cloud",
+                                    "eol-product"
+                                ],
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "cloud",
+                                    "eol-product"
+                                ],
+                                "http_title": "FIREFLY",
+                                "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "3c4f0ce5c7eb07066632a0fe2931354705fbebcc461700ea1f87de448a9108b7",
+                                "certificate_subject": "ffg.best",
+                                "certificate_issuer": "YE2"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -173,12 +270,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-16T07:55:19Z",
+            "last_checked": "2026-12-16T18:45:10Z",
             "observations": [
                 {
                     "key": "2085932",
                     "first_observed": "2026-12-09T16:10:12Z",
-                    "last_observed": "2026-12-16T07:55:19Z",
+                    "last_observed": "2026-12-16T18:45:10Z",
                     "flags": [
                         "asyncrat"
                     ],

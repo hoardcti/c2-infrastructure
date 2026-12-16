@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "101.255.107.121",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-16T07:55:19Z",
+    "last_seen": "2026-12-16T18:45:10Z",
     "flags": [
         "mirai"
     ],
@@ -169,16 +169,16 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-15T16:32:34Z",
+            "last_checked": "2026-12-16T18:45:17Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-16T07:55:19Z",
+            "last_checked": "2026-12-16T18:45:10Z",
             "observations": [
                 {
                     "key": "2097774",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-16T07:55:19Z",
+                    "last_observed": "2026-12-16T18:45:10Z",
                     "flags": [
                         "mirai"
                     ],
@@ -203,6 +203,64 @@
         "urlhaus": {
             "last_checked": "2026-12-16T07:58:05Z",
             "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-16T18:55:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-16T18:55:39Z",
+                    "last_observed": "2026-12-16T18:55:39Z",
+                    "data": {
+                        "as_owner": "PT Remala Abadi",
+                        "asn": 38511,
+                        "network": "101.255.64.0/18",
+                        "country": "ID",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 1,
+                            "undetected": 34,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
         }
     }
 }
