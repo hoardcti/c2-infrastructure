@@ -2,11 +2,34 @@
     "schema_version": 2,
     "ip": "198.251.91.148",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-16T07:55:19Z",
     "flags": [
         "meterpreter"
     ],
     "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-16T07:59:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-16T07:59:19Z",
+                    "last_observed": "2026-12-16T07:59:19Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "RouterHosting LLC",
+                        "domain": "cloudzy.com",
+                        "country_code": "CH",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
         "internetdb": {
             "last_checked": "2026-12-15T16:33:50Z",
             "observations": []
@@ -116,17 +139,24 @@
                 }
             ]
         },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-16T08:03:15Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
         "spamhaus": {
             "last_checked": "2026-12-15T16:32:34Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-15T16:32:27Z",
+            "last_checked": "2026-12-16T07:55:19Z",
             "observations": [
                 {
                     "key": "2097832",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-16T07:55:19Z",
                     "flags": [
                         "meterpreter"
                     ],
@@ -149,7 +179,7 @@
                 {
                     "key": "2097831",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-16T07:55:19Z",
                     "flags": [
                         "meterpreter"
                     ],

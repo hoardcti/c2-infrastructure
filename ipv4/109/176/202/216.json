@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "109.176.202.216",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-16T07:55:19Z",
     "flags": [
         "xworm"
     ],
@@ -142,12 +142,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-15T16:32:27Z",
+            "last_checked": "2026-12-16T07:55:19Z",
             "observations": [
                 {
                     "key": "2097856",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-16T07:55:19Z",
                     "flags": [
                         "xworm"
                     ],
@@ -164,6 +164,37 @@
                             "XWorm",
                             "c2",
                             "exe"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-16T07:58:17Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-16T07:58:17Z",
+                    "last_observed": "2026-12-16T07:58:17Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/109.176.202.216/",
+                        "first_seen": "2025-06-17T21:12:04Z",
+                        "url_count": 1,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "3563239",
+                                "url": "http://109.176.202.216:8000/external.exe",
+                                "status": "offline",
+                                "date_added": "2025-06-17T21:17:18Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "AsyncRAT",
+                                    "opendir"
+                                ]
+                            }
                         ]
                     }
                 }

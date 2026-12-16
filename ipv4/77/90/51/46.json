@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "77.90.51.46",
     "first_seen": "2026-11-30T20:58:55Z",
-    "last_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-16T07:55:19Z",
     "flags": [
         "sliver"
     ],
@@ -290,7 +290,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-08T04:14:58Z",
+            "last_checked": "2026-12-16T08:03:41Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:09:13Z",
@@ -421,20 +421,91 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-16T08:03:41Z",
+                    "last_observed": "2026-12-16T08:03:41Z",
+                    "data": {
+                        "org": "GHOSTnet GmbH",
+                        "isp": "Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG",
+                        "asn": "AS48314",
+                        "os": null,
+                        "country_code": "DE",
+                        "hostnames": [
+                            "46.51.90.77.hostbrr.com"
+                        ],
+                        "domains": [
+                            "hostbrr.com"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.28.3",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "pqc"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "464c988b3e52bde7999cb76869e22b275da947b446d5b8b9a38019cded1d8bca",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "a253d7b20187ab22f26eb95290089aa0af59ad75bed720334e804800b99fbd5b",
+                                "certificate_subject": "WIN-SNF1RNF0I2T",
+                                "certificate_issuer": "WIN-SNF1RNF0I2T"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-14T22:07:17Z",
+            "last_checked": "2026-12-16T07:55:26Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-15T16:32:27Z",
+            "last_checked": "2026-12-16T07:55:19Z",
             "observations": [
                 {
                     "key": "2061320",
                     "first_observed": "2026-11-30T20:58:55Z",
-                    "last_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-16T07:55:19Z",
                     "flags": [
                         "sliver"
                     ],

@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "5.175.140.29",
     "first_seen": "2026-12-08T04:07:17Z",
-    "last_seen": "2026-12-15T16:32:27Z",
+    "last_seen": "2026-12-16T07:55:19Z",
     "flags": [
         "unknown stealer"
     ],
@@ -110,23 +110,89 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-12-08T04:14:52Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-16T08:03:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-16T08:03:35Z",
+                    "last_observed": "2026-12-16T08:03:35Z",
+                    "data": {
+                        "org": "Ryzehosting",
+                        "isp": "Ryzehosting Finn Hess trading as Ryzehosting",
+                        "asn": "AS215136",
+                        "os": null,
+                        "country_code": "DE",
+                        "hostnames": [
+                            "static.29.140.175.5.clients.Tools.com",
+                            "static.29.140.175.5.clients.ryzehosting.com",
+                            "whack.st"
+                        ],
+                        "domains": [
+                            "Tools.com",
+                            "ryzehosting.com",
+                            "whack.st"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.2p1 Debian 2+deb12u10",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.22.1",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "WeedHack"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.22.1",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "WeedHack",
+                                "jarm": "27d27d27d00027d00042d42d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "b742c5bd9a75ed25ed6c3693758864f006bdad40ed84b2c78bc0291773f21c83",
+                                "certificate_subject": "whack.st",
+                                "certificate_issuer": "YE2"
+                            },
+                            {
+                                "port": 7777,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-14T22:07:17Z",
+            "last_checked": "2026-12-16T07:55:26Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-15T16:32:27Z",
+            "last_checked": "2026-12-16T07:55:19Z",
             "observations": [
                 {
                     "key": "2081058",
                     "first_observed": "2026-12-08T04:07:17Z",
-                    "last_observed": "2026-12-15T16:32:27Z",
+                    "last_observed": "2026-12-16T07:55:19Z",
                     "flags": [
                         "unknown stealer"
                     ],
