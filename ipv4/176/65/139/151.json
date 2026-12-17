@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "176.65.139.151",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-16T18:45:10Z",
+    "last_seen": "2026-12-17T00:48:00Z",
     "flags": [
         "mirai"
     ],
@@ -1177,12 +1177,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-16T18:45:10Z",
+            "last_checked": "2026-12-17T00:48:00Z",
             "observations": [
                 {
                     "key": "2097804",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-16T18:45:10Z",
+                    "last_observed": "2026-12-17T00:48:00Z",
                     "flags": [
                         "mirai"
                     ],
@@ -1205,7 +1205,7 @@
                 {
                     "key": "2097803",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-16T18:45:10Z",
+                    "last_observed": "2026-12-17T00:48:00Z",
                     "flags": [
                         "mirai"
                     ],
@@ -1228,7 +1228,7 @@
                 {
                     "key": "2097801",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-16T18:45:10Z",
+                    "last_observed": "2026-12-17T00:48:00Z",
                     "flags": [
                         "mirai"
                     ],
@@ -1251,7 +1251,7 @@
                 {
                     "key": "2097797",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-16T18:45:10Z",
+                    "last_observed": "2026-12-17T00:48:00Z",
                     "flags": [
                         "mirai"
                     ],
@@ -1274,7 +1274,7 @@
                 {
                     "key": "2097796",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-16T18:45:10Z",
+                    "last_observed": "2026-12-17T00:48:00Z",
                     "flags": [
                         "mirai"
                     ],
@@ -1880,6 +1880,135 @@
                                     "elf",
                                     "ua-wget"
                                 ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "virustotal": {
+            "last_checked": "2026-12-17T00:58:55Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-17T00:58:55Z",
+                    "last_observed": "2026-12-17T00:58:55Z",
+                    "data": {
+                        "as_owner": "Storm Industries LLC",
+                        "asn": 219502,
+                        "network": "176.65.139.0/24",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -17,
+                        "analysis_stats": {
+                            "malicious": 15,
+                            "suspicious": 2,
+                            "undetected": 29,
+                            "harmless": 46,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Certego",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "ESET",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Emsisoft",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Sophos",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Synthient",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "VIPRE",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "phishing"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 7
+                        },
+                        "tags": [],
+                        "crowdsourced_context": [
+                            {
+                                "source": "Guardpot",
+                                "title": "SSH brute-force login attempts",
+                                "severity": "high"
+                            },
+                            {
+                                "source": "Synthient",
+                                "title": "ADB.Exploitation",
+                                "severity": "high"
                             }
                         ]
                     }

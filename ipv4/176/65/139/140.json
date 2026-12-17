@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "176.65.139.140",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-16T18:45:10Z",
+    "last_seen": "2026-12-17T00:48:00Z",
     "flags": [
         "mirai"
     ],
@@ -1164,12 +1164,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-16T18:45:10Z",
+            "last_checked": "2026-12-17T00:48:00Z",
             "observations": [
                 {
                     "key": "2097808",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-16T18:45:10Z",
+                    "last_observed": "2026-12-17T00:48:00Z",
                     "flags": [
                         "mirai"
                     ],
@@ -1466,6 +1466,121 @@
                                     "elf",
                                     "ua-wget"
                                 ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "virustotal": {
+            "last_checked": "2026-12-17T00:58:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-17T00:58:39Z",
+                    "last_observed": "2026-12-17T00:58:39Z",
+                    "data": {
+                        "as_owner": "Storm Industries LLC",
+                        "asn": 219502,
+                        "network": "176.65.139.0/24",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -15,
+                        "analysis_stats": {
+                            "malicious": 13,
+                            "suspicious": 2,
+                            "undetected": 30,
+                            "harmless": 47,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Certego",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Emsisoft",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Sophos",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "VIPRE",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 5
+                        },
+                        "tags": [],
+                        "jarm": "15d3fd16d29d29d00042d43d0000009ec686233a4398bea334ba5e62e34a01",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Guardpot",
+                                "title": "Web application brute-force login attempts",
+                                "severity": "low"
                             }
                         ]
                     }
