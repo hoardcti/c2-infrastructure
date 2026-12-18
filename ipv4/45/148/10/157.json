@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "45.148.10.157",
     "first_seen": "2026-11-26T14:50:36Z",
-    "last_seen": "2026-12-18T11:00:31Z",
+    "last_seen": "2026-12-18T16:44:03Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-11T14:24:15Z",
+            "last_checked": "2026-12-18T16:47:39Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T14:53:30Z",
@@ -63,11 +63,29 @@
                         "country_code": "NL",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-18T16:47:39Z",
+                    "last_observed": "2026-12-18T16:47:39Z",
+                    "data": {
+                        "abuse_confidence_score": 100,
+                        "total_reports": 141675,
+                        "distinct_reporters": 944,
+                        "last_reported_at": "2026-12-18T03:06:09Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "TECHOFF SRV LIMITED",
+                        "domain": "dmzhost.co",
+                        "country_code": "NL",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-11T14:21:09Z",
+            "last_checked": "2026-12-18T16:44:31Z",
             "observations": [
                 {
                     "first_observed": "2026-12-04T07:09:37Z",
@@ -160,6 +178,79 @@
                             "CVE-2026-97208"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-18T16:44:31Z",
+                    "last_observed": "2026-12-18T16:44:31Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            2222,
+                            4022,
+                            8080,
+                            8443,
+                            9999
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:caddyserver:caddy",
+                            "cpe:/a:gitea:gitea",
+                            "cpe:/a:gitea:gitea:1.24.6",
+                            "cpe:/a:golang:go",
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/a:openbsd:openssh:for_Windows_9.5",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "pqc",
+                            "scanner",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2025-68938",
+                            "CVE-2025-69413",
+                            "CVE-2026-0798",
+                            "CVE-2026-101023",
+                            "CVE-2026-101027",
+                            "CVE-2026-101029",
+                            "CVE-2026-103059",
+                            "CVE-2026-103667",
+                            "CVE-2026-103670",
+                            "CVE-2026-104626",
+                            "CVE-2026-104632",
+                            "CVE-2026-104633",
+                            "CVE-2026-104636",
+                            "CVE-2026-105267",
+                            "CVE-2026-105268",
+                            "CVE-2026-20736",
+                            "CVE-2026-20750",
+                            "CVE-2026-20800",
+                            "CVE-2026-20883",
+                            "CVE-2026-20888",
+                            "CVE-2026-20897",
+                            "CVE-2026-20904",
+                            "CVE-2026-20912",
+                            "CVE-2026-60004",
+                            "CVE-2026-70357",
+                            "CVE-2026-73278",
+                            "CVE-2026-79960",
+                            "CVE-2026-86684",
+                            "CVE-2026-89430",
+                            "CVE-2026-94205",
+                            "CVE-2026-95106",
+                            "CVE-2026-95112",
+                            "CVE-2026-96399",
+                            "CVE-2026-96400",
+                            "CVE-2026-96404",
+                            "CVE-2026-96580",
+                            "CVE-2026-96589",
+                            "CVE-2026-96594",
+                            "CVE-2026-97208"
+                        ]
+                    }
                 }
             ]
         },
@@ -182,7 +273,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-11T14:25:35Z",
+            "last_checked": "2026-12-18T16:48:59Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T14:54:50Z",
@@ -2088,13 +2179,664 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-18T16:48:59Z",
+                    "last_observed": "2026-12-18T16:48:59Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS48090 pptechnology limited",
+                        "country_code": "NL",
+                        "pulse_count": 50,
+                        "pulses": [
+                            {
+                                "id": "60ece5998a5b54a5ffe75cb4",
+                                "name": "SSH Brute-Force Honeypot Live",
+                                "created": "2021-07-13T01:00:09.665Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "Brute-Force",
+                                    "Bruteforce",
+                                    "Honeypot",
+                                    "SSH"
+                                ],
+                                "malware_families": [
+                                    "#LowFi:BRUTE:Win32/Iminent",
+                                    "SSH Brute-Force"
+                                ]
+                            },
+                            {
+                                "id": "63456c2a30b92337ea1670e0",
+                                "name": "IOC Records Provided by @NextRayAI",
+                                "created": "2022-10-11T13:14:18.676Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "Nextray",
+                                    "cyber security",
+                                    "ioc",
+                                    "malicious",
+                                    "phishing"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "69ebf39bde367f38c467c3ea",
+                                "name": "HoneyAI — SSH + Web Honeypot Live Feed",
+                                "created": "2026-04-24T22:50:03.908Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "automated",
+                                    "brute-force",
+                                    "cowrie",
+                                    "honeypot",
+                                    "opencanary",
+                                    "raspberry-pi",
+                                    "scanner",
+                                    "ssh"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6a25eaaa9642df5ba8b23117",
+                                "name": "Live Feed HoneyNet",
+                                "created": "2026-06-07T22:03:22.469Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "honeypot",
+                                    "tpot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6a9d7f1d7d121309b763a062",
+                                "name": "T-Pot CrowdSec Banned IPs",
+                                "created": "2026-09-06T14:56:22.741Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "CrowdSec",
+                                    "Honeypot",
+                                    "T-Pot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6ac13ae75bd5969edd2d1398",
+                                "name": "GAS85/ssh-auth-logger honeypot: SSH/Telnet brute-force sources",
+                                "created": "2026-10-03T17:26:59.798Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "brute-force",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "telnet"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6ae68487197f0ea2bf0b6607",
+                                "name": "SSH & Telnet → Attacker IPs - Australia - November 2026",
+                                "created": "2026-11-01T00:15:03.468Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "honeypot",
+                                    "ssh",
+                                    "telnet",
+                                    "tpot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6ae6881330146288cb193a14",
+                                "name": "Honeypot Data – T-Pot - Sydney, Australia - November 2026",
+                                "created": "2026-11-01T00:30:11.248Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "cowrie",
+                                    "dionaea",
+                                    "fatt",
+                                    "honeypot",
+                                    "honeytrap",
+                                    "mailoney",
+                                    "p0f",
+                                    "sensor-tagged",
+                                    "sentrypeer",
+                                    "suricata",
+                                    "tanner",
+                                    "tpot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af10f30901493d4b57c3804",
+                                "name": "2026-11-08 Fail2Ban 858ce5d7-9988-46d0-b074-f787ebe55ff6",
+                                "created": "2026-11-09T00:09:20.604Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af1103e7162de2960525442",
+                                "name": "2026-11-08 Fail2Ban 4267eeb5-f403-46a2-8f25-8794f33242ce",
+                                "created": "2026-11-09T00:13:50.528Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af18232c7a5b6707d403146",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-08",
+                                "created": "2026-11-09T08:20:02.868Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af1c9028a382d793c931c02",
+                                "name": "SSH honeypot logs for 2026-11-09",
+                                "created": "2026-11-09T13:22:10.905Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af25e82b66d29ac8b8dce72",
+                                "name": "Rimba Siber (Malaysia) SSH Attacker Hosts for 2026-11-09",
+                                "created": "2026-11-10T00:00:02.809Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "RimbaSiber",
+                                    "honeypot",
+                                    "scanners",
+                                    "ssh"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af260d94279fd99cbc20aa5",
+                                "name": "2026-11-09 Fail2Ban bd9930d1-f393-43e2-b44e-c9f5b6c01ac9",
+                                "created": "2026-11-10T00:10:01.571Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af2612c6161c6cbb7a50ece",
+                                "name": "2026-11-09 Fail2Ban 70b680ee-0834-485c-b2f8-92958d1b4e13",
+                                "created": "2026-11-10T00:11:24.424Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af2915b923ef6cdc16ee5a6",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-10T03:36:59.532Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af2d3b22e27f6731f090d40",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-09",
+                                "created": "2026-11-10T08:20:01.988Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af3b001cda2965f09ab7243",
+                                "name": "Rimba Siber (Malaysia) SSH Attacker Hosts for 2026-11-10",
+                                "created": "2026-11-11T00:00:01.974Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "RimbaSiber",
+                                    "honeypot",
+                                    "scanners",
+                                    "ssh"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af425327f31e5cb04752ba1",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-10",
+                                "created": "2026-11-11T08:20:02.118Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af46bb94e588667ae5e927f",
+                                "name": "SSH honeypot logs for 2026-11-11",
+                                "created": "2026-11-11T13:20:57.492Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af470e27d9dae8e4e220c15",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-11T13:42:58.746Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af50182531c6bd1b9345ab0",
+                                "name": "Rimba Siber (Malaysia) SSH Attacker Hosts for 2026-11-11",
+                                "created": "2026-11-12T00:00:02.069Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "RimbaSiber",
+                                    "honeypot",
+                                    "scanners",
+                                    "ssh"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af5355e9441dc11c66a9884",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-12T03:41:17.817Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af576b3db96d551dac8189a",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-11",
+                                "created": "2026-11-12T08:20:02.987Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af5bd458f22304274c7f97a",
+                                "name": "SSH honeypot logs for 2026-11-12",
+                                "created": "2026-11-12T13:21:09.393Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af685e64366397e68447974",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-13T03:37:10.251Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af6c832009e3ee377485546",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-12",
+                                "created": "2026-11-13T08:20:02.391Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af70ea806da425e800dc021",
+                                "name": "SSH honeypot logs for 2026-11-13",
+                                "created": "2026-11-13T13:20:40.885Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af75946d5465d3283992748",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-13T18:39:02.379Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af7a4827ab7a6277dda2c01",
+                                "name": "Rimba Siber (Malaysia) SSH Attacker Hosts for 2026-11-13",
+                                "created": "2026-11-14T00:00:02.467Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "RimbaSiber",
+                                    "honeypot",
+                                    "scanners",
+                                    "ssh"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af819b285cd3d4c4bb9cf58",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-13",
+                                "created": "2026-11-14T08:20:02.572Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af8603658032dc6f5999f8a",
+                                "name": "SSH honeypot logs for 2026-11-14",
+                                "created": "2026-11-14T13:20:54.649Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af8f15d7294251261436970",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-14T23:40:13.401Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af8f602475df446b0e6dd16",
+                                "name": "Rimba Siber (Malaysia) SSH Attacker Hosts for 2026-11-14",
+                                "created": "2026-11-15T00:00:02.706Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "RimbaSiber",
+                                    "honeypot",
+                                    "scanners",
+                                    "ssh"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6af9b1a5f1a92ef79ebea12f",
+                                "name": "SSH honeypot logs for 2026-11-15",
+                                "created": "2026-11-15T13:20:37.088Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afa4782cd0d25546aaedf55",
+                                "name": "Rimba Siber (Malaysia) SSH Attacker Hosts for 2026-11-15",
+                                "created": "2026-11-16T00:00:02.037Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "RimbaSiber",
+                                    "honeypot",
+                                    "scanners",
+                                    "ssh"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afa49e43a0f56862c7dc1c1",
+                                "name": "2026-11-15 Fail2Ban f406246e-5ff6-403c-bc7b-edbc4d69a244",
+                                "created": "2026-11-16T00:10:12.892Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afabcb254b9c3a582985cf8",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-15",
+                                "created": "2026-11-16T08:20:02.247Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afb0326a2b1968c868b2867",
+                                "name": "SSH honeypot logs for 2026-11-16",
+                                "created": "2026-11-16T13:20:38.402Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afb082b284e17275a79fd2c",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-16T13:42:03.685Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afb9af2ca67bc355d74645e",
+                                "name": "2026-11-16 Fail2Ban 88c4fcb8-a821-42bc-a149-8624f255bf28",
+                                "created": "2026-11-17T00:08:18.93Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afb9b43d0e955d83bd06332",
+                                "name": "2026-11-16 Fail2Ban 156865d5-c737-429b-8939-f41b0a54d22d",
+                                "created": "2026-11-17T00:09:39.162Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afc0e32b7fe354d0590de06",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-16",
+                                "created": "2026-11-17T08:20:02.858Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afc54e55bd62ab868200a42",
+                                "name": "SSH honeypot logs for 2026-11-17",
+                                "created": "2026-11-17T13:21:41.697Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "SSH",
+                                    "bruteforce",
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afca01e1a275ee1387bc577",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-17T18:42:38.729Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afcec8cac149e81f6a1719c",
+                                "name": "2026-11-17 Fail2Ban b0c12c3d-32fe-4ca4-ac5e-e44dc1c4eb07",
+                                "created": "2026-11-18T00:08:44.397Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afd1dc4af7dd5e8442b8e7e",
+                                "name": "Bruteforce SSH port 22 (S3)",
+                                "created": "2026-11-18T03:38:44.688Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "bruteforce",
+                                    "honeypot",
+                                    "scan",
+                                    "ssh",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afd5fb2694d9659cc2eefc8",
+                                "name": "Vultr Tokyo (Japan) SSH Bruteforce Hosts for 2026-11-17",
+                                "created": "2026-11-18T08:20:02.898Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "bruteforce",
+                                    "honeypot",
+                                    "ssh",
+                                    "vultr"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afd896801aa8d2bfeae2f70",
+                                "name": "IPSum Malware List",
+                                "created": "2026-11-18T11:17:56.841Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "ip number",
+                                    "ipsum threat"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afd896cfbd12797a7f4e907",
+                                "name": "IPSum Malware List",
+                                "created": "2026-11-18T11:18:01.351Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "ip number",
+                                    "ipsum threat"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "shodan": {
             "last_checked": "2026-12-04T07:17:12Z",
             "last_error": {
-                "occurred_at": "2026-12-11T14:29:26Z",
+                "occurred_at": "2026-12-18T16:52:15Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": [
@@ -2185,12 +2927,12 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-17T14:10:21Z",
+            "last_checked": "2026-12-18T16:44:10Z",
             "observations": [
                 {
                     "key": "45.148.10.0/24",
                     "first_observed": "2026-11-26T14:50:42Z",
-                    "last_observed": "2026-12-17T14:10:21Z",
+                    "last_observed": "2026-12-18T16:44:10Z",
                     "data": {
                         "cidr": "45.148.10.0/24",
                         "sblid": "SBL678435",
@@ -2200,12 +2942,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-18T11:00:31Z",
+            "last_checked": "2026-12-18T16:44:03Z",
             "observations": [
                 {
                     "key": "2053765",
                     "first_observed": "2026-11-26T14:50:36Z",
-                    "last_observed": "2026-12-18T11:00:31Z",
+                    "last_observed": "2026-12-18T16:44:03Z",
                     "flags": [
                         "sliver"
                     ],
@@ -2227,7 +2969,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-11T14:23:27Z",
+            "last_checked": "2026-12-18T16:46:51Z",
             "observations": []
         },
         "virustotal": {
