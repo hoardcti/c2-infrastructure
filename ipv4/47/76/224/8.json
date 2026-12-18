@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "47.76.224.8",
     "first_seen": "2026-12-10T23:52:10Z",
-    "last_seen": "2026-12-17T23:27:02Z",
+    "last_seen": "2026-12-18T04:41:15Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-10T23:55:15Z",
+            "last_checked": "2026-12-18T04:44:09Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:55:15Z",
-                    "last_observed": "2026-12-10T23:55:15Z",
+                    "last_observed": "2026-12-18T04:44:09Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-10T23:52:24Z",
+            "last_checked": "2026-12-18T04:41:18Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:52:24Z",
@@ -48,6 +48,32 @@
                         "cpes": [
                             "cpe:/a:f5:nginx:1.24.0",
                             "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "eol-product"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-18T04:41:18Z",
+                    "last_observed": "2026-12-18T04:41:18Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443
+                        ],
+                        "hostnames": [
+                            "zj.v3dns.cc"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.24.0",
                             "cpe:/o:canonical:ubuntu_linux",
                             "cpe:/o:linux:linux_kernel"
                         ],
@@ -82,11 +108,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-10T23:56:33Z",
+            "last_checked": "2026-12-18T04:45:28Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:56:33Z",
-                    "last_observed": "2026-12-10T23:56:33Z",
+                    "last_observed": "2026-12-18T04:45:28Z",
                     "data": {
                         "reputation": 0,
                         "asn": "ASNone ",
@@ -99,6 +125,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-10T23:59:59Z",
+            "last_error": {
+                "occurred_at": "2026-12-18T04:48:55Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:59:59Z",
@@ -160,12 +190,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-17T23:27:02Z",
+            "last_checked": "2026-12-18T04:41:15Z",
             "observations": [
                 {
                     "key": "2086834",
                     "first_observed": "2026-12-10T23:52:10Z",
-                    "last_observed": "2026-12-17T23:27:02Z",
+                    "last_observed": "2026-12-18T04:41:15Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -189,7 +219,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-10T23:54:27Z",
+            "last_checked": "2026-12-18T04:43:21Z",
             "observations": []
         },
         "virustotal": {

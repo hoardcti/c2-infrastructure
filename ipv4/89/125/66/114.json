@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "89.125.66.114",
     "first_seen": "2026-11-18T21:12:18Z",
-    "last_seen": "2026-12-17T23:27:02Z",
+    "last_seen": "2026-12-18T04:41:15Z",
     "flags": [
         "cobalt strike"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-10T23:55:37Z",
+            "last_checked": "2026-12-18T04:44:31Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:15:23Z",
-                    "last_observed": "2026-12-10T23:55:37Z",
+                    "last_observed": "2026-12-18T04:44:31Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -33,7 +33,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-10T23:52:35Z",
+            "last_checked": "2026-12-18T04:41:29Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:12:30Z",
@@ -89,6 +89,30 @@
                             "CVE-2025-23419"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-18T04:41:29Z",
+                    "last_observed": "2026-12-18T04:41:29Z",
+                    "data": {
+                        "ports": [
+                            443
+                        ],
+                        "hostnames": [
+                            "114.66.125.89.nl217.servers.guru",
+                            "dnsupdatezone.net"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.22.1",
+                            "cpe:/a:helpsystems:cobalt_strike"
+                        ],
+                        "tags": [
+                            "eol-product"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
                 }
             ]
         },
@@ -111,11 +135,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-10T23:57:03Z",
+            "last_checked": "2026-12-18T04:45:58Z",
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:16:41Z",
-                    "last_observed": "2026-12-10T23:57:03Z",
+                    "last_observed": "2026-12-18T04:45:58Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS25441 imagine communications group limited",
@@ -128,6 +152,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-11T00:00:21Z",
+            "last_error": {
+                "occurred_at": "2026-12-18T04:49:17Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-18T21:20:41Z",
@@ -242,12 +270,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-17T23:27:02Z",
+            "last_checked": "2026-12-18T04:41:15Z",
             "observations": [
                 {
                     "key": "2034484",
                     "first_observed": "2026-11-18T21:12:18Z",
-                    "last_observed": "2026-12-17T23:27:02Z",
+                    "last_observed": "2026-12-18T04:41:15Z",
                     "flags": [
                         "cobalt strike"
                     ],
@@ -269,7 +297,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-10T23:54:49Z",
+            "last_checked": "2026-12-18T04:43:43Z",
             "observations": []
         },
         "virustotal": {

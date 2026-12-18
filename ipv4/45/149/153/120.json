@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "45.149.153.120",
     "first_seen": "2026-12-10T23:52:10Z",
-    "last_seen": "2026-12-17T23:27:02Z",
+    "last_seen": "2026-12-18T04:41:15Z",
     "flags": [
         "purerat"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-10T23:55:11Z",
+            "last_checked": "2026-12-18T04:44:05Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:55:11Z",
-                    "last_observed": "2026-12-10T23:55:11Z",
+                    "last_observed": "2026-12-18T04:44:05Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-10T23:52:22Z",
+            "last_checked": "2026-12-18T04:41:16Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:52:22Z",
@@ -46,6 +46,26 @@
                             "cpe:/o:canonical:ubuntu_linux"
                         ],
                         "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-18T04:41:16Z",
+                    "last_observed": "2026-12-18T04:41:16Z",
+                    "data": {
+                        "ports": [
+                            443,
+                            5985
+                        ],
+                        "hostnames": [
+                            "api.purecoder.io",
+                            "api1.purecoder.io",
+                            "api2.purecoder.io"
+                        ],
+                        "cpes": [],
+                        "tags": [
+                            "self-signed"
+                        ],
                         "vulns": []
                     }
                 }
@@ -70,11 +90,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-10T23:56:29Z",
+            "last_checked": "2026-12-18T04:45:24Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:56:29Z",
-                    "last_observed": "2026-12-10T23:56:29Z",
+                    "last_observed": "2026-12-18T04:45:24Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS1299 telia company ab",
@@ -108,23 +128,64 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-12-10T23:59:55Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-18T04:48:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T04:48:51Z",
+                    "last_observed": "2026-12-18T04:48:51Z",
+                    "data": {
+                        "org": "RazeHost",
+                        "isp": "BB Host LTDA",
+                        "asn": "AS265919",
+                        "os": null,
+                        "country_code": "GB",
+                        "hostnames": [
+                            "api.purecoder.io",
+                            "api1.purecoder.io",
+                            "api2.purecoder.io"
+                        ],
+                        "domains": [
+                            "purecoder.io"
+                        ],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad15d2ad2ad0002ad2ad2ad2add3b67dd3674d9af9dd91c1955a35d0e9",
+                                "certificate_sha256": "543975d9b3029c35ffcb73aa8b91b2432019854f3ad4240c354956199c956274",
+                                "certificate_subject": "api.purecoder.io",
+                                "certificate_organisation": "PureCrack",
+                                "certificate_issuer": "api.purecoder.io"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-17T14:10:21Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-17T23:27:02Z",
+            "last_checked": "2026-12-18T04:41:15Z",
             "observations": [
                 {
                     "key": "2086832",
                     "first_observed": "2026-12-10T23:52:10Z",
-                    "last_observed": "2026-12-17T23:27:02Z",
+                    "last_observed": "2026-12-18T04:41:15Z",
                     "flags": [
                         "purerat"
                     ],
@@ -148,7 +209,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-10T23:54:23Z",
+            "last_checked": "2026-12-18T04:43:17Z",
             "observations": []
         },
         "virustotal": {
