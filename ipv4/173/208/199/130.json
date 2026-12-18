@@ -1,0 +1,251 @@
+{
+    "schema_version": 2,
+    "ip": "173.208.199.130",
+    "first_seen": "2026-12-18T11:00:31Z",
+    "last_seen": "2026-12-18T11:00:31Z",
+    "flags": [
+        "purerat"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-18T11:03:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:03:47Z",
+                    "last_observed": "2026-12-18T11:03:47Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "WholeSale Internet, Inc.",
+                        "domain": "wholesaleinternet.net",
+                        "country_code": "US",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-18T11:00:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:00:47Z",
+                    "last_observed": "2026-12-18T11:00:47Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            135,
+                            137,
+                            443,
+                            3389,
+                            4523,
+                            4524
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-18T11:00:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:00:39Z",
+                    "last_observed": "2026-12-18T11:00:39Z",
+                    "data": {
+                        "asn": "AS32097",
+                        "as_name": "WholeSale Internet, Inc.",
+                        "as_domain": "wholesaleinternet.net",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-18T11:05:05Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:05:05Z",
+                    "last_observed": "2026-12-18T11:05:05Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS32097 wholesale internet  inc.",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-18T11:08:24Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:08:24Z",
+                    "last_observed": "2026-12-18T11:08:24Z",
+                    "data": {
+                        "org": "WholeSale Internet, Inc.",
+                        "isp": "WholeSale Internet, Inc.",
+                        "asn": "AS32097",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2020-0796"
+                        ],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.20348",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "14d14d16d14d14d08c14d14d14d14dfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "5049d92a7b862149cd75d3bb30fc0e77a4c11f4c8a2130e12dd6b53b8cd52afc",
+                                "certificate_subject": "WIN-HG90U7NL59S",
+                                "certificate_issuer": "WIN-HG90U7NL59S"
+                            },
+                            {
+                                "port": 4523,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 4524,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 9080,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 9095,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-18T11:00:37Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-18T11:00:31Z",
+            "observations": [
+                {
+                    "key": "2107236",
+                    "first_observed": "2026-12-18T11:00:31Z",
+                    "last_observed": "2026-12-18T11:00:31Z",
+                    "flags": [
+                        "purerat"
+                    ],
+                    "data": {
+                        "ioc": "173.208.199.130:443",
+                        "port": 443,
+                        "threat_type": "botnet_cc",
+                        "malware": "PureRAT",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-18T06:31:28Z",
+                        "reference": null,
+                        "tags": [
+                            "32097",
+                            "PureRAT",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-18T11:02:53Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-18T11:11:53Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:11:53Z",
+                    "last_observed": "2026-12-18T11:11:53Z",
+                    "data": {
+                        "as_owner": "WholeSale Internet, Inc.",
+                        "asn": 32097,
+                        "network": "173.208.128.0/17",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "jarm": "2ad2ad15d2ad2ad0002ad2ad2ad2add3b67dd3674d9af9dd91c1955a35d0e9",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

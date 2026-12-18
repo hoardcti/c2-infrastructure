@@ -1,0 +1,271 @@
+{
+    "schema_version": 2,
+    "ip": "107.172.44.146",
+    "first_seen": "2026-12-18T11:00:31Z",
+    "last_seen": "2026-12-18T11:00:31Z",
+    "flags": [
+        "remcos"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-18T11:03:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:03:43Z",
+                    "last_observed": "2026-12-18T11:03:43Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": "2026-01-04T19:28:20Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "HostPapa",
+                        "domain": "hostpapa.com",
+                        "country_code": "US",
+                        "hostnames": [
+                            "107-172-44-146-host.colocrossing.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-18T11:00:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:00:45Z",
+                    "last_observed": "2026-12-18T11:00:45Z",
+                    "data": {
+                        "ports": [
+                            135,
+                            445,
+                            5985
+                        ],
+                        "hostnames": [
+                            "107-172-44-146-host.colocrossing.com"
+                        ],
+                        "cpes": [],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-18T11:00:38Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:00:38Z",
+                    "last_observed": "2026-12-18T11:00:38Z",
+                    "data": {
+                        "asn": "AS36352",
+                        "as_name": "HostPapa",
+                        "as_domain": "colocrossing.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-18T11:05:02Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:05:02Z",
+                    "last_observed": "2026-12-18T11:05:02Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS36352 colocrossing",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-18T11:08:20Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:08:20Z",
+                    "last_observed": "2026-12-18T11:08:20Z",
+                    "data": {
+                        "org": "HostPapa",
+                        "isp": "HostPapa",
+                        "asn": "AS36352",
+                        "os": "Windows (build 10.0.17763)",
+                        "country_code": "US",
+                        "hostnames": [
+                            "107-172-44-146-host.colocrossing.com"
+                        ],
+                        "domains": [
+                            "colocrossing.com"
+                        ],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "f79a9d6505aa47f67274c850acdc673de23bcb8d55ddadb2ae19263fd24cd9c0",
+                                "certificate_subject": "vps-p28rzb7ya",
+                                "certificate_issuer": "vps-p28rzb7ya"
+                            },
+                            {
+                                "port": 5357,
+                                "transport": "tcp",
+                                "http_title": "Service Unavailable"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-18T11:00:37Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-18T11:00:31Z",
+            "observations": [
+                {
+                    "key": "2105907",
+                    "first_observed": "2026-12-18T11:00:31Z",
+                    "last_observed": "2026-12-18T11:00:31Z",
+                    "flags": [
+                        "remcos"
+                    ],
+                    "data": {
+                        "ioc": "107.172.44.146:8080",
+                        "port": 8080,
+                        "threat_type": "botnet_cc",
+                        "malware": "Remcos",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-18T06:32:57Z",
+                        "reference": "https://tria.ge/261217-dchk8acz5t",
+                        "tags": [
+                            "RemcosRAT",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-18T11:02:49Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-18T11:11:23Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:11:23Z",
+                    "last_observed": "2026-12-18T11:11:23Z",
+                    "data": {
+                        "as_owner": "HostPapa",
+                        "asn": 36352,
+                        "network": "107.172.44.0/22",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -9,
+                        "analysis_stats": {
+                            "malicious": 7,
+                            "suspicious": 3,
+                            "undetected": 32,
+                            "harmless": 50,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Sophos",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "URLQuery",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": -1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

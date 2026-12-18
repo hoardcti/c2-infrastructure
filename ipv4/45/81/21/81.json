@@ -1,0 +1,281 @@
+{
+    "schema_version": 2,
+    "ip": "45.81.21.81",
+    "first_seen": "2026-12-18T11:00:31Z",
+    "last_seen": "2026-12-18T11:00:31Z",
+    "flags": [
+        "loki (mythic)"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-18T11:03:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:03:42Z",
+                    "last_observed": "2026-12-18T11:03:42Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "IP Fiber Inc",
+                        "domain": "ipfibershield.com",
+                        "country_code": "NL",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-18T11:00:44Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:00:44Z",
+                    "last_observed": "2026-12-18T11:00:44Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            6443,
+                            9000,
+                            10250
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "devops",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-18T11:00:38Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:00:38Z",
+                    "last_observed": "2026-12-18T11:00:38Z",
+                    "data": {
+                        "asn": "AS204615",
+                        "as_name": "IP Fiber Inc",
+                        "as_domain": "ipfib.com",
+                        "country_code": "NL",
+                        "country": "The Netherlands",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-18T11:04:59Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:04:59Z",
+                    "last_observed": "2026-12-18T11:04:59Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS49870 alsycon b.v.",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-18T11:08:18Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:08:18Z",
+                    "last_observed": "2026-12-18T11:08:18Z",
+                    "data": {
+                        "org": "IP Fiber Inc",
+                        "isp": "ipfib-as IP Fiber Inc",
+                        "asn": "AS204615",
+                        "os": null,
+                        "country_code": "NL",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "devops",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "OpenList",
+                                "jarm": "3fd3fd00000000000043d43d00043d32c43d8acf7f98719049050401317871",
+                                "certificate_sha256": "3ce9b6318b5475b73a292a051f11d89e7e6c96b3609a646155b018ca5861d05d",
+                                "certificate_issuer": "YR2"
+                            },
+                            {
+                                "port": 6443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00000000043d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "2dc712d09c4173b1eb54442475e53da5e47eddb344c33b22639383e7e136a7a9",
+                                "certificate_subject": "k3s",
+                                "certificate_organisation": "k3s",
+                                "certificate_issuer": "k3s-server-ca@1795052948"
+                            },
+                            {
+                                "port": 7443,
+                                "transport": "tcp",
+                                "product": "Mythic",
+                                "tags": [
+                                    "c2"
+                                ],
+                                "http_title": "Mythic"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 9000,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "Sentry"
+                            },
+                            {
+                                "port": 10250,
+                                "transport": "tcp",
+                                "product": "Kubernetes",
+                                "tags": [
+                                    "devops",
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00040d00043d43d00043d3bef2bf79cd6719851e8198c1e8f9a14",
+                                "certificate_sha256": "1f1b82e8a546c57a1da91c6c8d49c63a80eebe8a573402e78640cc4fd78e214c",
+                                "certificate_subject": "evoluso",
+                                "certificate_issuer": "k3s-server-ca@1795052948"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-18T11:00:37Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-18T11:00:31Z",
+            "observations": [
+                {
+                    "key": "2107037",
+                    "first_observed": "2026-12-18T11:00:31Z",
+                    "last_observed": "2026-12-18T11:00:31Z",
+                    "flags": [
+                        "loki (mythic)"
+                    ],
+                    "data": {
+                        "ioc": "45.81.21.81:7443",
+                        "port": 7443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Loki (Mythic)",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.loki_mythic",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-17T22:39:13Z",
+                        "reference": null,
+                        "tags": [
+                            "Mythic",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-18T11:02:47Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-18T11:11:08Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-18T11:11:08Z",
+                    "last_observed": "2026-12-18T11:11:08Z",
+                    "data": {
+                        "as_owner": "IP Fiber Inc",
+                        "asn": 204615,
+                        "network": "45.81.21.0/24",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 1,
+                            "undetected": 34,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "3fd3fd00000000000043d43d00043d32c43d8acf7f98719049050401317871",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
