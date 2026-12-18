@@ -2066,11 +2066,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-20T19:59:26Z",
-            "last_error": {
-                "occurred_at": "2026-12-07T15:03:08Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-18T21:09:30Z",
             "observations": [
                 {
                     "first_observed": "2026-10-20T10:01:30Z",
@@ -2173,6 +2169,69 @@
                                 "transport": "tcp",
                                 "product": "WinRM",
                                 "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-18T21:09:30Z",
+                    "last_observed": "2026-12-18T21:09:30Z",
+                    "data": {
+                        "org": "Internet Magnate (Pty) Ltd",
+                        "isp": "Internet Magnate (Pty) Ltd",
+                        "asn": "AS214209",
+                        "os": "Ubuntu",
+                        "country_code": "RO",
+                        "hostnames": [
+                            "suspicious-gmail.com",
+                            "www.suspicious-gmail.com"
+                        ],
+                        "domains": [
+                            "suspicious-gmail.com"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "502 Bad Gateway",
+                                "jarm": "15d3fd16d29d29d00042d43d000000fe02290512647416dcf0a400ccbc0b6b",
+                                "certificate_sha256": "ce069c03e32a5d15aa096b4a3b6b2f6c4701d3094c61a16cc8224a9f5c506d91",
+                                "certificate_subject": "suspicious-gmail.com",
+                                "certificate_issuer": "YR2"
                             }
                         ]
                     }
