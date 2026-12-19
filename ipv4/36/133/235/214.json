@@ -194,11 +194,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-22T15:06:02Z",
-            "last_error": {
-                "occurred_at": "2026-12-09T02:30:03Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-19T00:29:26Z",
             "observations": [
                 {
                     "first_observed": "2026-10-22T15:06:02Z",
@@ -232,6 +228,45 @@
                                 "port": 18088,
                                 "transport": "tcp",
                                 "http_title": "Welcome to nginx!"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-19T00:29:26Z",
+                    "last_observed": "2026-12-19T00:29:26Z",
+                    "data": {
+                        "org": "China Mobile Communications Group Co., Ltd",
+                        "isp": "China Mobile Communications Group Co., Ltd.",
+                        "asn": "AS9808",
+                        "os": null,
+                        "country_code": "CN",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 111,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 111,
+                                "transport": "udp"
+                            },
+                            {
+                                "port": 123,
+                                "transport": "udp",
+                                "product": "ntpd",
+                                "version": "3"
+                            },
+                            {
+                                "port": 8889,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 9999,
+                                "transport": "tcp"
                             }
                         ]
                     }
