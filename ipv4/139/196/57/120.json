@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "139.196.57.120",
     "first_seen": "2026-11-06T20:45:11Z",
-    "last_seen": "2026-12-19T05:59:52Z",
+    "last_seen": "2026-12-19T11:52:54Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-12T07:33:53Z",
+            "last_checked": "2026-12-19T11:56:58Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T20:48:31Z",
@@ -66,7 +66,7 @@
                 },
                 {
                     "first_observed": "2026-12-12T07:33:53Z",
-                    "last_observed": "2026-12-12T07:33:53Z",
+                    "last_observed": "2026-12-19T11:56:58Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 1,
@@ -85,7 +85,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-12T07:30:39Z",
+            "last_checked": "2026-12-19T11:53:37Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T20:45:31Z",
@@ -117,6 +117,23 @@
                         ],
                         "vulns": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-19T11:53:37Z",
+                    "last_observed": "2026-12-19T11:53:37Z",
+                    "data": {
+                        "ports": [
+                            443,
+                            9000
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
                 }
             ]
         },
@@ -139,11 +156,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-12T07:35:40Z",
+            "last_checked": "2026-12-19T11:58:16Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T20:49:49Z",
-                    "last_observed": "2026-12-12T07:35:40Z",
+                    "last_observed": "2026-12-19T11:58:16Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS37963 hangzhou alibaba advertising co. ltd.",
@@ -156,6 +173,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-12T07:38:58Z",
+            "last_error": {
+                "occurred_at": "2026-12-19T12:01:53Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-06T20:53:49Z",
@@ -234,12 +255,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-19T05:59:52Z",
+            "last_checked": "2026-12-19T11:52:54Z",
             "observations": [
                 {
                     "key": "2018128",
                     "first_observed": "2026-11-06T20:45:11Z",
-                    "last_observed": "2026-12-19T05:59:52Z",
+                    "last_observed": "2026-12-19T11:52:54Z",
                     "flags": [
                         "sliver"
                     ],

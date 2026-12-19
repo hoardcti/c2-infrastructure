@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "104.153.209.123",
     "first_seen": "2026-11-06T14:51:56Z",
-    "last_seen": "2026-12-19T05:59:52Z",
+    "last_seen": "2026-12-19T11:52:54Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-12T07:33:59Z",
+            "last_checked": "2026-12-19T11:57:04Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T14:54:59Z",
-                    "last_observed": "2026-12-12T07:33:59Z",
+                    "last_observed": "2026-12-19T11:57:04Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-12T07:30:42Z",
+            "last_checked": "2026-12-19T11:53:40Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T14:52:08Z",
@@ -350,6 +350,30 @@
                             "CVE-2026-7210"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-19T11:53:40Z",
+                    "last_observed": "2026-12-19T11:53:40Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            111,
+                            1080,
+                            3306,
+                            31337
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:mariadb:mariadb:10.11.14-MariaDB-0ubuntu0.24.04.1",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "c2",
+                            "database"
+                        ],
+                        "vulns": []
+                    }
                 }
             ]
         },
@@ -372,11 +396,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-12T07:35:46Z",
+            "last_checked": "2026-12-19T11:58:22Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T14:56:17Z",
-                    "last_observed": "2026-12-12T07:35:46Z",
+                    "last_observed": "2026-12-19T11:58:22Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS32875 wowrack.com",
@@ -389,6 +413,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-12T07:39:04Z",
+            "last_error": {
+                "occurred_at": "2026-12-19T12:01:59Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-06T14:59:44Z",
@@ -1121,12 +1149,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-19T05:59:52Z",
+            "last_checked": "2026-12-19T11:52:54Z",
             "observations": [
                 {
                     "key": "2017604",
                     "first_observed": "2026-11-06T14:51:56Z",
-                    "last_observed": "2026-12-19T05:59:52Z",
+                    "last_observed": "2026-12-19T11:52:54Z",
                     "flags": [
                         "sliver"
                     ],

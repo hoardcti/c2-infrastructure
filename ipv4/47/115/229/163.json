@@ -1,0 +1,198 @@
+{
+    "schema_version": 2,
+    "ip": "47.115.229.163",
+    "first_seen": "2026-12-19T11:52:54Z",
+    "last_seen": "2026-12-19T11:52:54Z",
+    "flags": [
+        "cobalt strike"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-19T11:55:58Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T11:55:58Z",
+                    "last_observed": "2026-12-19T11:55:58Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Aliyun Computing Co., LTD",
+                        "domain": "alibabacloud.com",
+                        "country_code": "CN",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-19T11:53:07Z",
+            "observations": []
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-19T11:53:02Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T11:53:02Z",
+                    "last_observed": "2026-12-19T11:53:02Z",
+                    "data": {
+                        "asn": "AS37963",
+                        "as_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "as_domain": "alibabagroup.com",
+                        "country_code": "CN",
+                        "country": "China",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-19T11:57:16Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T11:57:16Z",
+                    "last_observed": "2026-12-19T11:57:16Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS37963 hangzhou alibaba advertising co. ltd.",
+                        "country_code": "CN",
+                        "pulse_count": 1,
+                        "pulses": [
+                            {
+                                "id": "696a29071b100825c8864b82",
+                                "name": "IOC Blocking",
+                                "created": "2026-01-16T12:03:19.843Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "indicator name"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-19T12:00:53Z",
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-19T11:53:01Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-19T11:52:54Z",
+            "observations": [
+                {
+                    "key": "2109344",
+                    "first_observed": "2026-12-19T11:52:54Z",
+                    "last_observed": "2026-12-19T11:52:54Z",
+                    "flags": [
+                        "cobalt strike"
+                    ],
+                    "data": {
+                        "ioc": "47.115.229.163:55555",
+                        "port": 55555,
+                        "threat_type": "botnet_cc",
+                        "malware": "Cobalt Strike",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-19T00:26:38Z",
+                        "reference": null,
+                        "tags": [
+                            "37963",
+                            "CobaltStrike",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-19T11:55:10Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-19T12:03:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T12:03:30Z",
+                    "last_observed": "2026-12-19T12:03:30Z",
+                    "data": {
+                        "as_owner": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "asn": 37963,
+                        "network": "47.112.0.0/13",
+                        "country": "CN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 6,
+                            "suspicious": 1,
+                            "undetected": 31,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

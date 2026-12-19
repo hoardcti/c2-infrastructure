@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "2.27.168.22",
     "first_seen": "2026-12-12T07:30:02Z",
-    "last_seen": "2026-12-19T05:59:52Z",
+    "last_seen": "2026-12-19T11:52:54Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-12T07:33:01Z",
+            "last_checked": "2026-12-19T11:56:06Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:33:01Z",
-                    "last_observed": "2026-12-12T07:33:01Z",
+                    "last_observed": "2026-12-19T11:56:06Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-12T07:30:13Z",
+            "last_checked": "2026-12-19T11:53:11Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:30:13Z",
@@ -48,6 +48,29 @@
                             "cpe:/o:canonical:ubuntu_linux"
                         ],
                         "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-19T11:53:11Z",
+                    "last_observed": "2026-12-19T11:53:11Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443
+                        ],
+                        "hostnames": [
+                            "exodus-hell.beer"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
                         "vulns": []
                     }
                 }
@@ -72,11 +95,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-12T07:34:19Z",
+            "last_checked": "2026-12-19T11:57:24Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:34:19Z",
-                    "last_observed": "2026-12-12T07:34:19Z",
+                    "last_observed": "2026-12-19T11:57:24Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS12576 ee limited",
@@ -88,7 +111,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-12T07:38:06Z",
+            "last_checked": "2026-12-19T12:01:01Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:38:06Z",
@@ -134,6 +157,57 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-19T12:01:01Z",
+                    "last_observed": "2026-12-19T12:01:01Z",
+                    "data": {
+                        "org": "DEDIK SERVICES LIMITED",
+                        "isp": "DEDIK-IO DEDIK SERVICES LIMITED",
+                        "asn": "AS207043",
+                        "os": null,
+                        "country_code": "GB",
+                        "hostnames": [
+                            "exodus-hell.beer"
+                        ],
+                        "domains": [
+                            "exodus-hell.beer"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "Переход к консоли…"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "Переход к консоли…",
+                                "jarm": "1dd40d40d00040d00042d43d000000e1ea2a807a629b496b664cf07ad7c08d",
+                                "certificate_sha256": "6be8e4e7cf14c7e9e29ccf56f13c8b6ba453add84fa066d6606a25e198a38692",
+                                "certificate_subject": "exodus-hell.beer",
+                                "certificate_issuer": "YE1"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -142,12 +216,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-19T05:59:52Z",
+            "last_checked": "2026-12-19T11:52:54Z",
             "observations": [
                 {
                     "key": "2091839",
                     "first_observed": "2026-12-12T07:30:02Z",
-                    "last_observed": "2026-12-19T05:59:52Z",
+                    "last_observed": "2026-12-19T11:52:54Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -171,7 +245,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-12T07:32:13Z",
+            "last_checked": "2026-12-19T11:55:18Z",
             "observations": []
         },
         "virustotal": {

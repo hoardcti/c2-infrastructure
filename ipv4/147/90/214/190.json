@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "147.90.214.190",
     "first_seen": "2026-12-12T07:30:02Z",
-    "last_seen": "2026-12-19T05:59:52Z",
+    "last_seen": "2026-12-19T11:52:54Z",
     "flags": [
         "sectoprat"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-12T07:33:11Z",
+            "last_checked": "2026-12-19T11:56:16Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:33:11Z",
-                    "last_observed": "2026-12-12T07:33:11Z",
+                    "last_observed": "2026-12-19T11:56:16Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-12T07:30:18Z",
+            "last_checked": "2026-12-19T11:53:16Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:30:18Z",
@@ -39,6 +39,22 @@
                     "data": {
                         "ports": [
                             5986
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-19T11:53:16Z",
+                    "last_observed": "2026-12-19T11:53:16Z",
+                    "data": {
+                        "ports": [
+                            5986,
+                            8888
                         ],
                         "hostnames": [],
                         "cpes": [],
@@ -69,11 +85,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-12T07:34:29Z",
+            "last_checked": "2026-12-19T11:57:34Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:34:29Z",
-                    "last_observed": "2026-12-12T07:34:29Z",
+                    "last_observed": "2026-12-19T11:57:34Z",
                     "data": {
                         "reputation": 0,
                         "asn": "ASNone ",
@@ -85,7 +101,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-12T07:38:16Z",
+            "last_checked": "2026-12-19T12:01:11Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T07:38:16Z",
@@ -95,6 +111,62 @@
                         "isp": "services-1337-gmbh 1337 Services GmbH",
                         "asn": "AS210558",
                         "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.20348",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "14d14d16d14d14d08c14d14d14d14dfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "ac6a246c45e03e2a0ff98e47ceb28efba0008f68864fd61548a2a9fc71f3a879",
+                                "certificate_subject": "windowsServerMa",
+                                "certificate_issuer": "windowsServerMa"
+                            },
+                            {
+                                "port": 5800,
+                                "transport": "tcp",
+                                "product": "TightVNC Java Viewer",
+                                "http_title": "TightVNC desktop [windowsserverma]"
+                            },
+                            {
+                                "port": 5986,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "http_title": "Not Found",
+                                "jarm": "2ad2ad16d00000022c42d00000042d8c38c6b2473d2d1173e2537be3ea41ad",
+                                "certificate_sha256": "cb2baf77c2657043397787146dced039a55567dc511a920f22d7d11077fa9d37",
+                                "certificate_subject": "Cloudbase-Init WinRM",
+                                "certificate_issuer": "Cloudbase-Init WinRM"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp",
+                                "http_title": "Web Panel"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-19T12:01:11Z",
+                    "last_observed": "2026-12-19T12:01:11Z",
+                    "data": {
+                        "org": "1337 Services GmbH",
+                        "isp": "services-1337-gmbh 1337 Services GmbH",
+                        "asn": "AS210558",
+                        "os": "Windows Server 2022 (build 10.0.20348)",
                         "country_code": "US",
                         "hostnames": [],
                         "domains": [],
@@ -161,12 +233,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-19T05:59:52Z",
+            "last_checked": "2026-12-19T11:52:54Z",
             "observations": [
                 {
                     "key": "2091836",
                     "first_observed": "2026-12-12T07:30:02Z",
-                    "last_observed": "2026-12-19T05:59:52Z",
+                    "last_observed": "2026-12-19T11:52:54Z",
                     "flags": [
                         "sectoprat"
                     ],
@@ -190,7 +262,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-12T07:32:23Z",
+            "last_checked": "2026-12-19T11:55:28Z",
             "observations": []
         },
         "virustotal": {

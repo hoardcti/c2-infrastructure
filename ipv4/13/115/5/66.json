@@ -1,0 +1,229 @@
+{
+    "schema_version": 2,
+    "ip": "13.115.5.66",
+    "first_seen": "2026-12-19T11:52:54Z",
+    "last_seen": "2026-12-19T11:52:54Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-19T11:55:52Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T11:55:52Z",
+                    "last_observed": "2026-12-19T11:55:52Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Amazon Data Services Japan",
+                        "domain": "amazon.com",
+                        "country_code": "JP",
+                        "hostnames": [
+                            "ec2-13-115-5-66.ap-northeast-1.compute.amazonaws.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-19T11:53:04Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T11:53:04Z",
+                    "last_observed": "2026-12-19T11:53:04Z",
+                    "data": {
+                        "ports": [
+                            80
+                        ],
+                        "hostnames": [
+                            "ec2-13-115-5-66.ap-northeast-1.compute.amazonaws.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx"
+                        ],
+                        "tags": [
+                            "cloud"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-19T11:53:01Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T11:53:01Z",
+                    "last_observed": "2026-12-19T11:53:01Z",
+                    "data": {
+                        "asn": "AS16509",
+                        "as_name": "Amazon.com, Inc.",
+                        "as_domain": "amazon.com",
+                        "country_code": "JP",
+                        "country": "Japan",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-19T11:57:10Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T11:57:10Z",
+                    "last_observed": "2026-12-19T11:57:10Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS16509 amazon.com inc",
+                        "country_code": "JP",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-19T12:00:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T12:00:47Z",
+                    "last_observed": "2026-12-19T12:00:47Z",
+                    "data": {
+                        "org": "Amazon Data Services Japan",
+                        "isp": "Amazon.com, Inc.",
+                        "asn": "AS16509",
+                        "os": null,
+                        "country_code": "JP",
+                        "hostnames": [
+                            "13.115.5.66.sslip.io",
+                            "ec2-13-115-5-66.ap-northeast-1.compute.amazonaws.com"
+                        ],
+                        "domains": [
+                            "amazonaws.com",
+                            "sslip.io"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "308 Permanent Redirect"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ],
+                                "http_title": "HTTP状态 404 - 未找到",
+                                "jarm": "1dd40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "92115efba4b1848c0f7e09dd1ce9f88cbb14c33861eaa1ef5eeb4c444e4db010",
+                                "certificate_subject": "13.115.5.66.sslip.io",
+                                "certificate_issuer": "YE2"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-19T11:53:01Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-19T11:52:54Z",
+            "observations": [
+                {
+                    "key": "2109339",
+                    "first_observed": "2026-12-19T11:52:54Z",
+                    "last_observed": "2026-12-19T11:52:54Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "13.115.5.66:34567",
+                        "port": 34567,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-19T00:26:29Z",
+                        "reference": null,
+                        "tags": [
+                            "16509",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-19T11:55:04Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-19T12:02:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-19T12:02:45Z",
+                    "last_observed": "2026-12-19T12:02:45Z",
+                    "data": {
+                        "as_owner": "Amazon.com, Inc.",
+                        "asn": 16509,
+                        "network": "13.112.0.0/14",
+                        "country": "JP",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 0,
+                            "undetected": 37,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "1dd40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
