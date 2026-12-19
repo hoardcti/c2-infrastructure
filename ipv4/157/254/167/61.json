@@ -508,11 +508,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-11T08:39:07Z",
-            "last_error": {
-                "occurred_at": "2026-11-29T23:59:36Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-19T20:15:29Z",
             "observations": [
                 {
                     "first_observed": "2026-10-11T08:39:07Z",
@@ -583,6 +579,60 @@
                             {
                                 "port": 16098,
                                 "transport": "tcp"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-19T20:15:29Z",
+                    "last_observed": "2026-12-19T20:15:29Z",
+                    "data": {
+                        "org": "Internet Utilities NA LLC",
+                        "isp": "TierPoint, LLC",
+                        "asn": "AS17378",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "deploybuffer.com"
+                        ],
+                        "domains": [
+                            "deploybuffer.com"
+                        ],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.2p1 Debian 2+deb12u10"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike Beacon"
+                            },
+                            {
+                                "port": 4000,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike Beacon"
+                            },
+                            {
+                                "port": 8081,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8090,
+                                "transport": "tcp",
+                                "product": "Ncat http proxy",
+                                "jarm": "40d1db40d0000001dc43d1db1db43de0a012c76cf078b8d06f4620c2286f5e",
+                                "certificate_sha256": "0374b3e2d1456b8ff428215051fb46fecbeefdbc4b0b526115c39805c809d33a",
+                                "certificate_subject": "deploybuffer.com",
+                                "certificate_issuer": "YE1"
                             }
                         ]
                     }
