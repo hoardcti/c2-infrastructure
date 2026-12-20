@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-22T18:24:20Z",
+            "last_checked": "2026-12-20T23:24:30Z",
             "observations": [
                 {
                     "first_observed": "2026-10-21T15:01:15Z",
@@ -18,6 +18,24 @@
                         "total_reports": 0,
                         "distinct_reporters": 0,
                         "last_reported_at": "2022-01-20T05:03:53Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "LLC Company Interlan Communications",
+                        "domain": "servercheap.ru",
+                        "country_code": "RU",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-20T23:24:30Z",
+                    "last_observed": "2026-12-20T23:24:30Z",
+                    "data": {
+                        "abuse_confidence_score": 1,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-11-29T00:58:19Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -230,7 +248,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-21T15:09:10Z",
+            "last_checked": "2026-12-20T23:31:01Z",
             "observations": [
                 {
                     "first_observed": "2026-10-21T15:09:10Z",
@@ -270,6 +288,74 @@
                                 "vendor": "Gridinsoft",
                                 "category": "suspicious",
                                 "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-20T23:31:01Z",
+                    "last_observed": "2026-12-20T23:31:01Z",
+                    "data": {
+                        "as_owner": "Sysect D.o.o.",
+                        "asn": 202799,
+                        "network": "109.237.98.0/23",
+                        "country": "RU",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 6,
+                            "suspicious": 2,
+                            "undetected": 32,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Bkav",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
                             },
                             {
                                 "vendor": "SOCRadar",

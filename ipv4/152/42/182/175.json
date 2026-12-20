@@ -178,11 +178,71 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-11-23T08:54:06Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-20T23:30:11Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-20T23:30:11Z",
+                    "last_observed": "2026-12-20T23:30:11Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": "Ubuntu",
+                        "country_code": "SG",
+                        "hostnames": [
+                            "maisys.app",
+                            "www.maisys.app"
+                        ],
+                        "domains": [
+                            "maisys.app"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "eol-product"
+                        ],
+                        "vulns": [
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.7p1 Ubuntu 7ubuntu4.3",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.26.0",
+                                "tags": [
+                                    "cloud",
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.26.0",
+                                "tags": [
+                                    "cloud",
+                                    "eol-product"
+                                ],
+                                "http_title": "Login - MAISys",
+                                "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "8da90378df79deccbe6a40bfe6711b54938026ecc70a133b47ecf5413b8c62cf",
+                                "certificate_subject": "maisys.app",
+                                "certificate_issuer": "YE2"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-20T19:57:41Z",

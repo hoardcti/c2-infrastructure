@@ -737,11 +737,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-15T05:51:45Z",
-            "last_error": {
-                "occurred_at": "2026-11-23T08:54:24Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-20T23:30:29Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T05:51:45Z",
@@ -799,6 +795,138 @@
                                 "port": 18084,
                                 "transport": "tcp",
                                 "http_title": "PoC 落地页 - com.baidu.input"
+                            },
+                            {
+                                "port": 50050,
+                                "transport": "tcp",
+                                "product": "Cobalt Strike C2",
+                                "tags": [
+                                    "c2",
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+                                "certificate_sha256": "697e863c5081202cdd69b7ad065532c102e811b2009e9a52778c635137550d4c",
+                                "certificate_subject": "US",
+                                "certificate_organisation": "Software",
+                                "certificate_issuer": "US"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-20T23:30:29Z",
+                    "last_observed": "2026-12-20T23:30:29Z",
+                    "data": {
+                        "org": "NetLab Global - AP",
+                        "isp": "NetLab Global",
+                        "asn": "AS979",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "www.notbaidu.com"
+                        ],
+                        "domains": [
+                            "notbaidu.com"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052",
+                            "CVE-2023-27043",
+                            "CVE-2023-44487",
+                            "CVE-2024-6232",
+                            "CVE-2024-7592",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2025-23419",
+                            "CVE-2026-0864",
+                            "CVE-2026-15308",
+                            "CVE-2026-3087",
+                            "CVE-2026-3644",
+                            "CVE-2026-4519",
+                            "CVE-2026-4786",
+                            "CVE-2026-6019",
+                            "CVE-2026-6100",
+                            "CVE-2026-7210"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "502 Bad Gateway"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "小度 外带结果（BDUSS）",
+                                "jarm": "28d28d28d00028d00042d42d000000e1ea2a807a629b496b664cf07ad7c08d",
+                                "certificate_sha256": "fca052593a77e8c5662fef6329e6f9bb76c58155479079c13ed7a33052c83a77",
+                                "certificate_subject": "www.notbaidu.com",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "http_title": "爱企查 BDUSS 外带展示页"
+                            },
+                            {
+                                "port": 8099,
+                                "transport": "tcp",
+                                "product": "nginx"
+                            },
+                            {
+                                "port": 8899,
+                                "transport": "tcp",
+                                "http_title": "小度 外带结果（BDUSS）"
+                            },
+                            {
+                                "port": 8900,
+                                "transport": "tcp",
+                                "http_title": "百度学术 外带结果（BDUSS）"
+                            },
+                            {
+                                "port": 9443,
+                                "transport": "tcp",
+                                "http_title": "小度 外带结果（BDUSS）",
+                                "jarm": "2ad2ad0002ad2ad00042d42d000000591965a32830c32b3ad57d4bfd247359",
+                                "certificate_sha256": "243b597db12a4095840339449647d84846255f1d98aeb30caad1752ab7595377",
+                                "certificate_subject": "poc.baidu.com",
+                                "certificate_issuer": "CS SP Lab Root CA"
+                            },
+                            {
+                                "port": 18090,
+                                "transport": "tcp",
+                                "http_title": "DuMate PoC 交付索引"
                             },
                             {
                                 "port": 50050,
