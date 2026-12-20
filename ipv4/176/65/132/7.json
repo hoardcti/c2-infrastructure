@@ -85,7 +85,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-13T12:34:56Z",
+            "last_checked": "2026-12-20T16:01:08Z",
             "observations": [
                 {
                     "first_observed": "2026-10-29T14:08:57Z",
@@ -170,6 +170,65 @@
                         ],
                         "tags": [
                             "ai",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052",
+                            "CVE-2023-27043",
+                            "CVE-2024-6232",
+                            "CVE-2024-7592",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2026-0864",
+                            "CVE-2026-15308",
+                            "CVE-2026-3087",
+                            "CVE-2026-3644",
+                            "CVE-2026-4519",
+                            "CVE-2026-4786",
+                            "CVE-2026-6019",
+                            "CVE-2026-6100",
+                            "CVE-2026-7210"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-20T16:01:08Z",
+                    "last_observed": "2026-12-20T16:01:08Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            631,
+                            3000,
+                            3100,
+                            8191,
+                            8445,
+                            8446,
+                            8888
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:0x4m4:hexstrike_ai:6.0.0",
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:facebook:react",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/a:palletsprojects:flask:3.1.9",
+                            "cpe:/a:python:python:3.12.3",
+                            "cpe:/a:vercel:next.js",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "ai",
+                            "aof",
                             "pqc",
                             "self-signed"
                         ],
@@ -4405,7 +4464,7 @@
             ]
         },
         "virustotal": {
-            "last_checked": "2026-10-29T14:23:16Z",
+            "last_checked": "2026-12-20T16:14:01Z",
             "observations": [
                 {
                     "first_observed": "2026-10-29T14:23:16Z",
@@ -4500,6 +4559,141 @@
                                 "vendor": "SOCRadar",
                                 "category": "malicious",
                                 "result": "phishing"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 5
+                        },
+                        "tags": [],
+                        "jarm": "07d19d1ad21d21d00042d43d00000076e5b3c488a88e5790970b78ffb8afc2",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Guardpot",
+                                "title": "SSH brute-force combined with network scanning",
+                                "severity": "low"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-20T16:14:01Z",
+                    "last_observed": "2026-12-20T16:14:01Z",
+                    "data": {
+                        "as_owner": "TechTies Inc.",
+                        "asn": 197170,
+                        "network": "176.65.132.0/24",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -15,
+                        "analysis_stats": {
+                            "malicious": 17,
+                            "suspicious": 3,
+                            "undetected": 27,
+                            "harmless": 45,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Certego",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Chong Lua Dao",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Dr.Web",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "ESET",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Guardpot",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "VIPRE",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
                             },
                             {
                                 "vendor": "alphaMountain.ai",
