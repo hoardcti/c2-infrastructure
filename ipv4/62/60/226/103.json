@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "62.60.226.103",
     "first_seen": "2026-11-28T09:58:48Z",
-    "last_seen": "2026-12-19T23:47:06Z",
+    "last_seen": "2026-12-20T04:19:42Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-12T23:54:50Z",
+            "last_checked": "2026-12-20T04:22:52Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T10:01:51Z",
@@ -30,7 +30,7 @@
                 },
                 {
                     "first_observed": "2026-12-12T23:54:50Z",
-                    "last_observed": "2026-12-12T23:54:50Z",
+                    "last_observed": "2026-12-20T04:22:52Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -49,7 +49,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-12T23:51:58Z",
+            "last_checked": "2026-12-20T04:19:57Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T09:59:02Z",
@@ -67,6 +67,27 @@
                             "cpe:/o:canonical:ubuntu_linux"
                         ],
                         "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-20T04:19:57Z",
+                    "last_observed": "2026-12-20T04:19:57Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            8000,
+                            8080
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
                         "vulns": []
                     }
                 }
@@ -91,11 +112,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-12T23:56:09Z",
+            "last_checked": "2026-12-20T04:24:12Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T10:03:10Z",
-                    "last_observed": "2026-12-12T23:56:09Z",
+                    "last_observed": "2026-12-20T04:24:12Z",
                     "data": {
                         "reputation": 0,
                         "asn": "ASNone ",
@@ -239,6 +260,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-12T23:59:38Z",
+            "last_error": {
+                "occurred_at": "2026-12-20T04:27:39Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-12-12T23:59:38Z",
@@ -541,12 +566,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-19T23:47:06Z",
+            "last_checked": "2026-12-20T04:19:42Z",
             "observations": [
                 {
                     "key": "2056216",
                     "first_observed": "2026-11-28T09:58:48Z",
-                    "last_observed": "2026-12-19T23:47:06Z",
+                    "last_observed": "2026-12-20T04:19:42Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -569,7 +594,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-12T23:54:02Z",
+            "last_checked": "2026-12-20T04:22:04Z",
             "observations": []
         },
         "virustotal": {

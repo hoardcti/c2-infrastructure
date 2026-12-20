@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "193.178.159.128",
     "first_seen": "2026-11-28T09:58:48Z",
-    "last_seen": "2026-12-19T23:47:06Z",
+    "last_seen": "2026-12-20T04:19:42Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-12T23:55:22Z",
+            "last_checked": "2026-12-20T04:23:24Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T10:02:23Z",
@@ -63,11 +63,29 @@
                         "country_code": "FR",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-20T04:23:24Z",
+                    "last_observed": "2026-12-20T04:23:24Z",
+                    "data": {
+                        "abuse_confidence_score": 9,
+                        "total_reports": 2,
+                        "distinct_reporters": 2,
+                        "last_reported_at": "2026-12-20T00:25:37Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "UFO TECHNOLOGIES LIMITED",
+                        "domain": "ufocorp.net",
+                        "country_code": "FR",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-12T23:52:14Z",
+            "last_checked": "2026-12-20T04:20:13Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T09:59:18Z",
@@ -119,6 +137,26 @@
                         ],
                         "vulns": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-20T04:20:13Z",
+                    "last_observed": "2026-12-20T04:20:13Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            2222
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
                 }
             ]
         },
@@ -141,7 +179,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-12T23:56:43Z",
+            "last_checked": "2026-12-20T04:24:45Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T10:03:44Z",
@@ -703,7 +741,7 @@
                 },
                 {
                     "first_observed": "2026-12-12T23:56:43Z",
-                    "last_observed": "2026-12-12T23:56:43Z",
+                    "last_observed": "2026-12-20T04:24:45Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS20499 ip communications ltd.",
@@ -1146,7 +1184,7 @@
         },
         "shodan": {
             "last_error": {
-                "occurred_at": "2026-12-13T00:00:10Z",
+                "occurred_at": "2026-12-20T04:28:11Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": []
@@ -1156,12 +1194,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-19T23:47:06Z",
+            "last_checked": "2026-12-20T04:19:42Z",
             "observations": [
                 {
                     "key": "2056210",
                     "first_observed": "2026-11-28T09:58:48Z",
-                    "last_observed": "2026-12-19T23:47:06Z",
+                    "last_observed": "2026-12-20T04:19:42Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -1184,7 +1222,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-12T23:54:34Z",
+            "last_checked": "2026-12-20T04:22:36Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T23:54:34Z",
@@ -1211,6 +1249,53 @@
                                 "url": "http://193.178.159.128/d/2nrda",
                                 "status": "online",
                                 "date_added": "2026-12-11T06:39:42Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-20T04:22:36Z",
+                    "last_observed": "2026-12-20T04:22:36Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/193.178.159.128/",
+                        "first_seen": "2026-12-11T06:38:22Z",
+                        "url_count": 4,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "4184473",
+                                "url": "http://193.178.159.128/d/dwmkw",
+                                "status": "online",
+                                "date_added": "2026-12-11T06:38:35Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4184694",
+                                "url": "http://193.178.159.128/d/2nrda",
+                                "status": "online",
+                                "date_added": "2026-12-11T06:39:42Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4212271",
+                                "url": "http://193.178.159.128/d/52noa",
+                                "status": "online",
+                                "date_added": "2026-12-16T11:00:39Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4222908",
+                                "url": "http://193.178.159.128/d/g35qo",
+                                "status": "online",
+                                "date_added": "2026-12-18T06:13:16Z",
                                 "threat": "malware_download",
                                 "tags": []
                             }

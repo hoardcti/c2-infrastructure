@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "64.225.108.153",
     "first_seen": "2026-12-12T23:51:44Z",
-    "last_seen": "2026-12-19T23:47:06Z",
+    "last_seen": "2026-12-20T04:19:42Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-12T23:54:42Z",
+            "last_checked": "2026-12-20T04:22:44Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T23:54:42Z",
-                    "last_observed": "2026-12-12T23:54:42Z",
+                    "last_observed": "2026-12-20T04:22:44Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-12T23:51:54Z",
+            "last_checked": "2026-12-20T04:19:53Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T23:51:54Z",
@@ -63,6 +63,62 @@
                         ],
                         "vulns": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-20T04:19:53Z",
+                    "last_observed": "2026-12-20T04:19:53Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            25,
+                            53,
+                            80,
+                            389,
+                            443,
+                            465,
+                            587,
+                            8000,
+                            8085,
+                            8888,
+                            31337
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:expressjs:express",
+                            "cpe:/a:nodejs:node.js",
+                            "cpe:/a:openbsd:openssh:9.7p1",
+                            "cpe:/a:python:python:3.12.7",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "c2",
+                            "cloud",
+                            "mptcp",
+                            "open-dir",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2026-0864",
+                            "CVE-2026-15308",
+                            "CVE-2026-3087",
+                            "CVE-2026-3644",
+                            "CVE-2026-4519",
+                            "CVE-2026-4786",
+                            "CVE-2026-6019",
+                            "CVE-2026-6100",
+                            "CVE-2026-7210"
+                        ]
+                    }
                 }
             ]
         },
@@ -85,11 +141,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-12T23:56:00Z",
+            "last_checked": "2026-12-20T04:24:03Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T23:56:00Z",
-                    "last_observed": "2026-12-12T23:56:00Z",
+                    "last_observed": "2026-12-20T04:24:03Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS14061 digitalocean  llc",
@@ -101,7 +157,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-12T23:59:30Z",
+            "last_checked": "2026-12-20T04:27:31Z",
             "observations": [
                 {
                     "first_observed": "2026-12-12T23:59:30Z",
@@ -251,6 +307,169 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-20T04:27:31Z",
+                    "last_observed": "2026-12-20T04:27:31Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": null,
+                        "country_code": "DE",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "cloud",
+                            "mptcp",
+                            "open-dir",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2026-0864",
+                            "CVE-2026-15308",
+                            "CVE-2026-3087",
+                            "CVE-2026-3644",
+                            "CVE-2026-4519",
+                            "CVE-2026-4786",
+                            "CVE-2026-6019",
+                            "CVE-2026-6100",
+                            "CVE-2026-7210"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.7p1 Ubuntu 7ubuntu4.3",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 25,
+                                "transport": "tcp",
+                                "product": "Interactsh SMTP Server",
+                                "tags": [
+                                    "c2",
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 53,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 53,
+                                "transport": "udp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 389,
+                                "transport": "tcp",
+                                "product": "Interactsh LDAP Server",
+                                "tags": [
+                                    "c2",
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud",
+                                    "mptcp",
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00000000043d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "a5ff7992577368b6efbf57efba7ce57df2ce2704abae17694095ee2543b47f51",
+                                "certificate_subject": "*.x9p.pw",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 465,
+                                "transport": "tcp",
+                                "product": "Interactsh SMTP Server",
+                                "tags": [
+                                    "c2",
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 587,
+                                "transport": "tcp",
+                                "product": "Interactsh SMTP Server",
+                                "tags": [
+                                    "c2",
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 8000,
+                                "transport": "tcp",
+                                "product": "SimpleHTTPServer",
+                                "version": "0.6",
+                                "tags": [
+                                    "cloud",
+                                    "open-dir"
+                                ],
+                                "http_title": "Directory listing for /"
+                            },
+                            {
+                                "port": 8085,
+                                "transport": "tcp",
+                                "product": "Node.js",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 31337,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "cloud",
+                                    "pqc"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "f805abe08f3c55dee954ce63d4799161677ec7d6456d350fde4f5523eb77db84",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -259,12 +478,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-19T23:47:06Z",
+            "last_checked": "2026-12-20T04:19:42Z",
             "observations": [
                 {
                     "key": "2092755",
                     "first_observed": "2026-12-12T23:51:44Z",
-                    "last_observed": "2026-12-19T23:47:06Z",
+                    "last_observed": "2026-12-20T04:19:42Z",
                     "flags": [
                         "sliver"
                     ],
@@ -286,7 +505,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-12T23:53:54Z",
+            "last_checked": "2026-12-20T04:21:56Z",
             "observations": []
         },
         "virustotal": {
