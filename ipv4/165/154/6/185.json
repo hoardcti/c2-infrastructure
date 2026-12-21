@@ -1,0 +1,239 @@
+{
+    "schema_version": 2,
+    "ip": "165.154.6.185",
+    "first_seen": "2026-12-21T04:48:18Z",
+    "last_seen": "2026-12-21T04:48:18Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-21T04:51:20Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-21T04:51:20Z",
+                    "last_observed": "2026-12-21T04:51:20Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+                        "domain": "ucloud.cn",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-21T04:48:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-21T04:48:30Z",
+                    "last_observed": "2026-12-21T04:48:30Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            7000
+                        ],
+                        "hostnames": [
+                            "dj.unionpayinyzq.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:nuxt:nuxt",
+                            "cpe:/a:openbsd:openssh:8.2p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-21T04:48:26Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-21T04:48:26Z",
+                    "last_observed": "2026-12-21T04:48:26Z",
+                    "data": {
+                        "asn": "AS135377",
+                        "as_name": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+                        "as_domain": "ucloud.cn",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-21T04:52:38Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-21T04:52:38Z",
+                    "last_observed": "2026-12-21T04:52:38Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS135377 ucloud information technology (hk) limited",
+                        "country_code": "HK",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-21T04:55:56Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-21T04:55:56Z",
+                    "last_observed": "2026-12-21T04:55:56Z",
+                    "data": {
+                        "org": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+                        "isp": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+                        "asn": "AS135377",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [
+                            "a.unionpayinyzq.com"
+                        ],
+                        "domains": [
+                            "unionpayinyzq.com"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "校长IOS管理系统",
+                                "jarm": "21d19d00021d21d00042d43d00000091f9827a8676a9d9f27d421962a09b5d",
+                                "certificate_sha256": "32e4034bef452cf75ece3bba5ac717ac2c053b1adc63787e03fb1ae736e8038e",
+                                "certificate_subject": "a.unionpayinyzq.com",
+                                "certificate_issuer": "YR2"
+                            },
+                            {
+                                "port": 7000,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-21T04:48:25Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-21T04:48:18Z",
+            "observations": [
+                {
+                    "key": "2112255",
+                    "first_observed": "2026-12-21T04:48:18Z",
+                    "last_observed": "2026-12-21T04:48:18Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "165.154.6.185:8888",
+                        "port": 8888,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-21T00:26:32Z",
+                        "reference": null,
+                        "tags": [
+                            "135377",
+                            "DarkSword",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-21T04:50:32Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-21T04:58:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-21T04:58:33Z",
+                    "last_observed": "2026-12-21T04:58:33Z",
+                    "data": {
+                        "as_owner": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+                        "asn": 135377,
+                        "network": "165.154.0.0/17",
+                        "country": "HK",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 33,
+                            "harmless": 57,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "3fd3fd0003fd3fd00042d42d0000002059a3b916699461c5923779b77cf06b",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
