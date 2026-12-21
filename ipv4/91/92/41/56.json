@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T08:47:40Z",
+            "last_checked": "2026-12-21T21:37:19Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T20:14:40Z",
@@ -43,6 +43,26 @@
                         "isp": "SINO WORLDWIDE TRADING LIMITED",
                         "domain": "sinoworldwidetrading.com",
                         "country_code": "DE",
+                        "hostnames": [
+                            "undefined.hostname.localhost"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:37:19Z",
+                    "last_observed": "2026-12-21T21:37:19Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Caucasus Validator Group",
+                        "domain": "keemail.me",
+                        "country_code": "NL",
                         "hostnames": [
                             "undefined.hostname.localhost"
                         ]
@@ -280,7 +300,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": [
                 {
                     "key": "91.92.41.0/24",
@@ -295,7 +315,7 @@
                 {
                     "key": "91.92.41.0/24",
                     "first_observed": "2026-10-30T18:28:49Z",
-                    "last_observed": "2026-12-20T19:57:41Z",
+                    "last_observed": "2026-12-21T21:33:30Z",
                     "data": {
                         "cidr": "91.92.41.0/24",
                         "sblid": "SBL701005",
@@ -337,7 +357,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-15T20:22:49Z",
+            "last_checked": "2026-12-21T21:47:20Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T20:22:49Z",
@@ -370,6 +390,90 @@
                             },
                             {
                                 "vendor": "Netcraft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "3fd3fd0003fd3fd00042d42d0000002059a3b916699461c5923779b77cf06b",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:47:20Z",
+                    "last_observed": "2026-12-21T21:47:20Z",
+                    "data": {
+                        "as_owner": "Sino Worldwide Trading Limited",
+                        "asn": 211443,
+                        "network": "91.92.41.0/24",
+                        "country": "BG",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 8,
+                            "suspicious": 3,
+                            "undetected": 31,
+                            "harmless": 50,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Netcraft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
                                 "category": "malicious",
                                 "result": "malicious"
                             },

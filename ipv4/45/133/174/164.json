@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T00:11:14Z",
+            "last_checked": "2026-12-21T21:37:15Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T20:14:36Z",
@@ -18,6 +18,24 @@
                         "total_reports": 0,
                         "distinct_reporters": 0,
                         "last_reported_at": "2025-12-11T20:12:47Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Dedispot Web Solution pvt ltd",
+                        "domain": "dedispot.com",
+                        "country_code": "NL",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:37:15Z",
+                    "last_observed": "2026-12-21T21:37:15Z",
+                    "data": {
+                        "abuse_confidence_score": 1,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-11-28T01:44:47Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -261,7 +279,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": []
         },
         "threatfox": {
@@ -297,7 +315,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-15T20:22:19Z",
+            "last_checked": "2026-12-21T21:46:50Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T20:22:19Z",
@@ -320,6 +338,59 @@
                         "flagging_vendors": [
                             {
                                 "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:46:50Z",
+                    "last_observed": "2026-12-21T21:46:50Z",
+                    "data": {
+                        "as_owner": "Dedispot Web Solution pvt ltd",
+                        "asn": 210846,
+                        "network": "45.133.174.0/24",
+                        "country": "AE",
+                        "continent": "AS",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 3,
+                            "undetected": 34,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
                                 "category": "suspicious",
                                 "result": "suspicious"
                             }

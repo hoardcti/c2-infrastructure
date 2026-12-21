@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T00:10:40Z",
+            "last_checked": "2026-12-21T21:36:57Z",
             "observations": [
                 {
                     "first_observed": "2026-10-16T13:52:00Z",
@@ -79,6 +79,24 @@
                         "isp": "",
                         "domain": "",
                         "country_code": "GB",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:36:57Z",
+                    "last_observed": "2026-12-21T21:36:57Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "",
+                        "domain": "",
+                        "country_code": "US",
                         "hostnames": []
                     }
                 }
@@ -198,12 +216,12 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": [
                 {
                     "key": "94.154.40.0/24",
                     "first_observed": "2026-10-16T13:51:02Z",
-                    "last_observed": "2026-12-20T19:57:41Z",
+                    "last_observed": "2026-12-21T21:33:30Z",
                     "data": {
                         "cidr": "94.154.40.0/24",
                         "sblid": "SBL700376",
@@ -245,7 +263,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-16T13:58:51Z",
+            "last_checked": "2026-12-21T21:44:35Z",
             "observations": [
                 {
                     "first_observed": "2026-10-16T13:58:51Z",
@@ -266,6 +284,79 @@
                             "timeout": 0
                         },
                         "flagging_vendors": [],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:44:35Z",
+                    "last_observed": "2026-12-21T21:44:35Z",
+                    "data": {
+                        "as_owner": "Zayo Bandwidth",
+                        "asn": 6461,
+                        "network": "94.154.40.0/24",
+                        "country": "UA",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 8,
+                            "suspicious": 1,
+                            "undetected": 33,
+                            "harmless": 50,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
                         "total_votes": {
                             "harmless": 0,
                             "malicious": 1

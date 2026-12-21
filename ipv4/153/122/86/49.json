@@ -208,7 +208,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-23T21:10:18Z",
+            "last_checked": "2026-12-21T21:41:53Z",
             "observations": [
                 {
                     "first_observed": "2026-11-15T21:41:54Z",
@@ -265,11 +265,64 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-21T21:41:53Z",
+                    "last_observed": "2026-12-21T21:41:53Z",
+                    "data": {
+                        "org": "DIX Co., Ltd.",
+                        "isp": "GMO GlobalSign Holdings K.K.",
+                        "asn": "AS131921",
+                        "os": null,
+                        "country_code": "JP",
+                        "hostnames": [
+                            "isms.ds02.info",
+                            "nagios.dimage.work",
+                            "sec.dimage.work",
+                            "sub0000545552.hmk-temp.com"
+                        ],
+                        "domains": [
+                            "dimage.work",
+                            "ds02.info",
+                            "hmk-temp.com"
+                        ],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Apache httpd",
+                                "jarm": "05d02d20d21d20d05c05d02d05d20d74fcf6501ae7a92319e575bfafd2a827",
+                                "certificate_sha256": "29421a8b82ee5ba4bcdfb905909f3c66e04c156303bd38e59ba4c64957e505df",
+                                "certificate_subject": "sec.dimage.work",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 3333,
+                                "transport": "tcp",
+                                "product": "Ncat http proxy",
+                                "http_title": "Gophish - Login",
+                                "jarm": "2ad2ad0002ad2ad00043d2ad2ad43dc347a1c956987fa29fb299da896c61ea",
+                                "certificate_sha256": "7f477b7af58c4038bd7fa88de53a37064aa4cfd76e17b100fea28e61dbbf360a",
+                                "certificate_subject": "sec.dimage.work",
+                                "certificate_issuer": "ZeroSSL RSA DV SSL CA 2"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "jarm": "2ad2ad0002ad2ad00043d2ad2ad43dc347a1c956987fa29fb299da896c61ea",
+                                "certificate_sha256": "29421a8b82ee5ba4bcdfb905909f3c66e04c156303bd38e59ba4c64957e505df",
+                                "certificate_subject": "sec.dimage.work",
+                                "certificate_issuer": "YR1"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": []
         },
         "threatfox": {

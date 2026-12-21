@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T00:10:38Z",
+            "last_checked": "2026-12-21T21:36:55Z",
             "observations": [
                 {
                     "first_observed": "2026-10-16T13:51:58Z",
@@ -124,6 +124,26 @@
                         "usage_type": "Data Center/Web Hosting/Transit",
                         "isp": "Netrouting, Inc.",
                         "domain": "netr.cloud",
+                        "country_code": "US",
+                        "hostnames": [
+                            "bm-404.netr.cloud"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:36:55Z",
+                    "last_observed": "2026-12-21T21:36:55Z",
+                    "data": {
+                        "abuse_confidence_score": 24,
+                        "total_reports": 8,
+                        "distinct_reporters": 7,
+                        "last_reported_at": "2026-12-05T18:50:34Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Netrouting, Inc.",
+                        "domain": "netrouting.com",
                         "country_code": "US",
                         "hostnames": [
                             "bm-404.netr.cloud"
@@ -351,7 +371,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": []
         },
         "threatfox": {
@@ -387,7 +407,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-16T13:58:37Z",
+            "last_checked": "2026-12-21T21:44:20Z",
             "observations": [
                 {
                     "first_observed": "2026-10-16T13:58:37Z",
@@ -449,6 +469,67 @@
                             "malicious": 1
                         },
                         "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:44:20Z",
+                    "last_observed": "2026-12-21T21:44:20Z",
+                    "data": {
+                        "as_owner": "Netrouting B.V.",
+                        "asn": 6206,
+                        "network": "45.92.16.0/22",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 3,
+                            "undetected": 35,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Chong Lua Dao",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [
+                            "suspicious-udp",
+                            "vpn"
+                        ],
                         "crowdsourced_context": []
                     }
                 }

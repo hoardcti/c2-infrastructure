@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T00:10:43Z",
+            "last_checked": "2026-12-21T21:37:01Z",
             "observations": [
                 {
                     "first_observed": "2026-10-16T08:56:20Z",
@@ -18,6 +18,24 @@
                         "total_reports": 0,
                         "distinct_reporters": 0,
                         "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Deployish Limited",
+                        "domain": "deployish.com",
+                        "country_code": "DE",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:37:01Z",
+                    "last_observed": "2026-12-21T21:37:01Z",
+                    "data": {
+                        "abuse_confidence_score": 1,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-11-29T01:01:06Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -565,7 +583,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": []
         },
         "threatfox": {
@@ -601,7 +619,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-16T09:03:36Z",
+            "last_checked": "2026-12-21T21:45:05Z",
             "observations": [
                 {
                     "first_observed": "2026-10-16T09:03:36Z",
@@ -624,6 +642,65 @@
                         "flagging_vendors": [
                             {
                                 "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "15d3fd16d29d29d00042d43d000000fe02290512647416dcf0a400ccbc0b6b",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:45:05Z",
+                    "last_observed": "2026-12-21T21:45:05Z",
+                    "data": {
+                        "as_owner": "BitCommand LLC",
+                        "asn": 212552,
+                        "network": "46.249.100.0/22",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 5,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
                                 "category": "malicious",
                                 "result": "malicious"
                             }

@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T00:11:06Z",
+            "last_checked": "2026-12-21T21:37:11Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T20:14:32Z",
@@ -27,6 +27,26 @@
                         "country_code": "TR",
                         "hostnames": [
                             "34068-15212.dchost.com"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:37:11Z",
+                    "last_observed": "2026-12-21T21:37:11Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "White Label Services, LLC",
+                        "domain": "whitelabelservices.us",
+                        "country_code": "TR",
+                        "hostnames": [
+                            "static-31-40-204-69.whitelabelservices.us"
                         ]
                     }
                 }
@@ -260,7 +280,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": [
                 {
                     "key": "31.40.204.0/24",
@@ -275,7 +295,7 @@
                 {
                     "key": "31.40.204.0/24",
                     "first_observed": "2026-11-05T10:32:35Z",
-                    "last_observed": "2026-12-20T19:57:41Z",
+                    "last_observed": "2026-12-21T21:33:30Z",
                     "data": {
                         "cidr": "31.40.204.0/24",
                         "sblid": "SBL701049",
@@ -340,7 +360,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-15T20:21:49Z",
+            "last_checked": "2026-12-21T21:46:20Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T20:21:49Z",
@@ -361,6 +381,100 @@
                             "timeout": 0
                         },
                         "flagging_vendors": [],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "28d28d28d00028d00042d42d000000e1ea2a807a629b496b664cf07ad7c08d",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-21T21:46:20Z",
+                    "last_observed": "2026-12-21T21:46:20Z",
+                    "data": {
+                        "as_owner": "Fiba Cloud Operation Company, LLC",
+                        "asn": 44382,
+                        "network": "31.40.204.0/24",
+                        "country": "TR",
+                        "continent": "AS",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 13,
+                            "suspicious": 0,
+                            "undetected": 32,
+                            "harmless": 47,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Dr.Web",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
                         "total_votes": {
                             "harmless": 0,
                             "malicious": 1

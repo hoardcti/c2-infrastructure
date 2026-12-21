@@ -299,11 +299,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-02T01:36:16Z",
-            "last_error": {
-                "occurred_at": "2026-11-15T21:42:46Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-21T21:42:45Z",
             "observations": [
                 {
                     "first_observed": "2026-10-02T01:36:16Z",
@@ -400,11 +396,121 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-21T21:42:45Z",
+                    "last_observed": "2026-12-21T21:42:45Z",
+                    "data": {
+                        "org": "Hetzner Online GmbH",
+                        "isp": "Hetzner Online GmbH",
+                        "asn": "AS24940",
+                        "os": null,
+                        "country_code": "FI",
+                        "hostnames": [
+                            "api.lbcbolivia.com",
+                            "static.111.185.21.65.clients.your-server.de"
+                        ],
+                        "domains": [
+                            "lbcbolivia.com",
+                            "your-server.de"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "malware",
+                            "pqc",
+                            "videogame"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 81,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Laravel",
+                                "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "4f68c277ab5e1ae4108ccdf641472f51202c15bbee4b93ff269280ec087de5da",
+                                "certificate_subject": "api.lbcbolivia.com",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 3000,
+                                "transport": "tcp",
+                                "http_title": "Repuestos Car Circuit"
+                            },
+                            {
+                                "port": 3333,
+                                "transport": "tcp",
+                                "product": "GoPhish",
+                                "tags": [
+                                    "malware"
+                                ],
+                                "http_title": "Gophish - Login",
+                                "jarm": "40d40d40d00000000043d40d40d43d684d61a135bd962c8dd9c541ddbaefa8",
+                                "certificate_sha256": "caf8590d37579e76a904b6aa0ac46fffbc9a0f4e3791fce3af62922c1a7bbea7",
+                                "certificate_organisation": "Gophish"
+                            },
+                            {
+                                "port": 5201,
+                                "transport": "tcp",
+                                "product": "JD-GUI Java decompiler",
+                                "version": "0.3.3"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "phpMyAdmin"
+                            },
+                            {
+                                "port": 25565,
+                                "transport": "tcp",
+                                "product": "Minecraft",
+                                "version": "1.20.1",
+                                "tags": [
+                                    "videogame"
+                                ]
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": []
         },
         "threatfox": {

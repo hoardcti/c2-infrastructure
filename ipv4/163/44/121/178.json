@@ -342,11 +342,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-02T01:36:08Z",
-            "last_error": {
-                "occurred_at": "2026-11-15T21:42:38Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-21T21:42:37Z",
             "observations": [
                 {
                     "first_observed": "2026-10-02T01:36:08Z",
@@ -431,11 +427,86 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-21T21:42:37Z",
+                    "last_observed": "2026-12-21T21:42:37Z",
+                    "data": {
+                        "org": "GMO Internet, Inc.",
+                        "isp": "GMO Internet, Inc.",
+                        "asn": "AS58791",
+                        "os": null,
+                        "country_code": "JP",
+                        "hostnames": [
+                            "v163-44-121-178.wcn9.static.cnode.jp"
+                        ],
+                        "domains": [
+                            "cnode.jp"
+                        ],
+                        "tags": [
+                            "database",
+                            "malware"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.2p1 Ubuntu 4ubuntu0.13"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "OpenResty",
+                                "http_title": "Default Site"
+                            },
+                            {
+                                "port": 81,
+                                "transport": "tcp",
+                                "product": "OpenResty",
+                                "http_title": "Nginx Proxy Manager"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3001,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3333,
+                                "transport": "tcp",
+                                "product": "GoPhish",
+                                "tags": [
+                                    "malware"
+                                ],
+                                "http_title": "Gophish - Login",
+                                "jarm": "28d28d28d00028d00041d28d28d41dd279b0cf765af27fa62e66d7c8281124",
+                                "certificate_sha256": "c61692fdc61c2786d92883233f793ef1413687671e0d809b8756dd7ea26e3457",
+                                "certificate_organisation": "Gophish"
+                            },
+                            {
+                                "port": 5432,
+                                "transport": "tcp",
+                                "product": "PostgreSQL",
+                                "version": "15.11 - 15.14",
+                                "tags": [
+                                    "database"
+                                ]
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-20T19:57:41Z",
+            "last_checked": "2026-12-21T21:33:30Z",
             "observations": []
         },
         "threatfox": {
