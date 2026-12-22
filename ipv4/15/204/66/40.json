@@ -142,11 +142,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-01T05:24:29Z",
-            "last_error": {
-                "occurred_at": "2026-11-16T09:22:17Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-22T11:20:57Z",
             "observations": [
                 {
                     "first_observed": "2026-10-02T08:21:07Z",
@@ -274,6 +270,56 @@
                                 "product": "Sliver C2",
                                 "tags": [
                                     "c2"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "d0578ddc0dcfae2ed5471918784563f8e88ff811de72cce9ff082a299a1cbed0",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T11:20:57Z",
+                    "last_observed": "2026-12-22T11:20:57Z",
+                    "data": {
+                        "org": "OVH US LLC",
+                        "isp": "OVH SAS",
+                        "asn": "AS16276",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "vps-bc5956d1.vps.ovh.us"
+                        ],
+                        "domains": [
+                            "ovh.us"
+                        ],
+                        "tags": [
+                            "c2",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 31337,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "pqc"
                                 ],
                                 "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
                                 "certificate_sha256": "d0578ddc0dcfae2ed5471918784563f8e88ff811de72cce9ff082a299a1cbed0",

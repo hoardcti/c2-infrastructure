@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T08:48:30Z",
+            "last_checked": "2026-12-22T11:14:17Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T11:09:20Z",
@@ -18,6 +18,24 @@
                         "total_reports": 0,
                         "distinct_reporters": 0,
                         "last_reported_at": "2026-04-17T23:07:16Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)",
+                        "domain": "huawei.com",
+                        "country_code": "CN",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T11:14:17Z",
+                    "last_observed": "2026-12-22T11:14:17Z",
+                    "data": {
+                        "abuse_confidence_score": 1,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-11-28T02:04:30Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -1025,7 +1043,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-15T11:19:38Z",
+            "last_checked": "2026-12-22T11:21:17Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T11:19:38Z",
@@ -1070,6 +1088,89 @@
                                 "vendor": "Gridinsoft",
                                 "category": "suspicious",
                                 "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 2
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T11:21:17Z",
+                    "last_observed": "2026-12-22T11:21:17Z",
+                    "data": {
+                        "as_owner": "Huawei Cloud Service data center",
+                        "asn": 55990,
+                        "network": "60.204.0.0/16",
+                        "country": "CN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -12,
+                        "analysis_stats": {
+                            "malicious": 9,
+                            "suspicious": 2,
+                            "undetected": 33,
+                            "harmless": 48,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Chong Lua Dao",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
                             },
                             {
                                 "vendor": "alphaMountain.ai",
