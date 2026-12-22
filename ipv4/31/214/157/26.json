@@ -1,0 +1,417 @@
+{
+    "schema_version": 2,
+    "ip": "31.214.157.26",
+    "first_seen": "2026-12-22T18:58:02Z",
+    "last_seen": "2026-12-22T18:58:02Z",
+    "flags": [
+        "evilginx"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-22T19:01:01Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-22T19:01:01Z",
+                    "last_observed": "2026-12-22T19:01:01Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "servinga GmbH",
+                        "domain": "servinga.com",
+                        "country_code": "NL",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-22T18:58:09Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-22T18:58:09Z",
+                    "last_observed": "2026-12-22T18:58:09Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            53,
+                            143,
+                            443,
+                            465,
+                            993,
+                            995,
+                            2082,
+                            2086,
+                            2087,
+                            2095
+                        ],
+                        "hostnames": [
+                            "gyfdghf.store",
+                            "server.exemplumtranslatum.space"
+                        ],
+                        "cpes": [
+                            "cpe:/a:apache:http_server",
+                            "cpe:/a:exim:exim:4.100.3",
+                            "cpe:/a:openbsd:openssh:9.9",
+                            "cpe:/a:powerdns:authoritative_server:5.1.7"
+                        ],
+                        "tags": [
+                            "open-dir",
+                            "pqc",
+                            "starttls"
+                        ],
+                        "vulns": [
+                            "CVE-2007-2768",
+                            "CVE-2008-3844",
+                            "CVE-2023-51767",
+                            "CVE-2025-26465",
+                            "CVE-2025-26466",
+                            "CVE-2025-32728",
+                            "CVE-2026-106552",
+                            "CVE-2026-106553",
+                            "CVE-2026-106555",
+                            "CVE-2026-106582",
+                            "CVE-2026-106583",
+                            "CVE-2026-106584",
+                            "CVE-2026-106585",
+                            "CVE-2026-106586",
+                            "CVE-2026-106587",
+                            "CVE-2026-123158",
+                            "CVE-2026-35385",
+                            "CVE-2026-35387",
+                            "CVE-2026-35388",
+                            "CVE-2026-35414",
+                            "CVE-2026-59995",
+                            "CVE-2026-59996",
+                            "CVE-2026-59997",
+                            "CVE-2026-59998",
+                            "CVE-2026-59999",
+                            "CVE-2026-60000",
+                            "CVE-2026-60001",
+                            "CVE-2026-60002",
+                            "CVE-2026-73281",
+                            "CVE-2026-73282",
+                            "CVE-2026-73283"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-22T18:58:09Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-22T18:58:09Z",
+                    "last_observed": "2026-12-22T18:58:09Z",
+                    "data": {
+                        "asn": "AS58329",
+                        "as_name": "servinga GmbH",
+                        "as_domain": "servinga.com",
+                        "country_code": "NL",
+                        "country": "The Netherlands",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-22T19:02:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-22T19:02:19Z",
+                    "last_observed": "2026-12-22T19:02:19Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS58329 servinga gmbh",
+                        "country_code": "NL",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-22T19:05:38Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-22T18:58:09Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-22T18:58:02Z",
+            "observations": [
+                {
+                    "key": "2115075",
+                    "first_observed": "2026-12-22T18:58:02Z",
+                    "last_observed": "2026-12-22T18:58:02Z",
+                    "flags": [
+                        "evilginx"
+                    ],
+                    "data": {
+                        "ioc": "31.214.157.26:8082",
+                        "port": 8082,
+                        "threat_type": "botnet_cc",
+                        "malware": "Evilginx",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.evilginx",
+                        "confidence_level": 75,
+                        "first_seen": "2026-12-22T12:04:24Z",
+                        "reference": null,
+                        "tags": [
+                            "EvilGinx",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-22T19:00:15Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-22T19:00:15Z",
+                    "last_observed": "2026-12-22T19:00:15Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/31.214.157.26/",
+                        "first_seen": "2019-10-12T03:30:03Z",
+                        "url_count": 12,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "244099",
+                                "url": "http://31.214.157.26/armv4l",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:30:08Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244103",
+                                "url": "http://31.214.157.26/powerpc",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:30:17Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244104",
+                                "url": "http://31.214.157.26/m68k",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:30:19Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244105",
+                                "url": "http://31.214.157.26/mips",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:30:21Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244106",
+                                "url": "http://31.214.157.26/x86",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:37:03Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244107",
+                                "url": "http://31.214.157.26/sparc",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:37:05Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244108",
+                                "url": "http://31.214.157.26/armv5l",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:37:07Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244109",
+                                "url": "http://31.214.157.26/i686",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:38:08Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244112",
+                                "url": "http://31.214.157.26/i586",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:38:17Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244113",
+                                "url": "http://31.214.157.26/sh4",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:38:20Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "bashlite",
+                                    "elf",
+                                    "gafgyt"
+                                ]
+                            },
+                            {
+                                "id": "244115",
+                                "url": "http://31.214.157.26/armv6l",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:38:27Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf"
+                                ]
+                            },
+                            {
+                                "id": "244116",
+                                "url": "http://31.214.157.26/mipsel",
+                                "status": "offline",
+                                "date_added": "2019-10-12T03:38:30Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "virustotal": {
+            "last_checked": "2026-12-22T19:07:36Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-22T19:07:36Z",
+                    "last_observed": "2026-12-22T19:07:36Z",
+                    "data": {
+                        "as_owner": "servinga GmbH",
+                        "asn": 58329,
+                        "network": "31.214.157.0/24",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 9,
+                            "suspicious": 0,
+                            "undetected": 33,
+                            "harmless": 50,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Chong Lua Dao",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "phishing"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "15d3fd16d29d29d00042d43d0000009ec686233a4398bea334ba5e62e34a01",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "186.244.231.138",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-22T11:10:51Z",
+    "last_seen": "2026-12-22T18:58:02Z",
     "flags": [
         "unknown malware"
     ],
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-15T16:33:46Z",
+            "last_checked": "2026-12-22T18:59:08Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:33:46Z",
@@ -48,6 +48,36 @@
                         "cpes": [
                             "cpe:/a:f5:nginx:1.20.1",
                             "cpe:/a:openbsd:openssh:for_Windows_7.7"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T18:59:08Z",
+                    "last_observed": "2026-12-22T18:59:08Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            2222,
+                            3000,
+                            5357,
+                            8888
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:expressjs:express",
+                            "cpe:/a:f5:nginx:1.20.1",
+                            "cpe:/a:nodejs:node.js",
+                            "cpe:/a:openbsd:openssh:for_Windows_8.1"
                         ],
                         "tags": [
                             "eol-product",
@@ -81,11 +111,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-15T16:38:49Z",
+            "last_checked": "2026-12-22T19:04:15Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:38:49Z",
-                    "last_observed": "2026-12-15T16:38:49Z",
+                    "last_observed": "2026-12-22T19:04:15Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS7738 telemar norte leste s.a.",
@@ -97,7 +127,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-15T16:42:07Z",
+            "last_checked": "2026-12-22T19:07:33Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:42:07Z",
@@ -155,6 +185,69 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-22T19:07:33Z",
+                    "last_observed": "2026-12-22T19:07:33Z",
+                    "data": {
+                        "org": "Uscloud Inc",
+                        "isp": "Cloudvalley Sdn. Bhd.",
+                        "asn": "AS154376",
+                        "os": null,
+                        "country_code": "BR",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "eol-product",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.20.1",
+                                "tags": [
+                                    "eol-product"
+                                ]
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.20.1",
+                                "tags": [
+                                    "eol-product",
+                                    "self-signed"
+                                ],
+                                "jarm": "21d19d00021d21d00042d43d0000007ee659769b367ed43174f0486d0ab737",
+                                "certificate_sha256": "dc94d9e51b7a24d0f18aff49292cfda8f3f430a32e1f4fabdc1950bddf2d8ee0",
+                                "certificate_subject": "invalid.local",
+                                "certificate_issuer": "invalid.local"
+                            },
+                            {
+                                "port": 2222,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "for_Windows_8.1"
+                            },
+                            {
+                                "port": 3000,
+                                "transport": "tcp",
+                                "product": "Node.js",
+                                "http_title": "403 Forbidden"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -163,12 +256,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-22T11:10:51Z",
+            "last_checked": "2026-12-22T18:58:02Z",
             "observations": [
                 {
                     "key": "2097673",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-22T11:10:51Z",
+                    "last_observed": "2026-12-22T18:58:02Z",
                     "flags": [
                         "unknown malware"
                     ],

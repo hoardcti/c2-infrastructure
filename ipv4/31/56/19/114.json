@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "31.56.19.114",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-22T11:10:51Z",
+    "last_seen": "2026-12-22T18:58:02Z",
     "flags": [
         "bashlite"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-15T16:35:51Z",
+            "last_checked": "2026-12-22T19:01:17Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:35:51Z",
@@ -27,11 +27,29 @@
                         "country_code": "DE",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-22T19:01:17Z",
+                    "last_observed": "2026-12-22T19:01:17Z",
+                    "data": {
+                        "abuse_confidence_score": 34,
+                        "total_reports": 152,
+                        "distinct_reporters": 79,
+                        "last_reported_at": "2026-11-20T07:22:18Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Internet Utilities Europe and Asia Limited",
+                        "domain": "netutils.io",
+                        "country_code": "DE",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-15T16:32:56Z",
+            "last_checked": "2026-12-22T18:58:18Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:32:56Z",
@@ -40,6 +58,40 @@
                         "ports": [
                             80,
                             3000
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:apache:http_server:2.4.69",
+                            "cpe:/o:debian:debian_linux"
+                        ],
+                        "tags": [
+                            "open-dir"
+                        ],
+                        "vulns": [
+                            "CVE-2007-4723",
+                            "CVE-2009-0796",
+                            "CVE-2009-2299",
+                            "CVE-2011-1176",
+                            "CVE-2011-2688",
+                            "CVE-2012-3526",
+                            "CVE-2012-4001",
+                            "CVE-2012-4360",
+                            "CVE-2013-0941",
+                            "CVE-2013-0942",
+                            "CVE-2013-2765",
+                            "CVE-2013-4365",
+                            "CVE-2026-106023",
+                            "CVE-2026-109163",
+                            "CVE-2026-119618"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T18:58:18Z",
+                    "last_observed": "2026-12-22T18:58:18Z",
+                    "data": {
+                        "ports": [
+                            80
                         ],
                         "hostnames": [],
                         "cpes": [
@@ -89,7 +141,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-15T16:37:09Z",
+            "last_checked": "2026-12-22T19:02:35Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:37:09Z",
@@ -187,11 +239,99 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-22T19:02:35Z",
+                    "last_observed": "2026-12-22T19:02:35Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS31549 aria shatel company ltd",
+                        "country_code": "IR",
+                        "pulse_count": 5,
+                        "pulses": [
+                            {
+                                "id": "69ebf361c06a57718d0c0838",
+                                "name": "HoneyAI — HTTP Honeypot (Live)",
+                                "created": "2026-04-24T22:49:05.144Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "automated",
+                                    "galah",
+                                    "honeypot",
+                                    "http",
+                                    "scanner"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6abda9a152e4a33884d8685b",
+                                "name": "Honeypot Data – T-Pot - Sydney, Australia - October 2026",
+                                "created": "2026-10-01T00:30:25.525Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "cowrie",
+                                    "dionaea",
+                                    "fatt",
+                                    "honeypot",
+                                    "honeytrap",
+                                    "mailoney",
+                                    "p0f",
+                                    "sensor-tagged",
+                                    "sentrypeer",
+                                    "suricata",
+                                    "tanner",
+                                    "tpot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6ad4cc64458007fd15c997b1",
+                                "name": "Scan port 8080 HTTP and proxy (S3#)",
+                                "created": "2026-10-18T13:40:52.716Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "Malicious IP",
+                                    "blacklist",
+                                    "botnet",
+                                    "honeypot",
+                                    "scan",
+                                    "tcp"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afd896801aa8d2bfeae2f70",
+                                "name": "IPSum Malware List",
+                                "created": "2026-11-18T11:17:56.841Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "ip number",
+                                    "ipsum threat"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6afd896cfbd12797a7f4e907",
+                                "name": "IPSum Malware List",
+                                "created": "2026-11-18T11:18:01.351Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "ip number",
+                                    "ipsum threat"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "shodan": {
             "last_checked": "2026-12-15T16:40:27Z",
+            "last_error": {
+                "occurred_at": "2026-12-22T19:05:54Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:40:27Z",
@@ -250,12 +390,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-22T11:10:51Z",
+            "last_checked": "2026-12-22T18:58:02Z",
             "observations": [
                 {
                     "key": "2097747",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-22T11:10:51Z",
+                    "last_observed": "2026-12-22T18:58:02Z",
                     "flags": [
                         "bashlite"
                     ],
@@ -278,7 +418,7 @@
                 {
                     "key": "2097746",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-22T11:10:51Z",
+                    "last_observed": "2026-12-22T18:58:02Z",
                     "flags": [
                         "bashlite"
                     ],
@@ -301,7 +441,7 @@
                 {
                     "key": "2097744",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-22T11:10:51Z",
+                    "last_observed": "2026-12-22T18:58:02Z",
                     "flags": [
                         "bashlite"
                     ],
@@ -324,11 +464,11 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-15T16:35:03Z",
+            "last_checked": "2026-12-22T19:00:29Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:35:03Z",
-                    "last_observed": "2026-12-15T16:35:03Z",
+                    "last_observed": "2026-12-22T19:00:29Z",
                     "data": {
                         "urlhaus_reference": "https://urlhaus.abuse.ch/host/31.56.19.114/",
                         "first_seen": "2026-10-27T05:49:05Z",

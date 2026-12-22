@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "188.120.233.104",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-22T11:10:51Z",
+    "last_seen": "2026-12-22T18:58:02Z",
     "flags": [
         "njrat"
     ],
@@ -33,7 +33,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-15T16:33:47Z",
+            "last_checked": "2026-12-22T18:59:09Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:33:47Z",
@@ -50,6 +50,28 @@
                             "cpe:/a:f5:nginx"
                         ],
                         "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T18:59:09Z",
+                    "last_observed": "2026-12-22T18:59:09Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            3306,
+                            9312
+                        ],
+                        "hostnames": [
+                            "wizardgum.ru"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:oracle:mysql:8.4.8-8"
+                        ],
+                        "tags": [
+                            "database"
+                        ],
                         "vulns": []
                     }
                 }
@@ -74,11 +96,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-15T16:38:51Z",
+            "last_checked": "2026-12-22T19:04:17Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:38:51Z",
-                    "last_observed": "2026-12-15T16:38:51Z",
+                    "last_observed": "2026-12-22T19:04:17Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS29182 jsc iot",
@@ -90,7 +112,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-15T16:42:09Z",
+            "last_checked": "2026-12-22T19:07:35Z",
             "observations": [
                 {
                     "first_observed": "2026-12-15T16:42:09Z",
@@ -118,6 +140,47 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-22T19:07:35Z",
+                    "last_observed": "2026-12-22T19:07:35Z",
+                    "data": {
+                        "org": "RU-JSCIOT JSC IOT",
+                        "isp": "RU-JSCIOT JSC IOT",
+                        "asn": "AS29182",
+                        "os": null,
+                        "country_code": "RU",
+                        "hostnames": [
+                            "wizardgum.ru"
+                        ],
+                        "domains": [
+                            "wizardgum.ru"
+                        ],
+                        "tags": [
+                            "database"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "403 Forbidden"
+                            },
+                            {
+                                "port": 3306,
+                                "transport": "tcp",
+                                "product": "MySQL",
+                                "version": "8.4.8-8",
+                                "tags": [
+                                    "database"
+                                ],
+                                "certificate_sha256": "064fa643ecdd34b69339f46d133bc9b566ddcf2164aef39018b722db1daafa97",
+                                "certificate_subject": "MySQL_Server_8.0.44-35_Auto_Generated_Server_Certificate",
+                                "certificate_issuer": "MySQL_Server_8.0.44-35_Auto_Generated_CA_Certificate"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -126,12 +189,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-22T11:10:51Z",
+            "last_checked": "2026-12-22T18:58:02Z",
             "observations": [
                 {
                     "key": "2097792",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-22T11:10:51Z",
+                    "last_observed": "2026-12-22T18:58:02Z",
                     "flags": [
                         "njrat"
                     ],
