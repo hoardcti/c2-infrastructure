@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "37.152.178.109",
     "first_seen": "2026-11-23T00:06:12Z",
-    "last_seen": "2026-12-21T21:33:23Z",
+    "last_seen": "2026-12-22T03:09:22Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-14T22:11:06Z",
+            "last_checked": "2026-12-22T03:13:01Z",
             "observations": [
                 {
                     "first_observed": "2026-11-23T00:09:10Z",
-                    "last_observed": "2026-12-14T22:11:06Z",
+                    "last_observed": "2026-12-22T03:13:01Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,11 +31,11 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-14T22:07:57Z",
+            "last_checked": "2026-12-22T03:09:52Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T07:14:14Z",
-                    "last_observed": "2026-12-14T22:07:57Z",
+                    "last_observed": "2026-12-22T03:09:52Z",
                     "data": {
                         "ports": [
                             22,
@@ -79,11 +79,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-14T22:12:26Z",
+            "last_checked": "2026-12-22T03:14:19Z",
             "observations": [
                 {
                     "first_observed": "2026-11-23T00:11:19Z",
-                    "last_observed": "2026-12-14T22:12:26Z",
+                    "last_observed": "2026-12-22T03:14:19Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS202468 noyan abr arvan co. ( private joint stock)",
@@ -95,23 +95,76 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-12-14T22:15:44Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-22T03:17:55Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-22T03:17:55Z",
+                    "last_observed": "2026-12-22T03:17:55Z",
+                    "data": {
+                        "org": "Noyan Abr Arvan Co. ( Private Joint Stock)",
+                        "isp": "Noyan Abr Arvan Co. ( Private Joint Stock)",
+                        "asn": "AS202468",
+                        "os": "Ubuntu",
+                        "country_code": "IR",
+                        "hostnames": [
+                            "dl.fanava.top"
+                        ],
+                        "domains": [
+                            "fanava.top"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.28.3",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.28.3",
+                                "tags": [
+                                    "eol-product",
+                                    "pqc"
+                                ],
+                                "http_title": "404 Not Found",
+                                "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "b349088e49dfa7b3d8fc6c8148a7d4558562c84622150163bada32b176bd2a62",
+                                "certificate_subject": "dl.fanava.top",
+                                "certificate_issuer": "YE1"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-21T21:33:30Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-21T21:33:23Z",
+            "last_checked": "2026-12-22T03:09:22Z",
             "observations": [
                 {
                     "key": "2041173",
                     "first_observed": "2026-11-23T00:06:12Z",
-                    "last_observed": "2026-12-21T21:33:23Z",
+                    "last_observed": "2026-12-22T03:09:22Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -133,7 +186,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-14T22:10:17Z",
+            "last_checked": "2026-12-22T03:12:13Z",
             "observations": []
         },
         "virustotal": {

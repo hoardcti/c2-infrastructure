@@ -130,11 +130,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-04T05:44:16Z",
-            "last_error": {
-                "occurred_at": "2026-12-14T22:16:02Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-22T03:18:13Z",
             "observations": [
                 {
                     "first_observed": "2026-11-04T05:44:16Z",
@@ -166,6 +162,48 @@
                                 "port": 8443,
                                 "transport": "tcp",
                                 "jarm": "00000000000000000000000000000000000000000000000000000000000000",
+                                "certificate_sha256": "5cf2e7076c93af4ba2c599238bfa3e03ff9c550853e562264cd78cea4124aebc",
+                                "certificate_subject": "*.earn.fm",
+                                "certificate_issuer": "SSL.com TLS Issuing RSA CA R1"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T03:18:13Z",
+                    "last_observed": "2026-12-22T03:18:13Z",
+                    "data": {
+                        "org": "Hetzner Online GmbH",
+                        "isp": "Hetzner Online GmbH",
+                        "asn": "AS24940",
+                        "os": null,
+                        "country_code": "DE",
+                        "hostnames": [
+                            "earn.fm",
+                            "static.40.45.203.116.clients.your-server.de"
+                        ],
+                        "domains": [
+                            "earn.fm",
+                            "your-server.de"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "jarm": "00000000000000000042d42d0000009535d5979f591ae8e547c5e5743e5b64",
                                 "certificate_sha256": "5cf2e7076c93af4ba2c599238bfa3e03ff9c550853e562264cd78cea4124aebc",
                                 "certificate_subject": "*.earn.fm",
                                 "certificate_issuer": "SSL.com TLS Issuing RSA CA R1"
