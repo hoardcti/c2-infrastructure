@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-15T21:36:34Z",
+            "last_checked": "2026-12-22T23:50:35Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T17:55:31Z",
@@ -89,6 +89,24 @@
                         "abuse_confidence_score": 79,
                         "total_reports": 28,
                         "distinct_reporters": 22,
+                        "last_reported_at": "2026-11-07T02:00:05Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "DigitalOcean, LLC",
+                        "domain": "digitalocean.com",
+                        "country_code": "SG",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T23:50:35Z",
+                    "last_observed": "2026-12-22T23:50:35Z",
+                    "data": {
+                        "abuse_confidence_score": 32,
+                        "total_reports": 23,
+                        "distinct_reporters": 19,
                         "last_reported_at": "2026-11-07T02:00:05Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
@@ -304,7 +322,7 @@
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-21T21:33:30Z",
+            "last_checked": "2026-12-22T23:46:46Z",
             "observations": []
         },
         "threatfox": {
@@ -383,7 +401,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-14T18:04:01Z",
+            "last_checked": "2026-12-23T00:00:25Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T18:04:01Z",
@@ -416,6 +434,80 @@
                             },
                             {
                                 "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "3fd3fd0003fd3fd21c42d42d000000bdfc58c9a46434368cf60aa440385763",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-23T00:00:25Z",
+                    "last_observed": "2026-12-23T00:00:25Z",
+                    "data": {
+                        "as_owner": "DigitalOcean, LLC",
+                        "asn": 14061,
+                        "network": "129.212.192.0/18",
+                        "country": "SG",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 7,
+                            "suspicious": 2,
+                            "undetected": 32,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lumu",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
                                 "category": "suspicious",
                                 "result": "suspicious"
                             }

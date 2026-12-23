@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-15T21:36:24Z",
+            "last_checked": "2026-12-22T23:50:25Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T17:55:20Z",
@@ -18,6 +18,24 @@
                         "total_reports": 0,
                         "distinct_reporters": 0,
                         "last_reported_at": "2026-07-09T10:43:52Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Blatant Technologies, LLC",
+                        "domain": "blatant.host",
+                        "country_code": "DE",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T23:50:25Z",
+                    "last_observed": "2026-12-22T23:50:25Z",
+                    "data": {
+                        "abuse_confidence_score": 1,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-11-27T00:12:39Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -955,12 +973,12 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-21T21:33:30Z",
+            "last_checked": "2026-12-22T23:46:46Z",
             "observations": [
                 {
                     "key": "64.89.160.0/23",
                     "first_observed": "2026-10-14T17:52:26Z",
-                    "last_observed": "2026-12-21T21:33:30Z",
+                    "last_observed": "2026-12-22T23:46:46Z",
                     "data": {
                         "cidr": "64.89.160.0/23",
                         "sblid": "SBL692141",
@@ -970,7 +988,7 @@
                 {
                     "key": "64.89.160.0/22",
                     "first_observed": "2026-10-14T17:52:26Z",
-                    "last_observed": "2026-12-21T21:33:30Z",
+                    "last_observed": "2026-12-22T23:46:46Z",
                     "data": {
                         "cidr": "64.89.160.0/22",
                         "sblid": "SBL692143",
@@ -1148,7 +1166,7 @@
             ]
         },
         "virustotal": {
-            "last_checked": "2026-10-14T18:02:46Z",
+            "last_checked": "2026-12-22T23:59:10Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T18:02:46Z",
@@ -1238,6 +1256,115 @@
                                 "severity": "high"
                             }
                         ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T23:59:10Z",
+                    "last_observed": "2026-12-22T23:59:10Z",
+                    "data": {
+                        "as_owner": "Blatant",
+                        "asn": 403005,
+                        "network": "64.89.160.0/23",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -69,
+                        "analysis_stats": {
+                            "malicious": 16,
+                            "suspicious": 0,
+                            "undetected": 31,
+                            "harmless": 45,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Emsisoft",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "VIPRE",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Viettel Threat Intelligence",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 2
+                        },
+                        "tags": [],
+                        "jarm": "2ad2ad16d2ad2ad22c42d42d0000006f254909a73bf62f6b28507e9fb451b5",
+                        "crowdsourced_context": []
                     }
                 }
             ]

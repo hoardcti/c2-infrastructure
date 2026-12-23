@@ -8,11 +8,11 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T21:04:16Z",
+            "last_checked": "2026-12-22T23:50:15Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T00:24:39Z",
-                    "last_observed": "2026-11-23T21:04:16Z",
+                    "last_observed": "2026-12-22T23:50:15Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -509,12 +509,12 @@
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-21T21:33:30Z",
+            "last_checked": "2026-12-22T23:46:46Z",
             "observations": [
                 {
                     "key": "206.123.128.0/19",
                     "first_observed": "2026-10-29T14:08:33Z",
-                    "last_observed": "2026-12-21T21:33:30Z",
+                    "last_observed": "2026-12-22T23:46:46Z",
                     "data": {
                         "cidr": "206.123.128.0/19",
                         "sblid": "SBL692931",
@@ -556,7 +556,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-15T00:32:47Z",
+            "last_checked": "2026-12-22T23:57:40Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T00:32:47Z",
@@ -586,6 +586,60 @@
                                 "vendor": "Gridinsoft",
                                 "category": "suspicious",
                                 "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Sophos",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "07d19d1ad21d21d07c42d43d0000009424803a662b126a748cf4f90707a33c",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T23:57:40Z",
+                    "last_observed": "2026-12-22T23:57:40Z",
+                    "data": {
+                        "as_owner": "M247 Europe SRL",
+                        "asn": 9009,
+                        "network": "206.123.152.0/23",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 1,
+                            "undetected": 32,
+                            "harmless": 55,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
                             },
                             {
                                 "vendor": "Sophos",

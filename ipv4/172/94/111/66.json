@@ -8,11 +8,11 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-23T21:04:14Z",
+            "last_checked": "2026-12-22T23:50:13Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T00:24:37Z",
-                    "last_observed": "2026-11-23T21:04:14Z",
+                    "last_observed": "2026-12-22T23:50:13Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -102,12 +102,12 @@
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-21T21:33:30Z",
+            "last_checked": "2026-12-22T23:46:46Z",
             "observations": [
                 {
                     "key": "172.94.0.0/17",
                     "first_observed": "2026-10-29T14:08:33Z",
-                    "last_observed": "2026-12-21T21:33:30Z",
+                    "last_observed": "2026-12-22T23:46:46Z",
                     "data": {
                         "cidr": "172.94.0.0/17",
                         "sblid": "SBL688689",
@@ -149,7 +149,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-15T00:32:32Z",
+            "last_checked": "2026-12-22T23:57:25Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T00:32:32Z",
@@ -170,6 +170,64 @@
                             "timeout": 0
                         },
                         "flagging_vendors": [
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-22T23:57:25Z",
+                    "last_observed": "2026-12-22T23:57:25Z",
+                    "data": {
+                        "as_owner": "M247 Europe SRL",
+                        "asn": 9009,
+                        "network": "172.94.110.0/23",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 5,
+                            "suspicious": 1,
+                            "undetected": 32,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
                             {
                                 "vendor": "alphaMountain.ai",
                                 "category": "malicious",
