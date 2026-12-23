@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "194.110.247.46",
     "first_seen": "2026-12-15T16:32:27Z",
-    "last_seen": "2026-12-23T05:26:37Z",
+    "last_seen": "2026-12-23T13:24:33Z",
     "flags": [
         "bashlite"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-16T07:59:17Z",
+            "last_checked": "2026-12-23T13:28:27Z",
             "observations": [
                 {
                     "first_observed": "2026-12-16T07:59:17Z",
-                    "last_observed": "2026-12-16T07:59:17Z",
+                    "last_observed": "2026-12-23T13:28:27Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -406,23 +406,85 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-12-16T08:03:13Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-23T13:32:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-23T13:32:42Z",
+                    "last_observed": "2026-12-23T13:32:42Z",
+                    "data": {
+                        "org": "ALEXHOST SRL",
+                        "isp": "ALEXHOST S.R.L.",
+                        "asn": "AS200019",
+                        "os": "Linux",
+                        "country_code": "MD",
+                        "hostnames": [
+                            "beszel.mistika.software",
+                            "jobs",
+                            "srv1.example.com"
+                        ],
+                        "domains": [
+                            "example.com",
+                            "jobs",
+                            "mistika.software"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "mptcp",
+                                    "pqc"
+                                ],
+                                "http_title": "404 — Not Found",
+                                "jarm": "00000000000000000000000000000000000000000000000000000000000000",
+                                "certificate_sha256": "bb68db51c2481e59756c1ad69e12e25d2ad87e861cab1e9f48d1c53caad400c3",
+                                "certificate_subject": "beszel.mistika.software",
+                                "certificate_issuer": "YE2"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-22T11:10:57Z",
+            "last_checked": "2026-12-23T13:24:40Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-23T05:26:37Z",
+            "last_checked": "2026-12-23T13:24:33Z",
             "observations": [
                 {
                     "key": "2097850",
                     "first_observed": "2026-12-15T16:32:27Z",
-                    "last_observed": "2026-12-23T05:26:37Z",
+                    "last_observed": "2026-12-23T13:24:33Z",
                     "flags": [
                         "bashlite"
                     ],

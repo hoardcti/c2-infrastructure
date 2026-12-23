@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "52.128.230.142",
     "first_seen": "2026-12-16T07:55:19Z",
-    "last_seen": "2026-12-23T05:26:37Z",
+    "last_seen": "2026-12-23T13:24:33Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-16T07:58:25Z",
+            "last_checked": "2026-12-23T13:27:35Z",
             "observations": [
                 {
                     "first_observed": "2026-12-16T07:58:25Z",
-                    "last_observed": "2026-12-16T07:58:25Z",
+                    "last_observed": "2026-12-23T13:27:35Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-16T07:55:34Z",
+            "last_checked": "2026-12-23T13:24:44Z",
             "observations": [
                 {
                     "first_observed": "2026-12-16T07:55:34Z",
@@ -50,6 +50,34 @@
                         ],
                         "tags": [],
                         "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-23T13:24:44Z",
+                    "last_observed": "2026-12-23T13:24:44Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            2000
+                        ],
+                        "hostnames": [
+                            "opop8899.icu",
+                            "shop7273.cc"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
                     }
                 }
             ]
@@ -73,11 +101,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-16T07:59:43Z",
+            "last_checked": "2026-12-23T13:28:53Z",
             "observations": [
                 {
                     "first_observed": "2026-12-16T07:59:43Z",
-                    "last_observed": "2026-12-16T07:59:43Z",
+                    "last_observed": "2026-12-23T13:28:53Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS45753 netsec limited",
@@ -90,6 +118,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-16T08:03:01Z",
+            "last_error": {
+                "occurred_at": "2026-12-23T13:32:30Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-12-16T08:03:01Z",
@@ -166,12 +198,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-23T05:26:37Z",
+            "last_checked": "2026-12-23T13:24:33Z",
             "observations": [
                 {
                     "key": "2099636",
                     "first_observed": "2026-12-16T07:55:19Z",
-                    "last_observed": "2026-12-23T05:26:37Z",
+                    "last_observed": "2026-12-23T13:24:33Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -195,7 +227,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-16T07:57:37Z",
+            "last_checked": "2026-12-23T13:26:47Z",
             "observations": []
         },
         "virustotal": {

@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "176.125.243.86",
     "first_seen": "2026-12-16T07:55:19Z",
-    "last_seen": "2026-12-23T05:26:37Z",
+    "last_seen": "2026-12-23T13:24:33Z",
     "flags": [
         "cobalt strike"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-16T07:58:35Z",
+            "last_checked": "2026-12-23T13:27:45Z",
             "observations": [
                 {
                     "first_observed": "2026-12-16T07:58:35Z",
@@ -29,11 +29,31 @@
                             "bigone"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-23T13:27:45Z",
+                    "last_observed": "2026-12-23T13:27:45Z",
+                    "data": {
+                        "abuse_confidence_score": 46,
+                        "total_reports": 10,
+                        "distinct_reporters": 10,
+                        "last_reported_at": "2026-12-12T09:00:22Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "ALEXHOST SRL",
+                        "domain": "alexhost.com",
+                        "country_code": "MD",
+                        "hostnames": [
+                            "bigone"
+                        ]
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-16T07:55:39Z",
+            "last_checked": "2026-12-23T13:24:49Z",
             "observations": [
                 {
                     "first_observed": "2026-12-16T07:55:39Z",
@@ -55,6 +75,50 @@
                         "tags": [
                             "open-dir",
                             "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052",
+                            "CVE-2023-27043",
+                            "CVE-2024-6232",
+                            "CVE-2024-7592",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2026-0864",
+                            "CVE-2026-15308",
+                            "CVE-2026-3087",
+                            "CVE-2026-3644",
+                            "CVE-2026-4519",
+                            "CVE-2026-4786",
+                            "CVE-2026-6019",
+                            "CVE-2026-6100",
+                            "CVE-2026-7210"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-23T13:24:49Z",
+                    "last_observed": "2026-12-23T13:24:49Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            8888
+                        ],
+                        "hostnames": [
+                            "bigone"
+                        ],
+                        "cpes": [
+                            "cpe:/a:python:python:3.12.3"
+                        ],
+                        "tags": [
+                            "open-dir"
                         ],
                         "vulns": [
                             "CVE-2009-2940",
@@ -103,7 +167,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-16T07:59:53Z",
+            "last_checked": "2026-12-23T13:29:03Z",
             "observations": [
                 {
                     "first_observed": "2026-12-16T07:59:53Z",
@@ -126,11 +190,50 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-23T13:29:03Z",
+                    "last_observed": "2026-12-23T13:29:03Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS48430 perviy tsod llc",
+                        "country_code": "RU",
+                        "pulse_count": 2,
+                        "pulses": [
+                            {
+                                "id": "6b1b529723b0e9a1ed31ad0c",
+                                "name": "Honeypot observations 2026-12",
+                                "created": "2026-12-11T01:32:03.239Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "honeypot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b2ad9cbce5563789d488f7d",
+                                "name": "Agentemis - IOCs Dic 2026",
+                                "created": "2026-12-22T20:12:59.96Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "IOC",
+                                    "RENIC",
+                                    "agentemis",
+                                    "malware"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "shodan": {
             "last_checked": "2026-12-16T08:03:11Z",
+            "last_error": {
+                "occurred_at": "2026-12-23T13:32:40Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-12-16T08:03:11Z",
@@ -210,12 +313,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-23T05:26:37Z",
+            "last_checked": "2026-12-23T13:24:33Z",
             "observations": [
                 {
                     "key": "2099628",
                     "first_observed": "2026-12-16T07:55:19Z",
-                    "last_observed": "2026-12-23T05:26:37Z",
+                    "last_observed": "2026-12-23T13:24:33Z",
                     "flags": [
                         "cobalt strike"
                     ],
@@ -239,7 +342,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-16T07:57:47Z",
+            "last_checked": "2026-12-23T13:26:57Z",
             "observations": []
         },
         "virustotal": {

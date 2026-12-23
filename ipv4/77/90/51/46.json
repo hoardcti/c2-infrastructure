@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "77.90.51.46",
     "first_seen": "2026-11-30T20:58:55Z",
-    "last_seen": "2026-12-23T05:26:37Z",
+    "last_seen": "2026-12-23T13:24:33Z",
     "flags": [
         "sliver"
     ],
@@ -317,7 +317,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-16T08:03:41Z",
+            "last_checked": "2026-12-23T13:33:10Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:09:13Z",
@@ -519,6 +519,67 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-23T13:33:10Z",
+                    "last_observed": "2026-12-23T13:33:10Z",
+                    "data": {
+                        "org": "GHOSTnet GmbH",
+                        "isp": "Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG",
+                        "asn": "AS48314",
+                        "os": "Linux",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "46.51.90.77.hostbrr.com"
+                        ],
+                        "domains": [
+                            "hostbrr.com"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 25,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.28.3",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "pqc"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "464c988b3e52bde7999cb76869e22b275da947b446d5b8b9a38019cded1d8bca",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -527,12 +588,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-23T05:26:37Z",
+            "last_checked": "2026-12-23T13:24:33Z",
             "observations": [
                 {
                     "key": "2061320",
                     "first_observed": "2026-11-30T20:58:55Z",
-                    "last_observed": "2026-12-23T05:26:37Z",
+                    "last_observed": "2026-12-23T13:24:33Z",
                     "flags": [
                         "sliver"
                     ],
