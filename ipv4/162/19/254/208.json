@@ -111,11 +111,52 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-11-16T20:17:30Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-23T05:34:57Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-23T05:34:57Z",
+                    "last_observed": "2026-12-23T05:34:57Z",
+                    "data": {
+                        "org": "OVH GmbH",
+                        "isp": "OVH SAS",
+                        "asn": "AS16276",
+                        "os": null,
+                        "country_code": "DE",
+                        "hostnames": [
+                            "vps-e1a8c963.vps.ovh.net"
+                        ],
+                        "domains": [
+                            "ovh.net"
+                        ],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "http_title": "301 Moved Permanently",
+                                "jarm": "21d19d00021d21d00042d43d0000005ad20eceaf7f71ae0887d2ff117bf97f",
+                                "certificate_sha256": "391df1b86d15007acb8bf57dd72d9a3301ca48a2d4427a83620a132e600a755f",
+                                "certificate_subject": "mythic-cockatoo",
+                                "certificate_organisation": "mythic-cockatoo",
+                                "certificate_issuer": "mythic-cockatoo"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-22T23:46:47Z",
