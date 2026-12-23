@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "103.235.74.71",
     "first_seen": "2026-11-17T12:54:58Z",
-    "last_seen": "2026-12-23T13:24:33Z",
+    "last_seen": "2026-12-23T19:51:00Z",
     "flags": [
         "sliver"
     ],
@@ -105,7 +105,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-16T18:45:52Z",
+            "last_checked": "2026-12-23T19:51:42Z",
             "observations": [
                 {
                     "first_observed": "2026-11-17T12:55:06Z",
@@ -374,7 +374,7 @@
                 },
                 {
                     "first_observed": "2026-12-16T18:45:52Z",
-                    "last_observed": "2026-12-16T18:45:52Z",
+                    "last_observed": "2026-12-23T19:51:42Z",
                     "data": {
                         "ports": [
                             22,
@@ -838,7 +838,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-16T18:53:51Z",
+            "last_checked": "2026-12-23T19:59:42Z",
             "observations": [
                 {
                     "first_observed": "2026-11-24T17:24:45Z",
@@ -1262,6 +1262,157 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-23T19:59:42Z",
+                    "last_observed": "2026-12-23T19:59:42Z",
+                    "data": {
+                        "org": "PT Ikubaru Indonesia",
+                        "isp": "PT Ikubaru Indonesia",
+                        "asn": "AS135444",
+                        "os": null,
+                        "country_code": "ID",
+                        "hostnames": [
+                            "103-235-74-71.indovm.com"
+                        ],
+                        "domains": [
+                            "indovm.com"
+                        ],
+                        "tags": [
+                            "c2",
+                            "open-dir",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2007-3205",
+                            "CVE-2007-4723",
+                            "CVE-2009-0796",
+                            "CVE-2009-2299",
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2011-1176",
+                            "CVE-2011-2688",
+                            "CVE-2012-3526",
+                            "CVE-2012-4001",
+                            "CVE-2012-4360",
+                            "CVE-2013-0941",
+                            "CVE-2013-0942",
+                            "CVE-2013-2220",
+                            "CVE-2013-2765",
+                            "CVE-2013-4365",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052",
+                            "CVE-2023-27043",
+                            "CVE-2024-6232",
+                            "CVE-2024-7592",
+                            "CVE-2024-9287",
+                            "CVE-2025-12084",
+                            "CVE-2025-12781",
+                            "CVE-2025-13462",
+                            "CVE-2025-13836",
+                            "CVE-2025-13837",
+                            "CVE-2026-0864",
+                            "CVE-2026-106023",
+                            "CVE-2026-109163",
+                            "CVE-2026-119618",
+                            "CVE-2026-15308",
+                            "CVE-2026-3087",
+                            "CVE-2026-3644",
+                            "CVE-2026-4519",
+                            "CVE-2026-4786",
+                            "CVE-2026-6019",
+                            "CVE-2026-6100",
+                            "CVE-2026-7210"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 25,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 4444,
+                                "transport": "tcp",
+                                "product": "SimpleHTTPServer",
+                                "version": "0.6",
+                                "tags": [
+                                    "open-dir"
+                                ],
+                                "http_title": "Directory listing for /"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "product": "SimpleHTTPServer",
+                                "version": "0.6",
+                                "tags": [
+                                    "open-dir"
+                                ],
+                                "http_title": "Directory listing for /"
+                            },
+                            {
+                                "port": 8090,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8091,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8099,
+                                "transport": "tcp",
+                                "tags": [
+                                    "open-dir"
+                                ],
+                                "http_title": "Directory listing for /"
+                            },
+                            {
+                                "port": 8181,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8899,
+                                "transport": "tcp",
+                                "tags": [
+                                    "open-dir"
+                                ],
+                                "http_title": "Directory listing for /"
+                            },
+                            {
+                                "port": 31337,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "68ed5867ae3b35ef271eb005de9d014445350c8a985b8be2d614bb051274a562",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -1270,12 +1421,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-23T13:24:33Z",
+            "last_checked": "2026-12-23T19:51:00Z",
             "observations": [
                 {
                     "key": "2031878",
                     "first_observed": "2026-11-17T12:54:58Z",
-                    "last_observed": "2026-12-23T13:24:33Z",
+                    "last_observed": "2026-12-23T19:51:00Z",
                     "flags": [
                         "sliver"
                     ],
