@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-16T09:17:33Z",
+            "last_checked": "2026-12-24T00:07:27Z",
             "observations": [
                 {
                     "first_observed": "2026-10-11T20:06:31Z",
@@ -89,6 +89,24 @@
                         "abuse_confidence_score": 19,
                         "total_reports": 6,
                         "distinct_reporters": 6,
+                        "last_reported_at": "2026-11-07T20:45:03Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Seflow s.r.l.",
+                        "domain": "seflow.net",
+                        "country_code": "IT",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-24T00:07:27Z",
+                    "last_observed": "2026-12-24T00:07:27Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 4,
+                        "distinct_reporters": 4,
                         "last_reported_at": "2026-11-07T20:45:03Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
@@ -1162,7 +1180,7 @@
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-22T23:46:46Z",
+            "last_checked": "2026-12-24T00:03:41Z",
             "observations": []
         },
         "threatfox": {
@@ -1198,7 +1216,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-11T20:13:16Z",
+            "last_checked": "2026-12-24T00:17:47Z",
             "observations": [
                 {
                     "first_observed": "2026-10-11T20:13:16Z",
@@ -1275,6 +1293,101 @@
                             "malicious": 3
                         },
                         "tags": [],
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-24T00:17:47Z",
+                    "last_observed": "2026-12-24T00:17:47Z",
+                    "data": {
+                        "as_owner": "Seflow s.r.l.",
+                        "asn": 49367,
+                        "network": "94.198.96.0/22",
+                        "country": "IT",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -13,
+                        "analysis_stats": {
+                            "malicious": 11,
+                            "suspicious": 2,
+                            "undetected": 32,
+                            "harmless": 47,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Chong Lua Dao",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Sophos",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "VIPRE",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 3
+                        },
+                        "tags": [
+                            "vpn"
+                        ],
                         "crowdsourced_context": []
                     }
                 }

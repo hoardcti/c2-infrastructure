@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-11-16T09:17:31Z",
+            "last_checked": "2026-12-24T00:07:25Z",
             "observations": [
                 {
                     "first_observed": "2026-10-12T07:09:49Z",
@@ -105,6 +105,24 @@
                         "isp": "SWISSNET LLC",
                         "domain": "swissnetwork.co",
                         "country_code": "NL",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-24T00:07:25Z",
+                    "last_observed": "2026-12-24T00:07:25Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-10-20T00:53:54Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "GOLD IP L.L.C-FZ",
+                        "domain": "goldipv4.com",
+                        "country_code": "AE",
                         "hostnames": []
                     }
                 }
@@ -1130,12 +1148,12 @@
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-22T23:46:46Z",
+            "last_checked": "2026-12-24T00:03:41Z",
             "observations": [
                 {
                     "key": "217.60.195.0/24",
                     "first_observed": "2026-10-12T07:06:52Z",
-                    "last_observed": "2026-12-22T23:46:46Z",
+                    "last_observed": "2026-12-24T00:03:41Z",
                     "data": {
                         "cidr": "217.60.195.0/24",
                         "sblid": "SBL697968",
@@ -1281,7 +1299,7 @@
             ]
         },
         "virustotal": {
-            "last_checked": "2026-10-12T07:17:16Z",
+            "last_checked": "2026-12-24T00:17:32Z",
             "observations": [
                 {
                     "first_observed": "2026-10-12T07:17:16Z",
@@ -1346,6 +1364,95 @@
                                 "vendor": "SOCRadar",
                                 "category": "suspicious",
                                 "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SafeToOpen",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 2
+                        },
+                        "tags": [],
+                        "jarm": "2ad2ad16d2ad2ad00042d42d00000061256d32ed7779c14686ad100544dc8d",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-24T00:17:32Z",
+                    "last_observed": "2026-12-24T00:17:32Z",
+                    "data": {
+                        "as_owner": "Swissnet LLC",
+                        "asn": 209373,
+                        "network": "217.60.195.0/24",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -69,
+                        "analysis_stats": {
+                            "malicious": 12,
+                            "suspicious": 0,
+                            "undetected": 32,
+                            "harmless": 48,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Emsisoft",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
                             },
                             {
                                 "vendor": "SafeToOpen",

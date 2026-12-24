@@ -1,0 +1,244 @@
+{
+    "schema_version": 2,
+    "ip": "38.55.215.108",
+    "first_seen": "2026-12-24T00:03:34Z",
+    "last_seen": "2026-12-24T00:03:34Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-24T00:06:31Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-24T00:06:31Z",
+                    "last_observed": "2026-12-24T00:06:31Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "PEG TECH INC",
+                        "domain": "peg-tech.it",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-24T00:03:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-24T00:03:43Z",
+                    "last_observed": "2026-12-24T00:03:43Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            2000
+                        ],
+                        "hostnames": [
+                            "a.sanke.shop"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.31.8",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-24T00:03:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-24T00:03:42Z",
+                    "last_observed": "2026-12-24T00:03:42Z",
+                    "data": {
+                        "asn": "AS400619",
+                        "as_name": "AROSSCLOUD INC.",
+                        "as_domain": "arosscloud.com",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-24T00:07:49Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-24T00:07:49Z",
+                    "last_observed": "2026-12-24T00:07:49Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS140224 starcloud global pte.  ltd.",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-24T00:11:49Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-24T00:11:49Z",
+                    "last_observed": "2026-12-24T00:11:49Z",
+                    "data": {
+                        "org": "PEG TECH INC",
+                        "isp": "AROSSCLOUD INC.",
+                        "asn": "AS400619",
+                        "os": "Linux",
+                        "country_code": "CN",
+                        "hostnames": [
+                            "a.sanke.shop"
+                        ],
+                        "domains": [
+                            "sanke.shop"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.31.8",
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.31.8",
+                                "http_title": "404 Not Found",
+                                "jarm": "21d19d00021d21d00042d43d0000005ad20eceaf7f71ae0887d2ff117bf97f",
+                                "certificate_sha256": "c80f14705bafe9b8e1d0d8b74ed6670220845708ba91223fc8d9c67abb8bd414",
+                                "certificate_subject": "a.sanke.shop",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 2000,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.31.8"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-24T00:03:41Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-24T00:03:34Z",
+            "observations": [
+                {
+                    "key": "2117888",
+                    "first_observed": "2026-12-24T00:03:34Z",
+                    "last_observed": "2026-12-24T00:03:34Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "38.55.215.108:2000",
+                        "port": 2000,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-23T23:32:35Z",
+                        "reference": null,
+                        "tags": [
+                            "400619",
+                            "DarkSword",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-24T00:05:43Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-24T00:13:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-24T00:13:47Z",
+                    "last_observed": "2026-12-24T00:13:47Z",
+                    "data": {
+                        "as_owner": "AROSSCLOUD INC.",
+                        "asn": 400619,
+                        "network": "38.55.208.0/20",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 2,
+                            "undetected": 36,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "3fd3fd0003fd3fd00042d42d000000301510f56407964db9434a9bb0d4ee4a",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
