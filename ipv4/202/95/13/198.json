@@ -1,0 +1,338 @@
+{
+    "schema_version": 2,
+    "ip": "202.95.13.198",
+    "first_seen": "2026-12-25T02:16:43Z",
+    "last_seen": "2026-12-25T02:16:43Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-25T02:19:50Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T02:19:50Z",
+                    "last_observed": "2026-12-25T02:19:50Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "CTG Server Ltd.",
+                        "domain": "ctgserver.com",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-25T02:16:58Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T02:16:58Z",
+                    "last_observed": "2026-12-25T02:16:58Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            2000,
+                            2096,
+                            3001,
+                            7000,
+                            7001,
+                            8443,
+                            10086,
+                            38080
+                        ],
+                        "hostnames": [
+                            "c.s-microsoft.com",
+                            "i.s-microsoft.com",
+                            "microsoft.com",
+                            "privacy.microsoft.com",
+                            "staticview.microsoft.com",
+                            "www.microsoft.com",
+                            "wwwqa.microsoft.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/a:f5:nginx:1.31.8",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-25T02:16:52Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T02:16:52Z",
+                    "last_observed": "2026-12-25T02:16:52Z",
+                    "data": {
+                        "asn": "AS152194",
+                        "as_name": "CTG Server Limited",
+                        "as_domain": "ctgserver.net",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-25T02:21:08Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T02:21:08Z",
+                    "last_observed": "2026-12-25T02:21:08Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS64050 bgpnet global asn",
+                        "country_code": "SG",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-25T02:24:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T02:24:27Z",
+                    "last_observed": "2026-12-25T02:24:27Z",
+                    "data": {
+                        "org": "CTG Server Ltd.",
+                        "isp": "CTG Server Limited",
+                        "asn": "AS152194",
+                        "os": "Ubuntu",
+                        "country_code": "HK",
+                        "hostnames": [
+                            "ace.zevio.cc",
+                            "c.s-microsoft.com",
+                            "i.s-microsoft.com",
+                            "microsoft.com",
+                            "privacy.microsoft.com",
+                            "staticview.microsoft.com",
+                            "www.microsoft.com",
+                            "wwwqa.microsoft.com"
+                        ],
+                        "domains": [
+                            "microsoft.com",
+                            "s-microsoft.com",
+                            "zevio.cc"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.31.8",
+                                "http_title": "雄鹰安卓远程管理"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.31.8",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "PandaV7",
+                                "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "9b10a33c0168b585956a908ae03ae8f138028ba96f04295349429f6cffcf9c68",
+                                "certificate_subject": "ace.zevio.cc",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "udp"
+                            },
+                            {
+                                "port": 2000,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ]
+                            },
+                            {
+                                "port": 3001,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 7000,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 7001,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "AkamaiGHost",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "Invalid URL",
+                                "jarm": "2ad2ad0002ad2ad00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+                                "certificate_sha256": "9f17b548f7d24f309dbcaab571576c0ca73b80559ce69f27fe295f6408cc57bf",
+                                "certificate_subject": "www.microsoft.com",
+                                "certificate_organisation": "Microsoft Corporation",
+                                "certificate_issuer": "Microsoft TLS G2 RSA CA OCSP 04"
+                            },
+                            {
+                                "port": 18081,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "ACE 双面之神"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-25T02:16:50Z",
+            "observations": [
+                {
+                    "key": "202.95.8.0/21",
+                    "first_observed": "2026-12-25T02:16:50Z",
+                    "last_observed": "2026-12-25T02:16:50Z",
+                    "data": {
+                        "cidr": "202.95.8.0/21",
+                        "sblid": "SBL664724",
+                        "rir": "apnic"
+                    }
+                }
+            ]
+        },
+        "threatfox": {
+            "last_checked": "2026-12-25T02:16:43Z",
+            "observations": [
+                {
+                    "key": "2119403",
+                    "first_observed": "2026-12-25T02:16:43Z",
+                    "last_observed": "2026-12-25T02:16:43Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "202.95.13.198:2000",
+                        "port": 2000,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-24T23:23:52Z",
+                        "reference": null,
+                        "tags": [
+                            "152194",
+                            "DarkSword",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-25T02:19:02Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-25T02:27:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T02:27:30Z",
+                    "last_observed": "2026-12-25T02:27:30Z",
+                    "data": {
+                        "as_owner": "CTG Server Limited",
+                        "asn": 152194,
+                        "network": "202.95.8.0/21",
+                        "country": "CN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 2,
+                            "undetected": 34,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
