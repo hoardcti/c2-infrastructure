@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "45.149.153.127",
     "first_seen": "2026-12-10T23:52:10Z",
-    "last_seen": "2026-12-25T02:16:43Z",
+    "last_seen": "2026-12-25T10:01:37Z",
     "flags": [
         "purerat"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-18T04:44:07Z",
+            "last_checked": "2026-12-25T10:04:50Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:55:13Z",
-                    "last_observed": "2026-12-18T04:44:07Z",
+                    "last_observed": "2026-12-25T10:04:50Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-18T04:41:17Z",
+            "last_checked": "2026-12-25T10:01:54Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T04:41:17Z",
@@ -43,6 +43,26 @@
                         "hostnames": [],
                         "cpes": [],
                         "tags": [],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-25T10:01:54Z",
+                    "last_observed": "2026-12-25T10:01:54Z",
+                    "data": {
+                        "ports": [
+                            443,
+                            5985
+                        ],
+                        "hostnames": [
+                            "api.purecoder.io",
+                            "api1.purecoder.io",
+                            "api2.purecoder.io"
+                        ],
+                        "cpes": [],
+                        "tags": [
+                            "self-signed"
+                        ],
                         "vulns": []
                     }
                 }
@@ -67,11 +87,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-18T04:45:26Z",
+            "last_checked": "2026-12-25T10:06:08Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:56:31Z",
-                    "last_observed": "2026-12-18T04:45:26Z",
+                    "last_observed": "2026-12-25T10:06:08Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS1299 telia company ab",
@@ -106,6 +126,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-18T04:48:53Z",
+            "last_error": {
+                "occurred_at": "2026-12-25T10:10:08Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-12-18T04:48:53Z",
@@ -170,12 +194,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-25T02:16:43Z",
+            "last_checked": "2026-12-25T10:01:37Z",
             "observations": [
                 {
                     "key": "2086833",
                     "first_observed": "2026-12-10T23:52:10Z",
-                    "last_observed": "2026-12-25T02:16:43Z",
+                    "last_observed": "2026-12-25T10:01:37Z",
                     "flags": [
                         "purerat"
                     ],
@@ -199,7 +223,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-18T04:43:19Z",
+            "last_checked": "2026-12-25T10:04:02Z",
             "observations": []
         },
         "virustotal": {

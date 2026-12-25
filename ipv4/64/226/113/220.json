@@ -1,0 +1,194 @@
+{
+    "schema_version": 2,
+    "ip": "64.226.113.220",
+    "first_seen": "2026-12-25T10:01:37Z",
+    "last_seen": "2026-12-25T10:01:37Z",
+    "flags": [
+        "unknown stealer"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-25T10:04:32Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T10:04:32Z",
+                    "last_observed": "2026-12-25T10:04:32Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "DigitalOcean, LLC",
+                        "domain": "digitalocean.com",
+                        "country_code": "DE",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-25T10:01:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T10:01:45Z",
+                    "last_observed": "2026-12-25T10:01:45Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "eol-product"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-25T10:01:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T10:01:43Z",
+                    "last_observed": "2026-12-25T10:01:43Z",
+                    "data": {
+                        "asn": "AS14061",
+                        "as_name": "DigitalOcean, LLC",
+                        "as_domain": "digitalocean.com",
+                        "country_code": "DE",
+                        "country": "Germany",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-25T10:05:50Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T10:05:50Z",
+                    "last_observed": "2026-12-25T10:05:50Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-25T10:09:50Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-25T10:01:43Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-25T10:01:37Z",
+            "observations": [
+                {
+                    "key": "2119390",
+                    "first_observed": "2026-12-25T10:01:37Z",
+                    "last_observed": "2026-12-25T10:01:37Z",
+                    "flags": [
+                        "unknown stealer"
+                    ],
+                    "data": {
+                        "ioc": "64.226.113.220:443",
+                        "port": 443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown Stealer",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-25T09:37:28Z",
+                        "reference": "https://tria.ge/261224-yqscssd13t/behavioral1",
+                        "tags": [
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-25T10:03:44Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-25T10:11:48Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T10:11:48Z",
+                    "last_observed": "2026-12-25T10:11:48Z",
+                    "data": {
+                        "as_owner": "DigitalOcean, LLC",
+                        "asn": 14061,
+                        "network": "64.226.64.0/18",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 0,
+                            "undetected": 34,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Netcraft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "jarm": "40d40d40d00000000043d40d40d43d684d61a135bd962c8dd9c541ddbaefa8",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
