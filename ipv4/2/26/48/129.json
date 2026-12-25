@@ -8,11 +8,11 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-18T11:03:33Z",
+            "last_checked": "2026-12-25T17:34:24Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T11:03:33Z",
-                    "last_observed": "2026-12-18T11:03:33Z",
+                    "last_observed": "2026-12-25T17:34:24Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-18T11:00:40Z",
+            "last_checked": "2026-12-25T17:31:34Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T11:00:40Z",
@@ -44,6 +44,35 @@
                             3306,
                             3389,
                             25565
+                        ],
+                        "hostnames": [
+                            "panel.chronosuwu.fun"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.28.3",
+                            "cpe:/a:mariadb:mariadb",
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "database",
+                            "eol-product",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-25T17:31:34Z",
+                    "last_observed": "2026-12-25T17:31:34Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            3306,
+                            3389
                         ],
                         "hostnames": [
                             "panel.chronosuwu.fun"
@@ -84,11 +113,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-18T11:04:52Z",
+            "last_checked": "2026-12-25T17:35:42Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T11:04:52Z",
-                    "last_observed": "2026-12-18T11:04:52Z",
+                    "last_observed": "2026-12-25T17:35:42Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS12576 ee limited",
@@ -100,11 +129,60 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-12-18T11:08:10Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-25T17:39:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-25T17:39:42Z",
+                    "last_observed": "2026-12-25T17:39:42Z",
+                    "data": {
+                        "org": "play2go.cloud - Cheap and reliable hosting",
+                        "isp": "PLAY2GO-NET PLAY2GO INTERNATIONAL LIMITED",
+                        "asn": "AS215439",
+                        "os": "Windows 11 (build 10.0.26100)",
+                        "country_code": "GB",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "database",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3306,
+                                "transport": "tcp",
+                                "product": "MariaDB",
+                                "tags": [
+                                    "database"
+                                ]
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.26100",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "14d14d00014d14d08c000000000000217f0fec773ec97f0b3fdd2de2993c31",
+                                "certificate_sha256": "1d953acca5214b962a7714a94c6b5d42ae63ea3c8d39f489f6dc19c3920edb3a",
+                                "certificate_subject": "VM-15cd4ebd-ed14-4607-a287-d9456418c635",
+                                "certificate_issuer": "VM-15cd4ebd-ed14-4607-a287-d9456418c635"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-25T02:16:50Z",
@@ -138,7 +216,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-18T11:02:39Z",
+            "last_checked": "2026-12-25T17:33:36Z",
             "observations": []
         },
         "virustotal": {

@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "45.81.21.81",
     "first_seen": "2026-12-18T11:00:31Z",
-    "last_seen": "2026-12-25T10:01:37Z",
+    "last_seen": "2026-12-25T17:31:23Z",
     "flags": [
         "loki (mythic)"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-18T11:03:42Z",
+            "last_checked": "2026-12-25T17:34:32Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T11:03:42Z",
@@ -27,11 +27,29 @@
                         "country_code": "NL",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-25T17:34:32Z",
+                    "last_observed": "2026-12-25T17:34:32Z",
+                    "data": {
+                        "abuse_confidence_score": 2,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-12-24T22:17:42Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "IP Fiber Inc",
+                        "domain": "ipfibershield.com",
+                        "country_code": "NL",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-18T11:00:44Z",
+            "last_checked": "2026-12-25T17:31:38Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T11:00:44Z",
@@ -52,6 +70,35 @@
                             "cpe:/o:canonical:ubuntu_linux"
                         ],
                         "tags": [
+                            "devops",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-25T17:31:38Z",
+                    "last_observed": "2026-12-25T17:31:38Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            6443,
+                            7443,
+                            8443,
+                            9000,
+                            10250
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:f5:nginx:1.31.9",
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "c2",
                             "devops",
                             "pqc"
                         ],
@@ -79,11 +126,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-18T11:04:59Z",
+            "last_checked": "2026-12-25T17:35:50Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T11:04:59Z",
-                    "last_observed": "2026-12-18T11:04:59Z",
+                    "last_observed": "2026-12-25T17:35:50Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS49870 alsycon b.v.",
@@ -95,7 +142,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-18T11:08:18Z",
+            "last_checked": "2026-12-25T17:39:50Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T11:08:18Z",
@@ -185,6 +232,95 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-25T17:39:50Z",
+                    "last_observed": "2026-12-25T17:39:50Z",
+                    "data": {
+                        "org": "IP Fiber Inc",
+                        "isp": "ipfib-as IP Fiber Inc",
+                        "asn": "AS204615",
+                        "os": null,
+                        "country_code": "NL",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "devops",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "OpenList",
+                                "jarm": "3fd3fd00000000000043d43d00043d32c43d8acf7f98719049050401317871",
+                                "certificate_sha256": "fcf319b76a36bf6b325436ab2aab5a289fc576111f3382fe6ef34e354b44f066",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 6443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00000000043d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "2dc712d09c4173b1eb54442475e53da5e47eddb344c33b22639383e7e136a7a9",
+                                "certificate_subject": "k3s",
+                                "certificate_organisation": "k3s",
+                                "certificate_issuer": "k3s-server-ca@1795052948"
+                            },
+                            {
+                                "port": 7443,
+                                "transport": "tcp",
+                                "product": "Mythic",
+                                "tags": [
+                                    "c2"
+                                ],
+                                "http_title": "Mythic"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 9000,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "Sentry"
+                            },
+                            {
+                                "port": 10250,
+                                "transport": "tcp",
+                                "product": "Kubernetes",
+                                "tags": [
+                                    "devops",
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00040d00043d43d00043d3bef2bf79cd6719851e8198c1e8f9a14",
+                                "certificate_sha256": "1f1b82e8a546c57a1da91c6c8d49c63a80eebe8a573402e78640cc4fd78e214c",
+                                "certificate_subject": "evoluso",
+                                "certificate_issuer": "k3s-server-ca@1795052948"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -193,12 +329,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-25T10:01:37Z",
+            "last_checked": "2026-12-25T17:31:23Z",
             "observations": [
                 {
                     "key": "2107037",
                     "first_observed": "2026-12-18T11:00:31Z",
-                    "last_observed": "2026-12-25T10:01:37Z",
+                    "last_observed": "2026-12-25T17:31:23Z",
                     "flags": [
                         "loki (mythic)"
                     ],
@@ -220,7 +356,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-18T11:02:47Z",
+            "last_checked": "2026-12-25T17:33:44Z",
             "observations": []
         },
         "virustotal": {
