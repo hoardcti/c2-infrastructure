@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "45.148.10.157",
     "first_seen": "2026-11-26T14:50:36Z",
-    "last_seen": "2026-12-26T09:35:01Z",
+    "last_seen": "2026-12-26T16:06:23Z",
     "flags": [
         "sliver"
     ],
@@ -273,11 +273,11 @@
             ]
         },
         "ipinfo": {
-            "last_checked": "2026-11-26T14:50:42Z",
+            "last_checked": "2026-12-26T16:06:30Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T14:50:42Z",
-                    "last_observed": "2026-11-26T14:50:42Z",
+                    "last_observed": "2026-12-26T16:06:30Z",
                     "data": {
                         "asn": "AS48090",
                         "as_name": "TECHOFF SRV LIMITED",
@@ -3616,12 +3616,12 @@
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-26T09:35:01Z",
+            "last_checked": "2026-12-26T16:06:23Z",
             "observations": [
                 {
                     "key": "2053765",
                     "first_observed": "2026-11-26T14:50:36Z",
-                    "last_observed": "2026-12-26T09:35:01Z",
+                    "last_observed": "2026-12-26T16:06:23Z",
                     "flags": [
                         "sliver"
                     ],
@@ -3647,7 +3647,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-26T15:00:47Z",
+            "last_checked": "2026-12-26T16:15:52Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T15:00:47Z",
@@ -3779,6 +3779,141 @@
                             {
                                 "source": "Guardpot",
                                 "title": "Widespread brute-force and service probing",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-26T16:15:52Z",
+                    "last_observed": "2026-12-26T16:15:52Z",
+                    "data": {
+                        "as_owner": "Techoff Srv Limited",
+                        "asn": 48090,
+                        "network": "45.148.10.0/24",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -20,
+                        "analysis_stats": {
+                            "malicious": 17,
+                            "suspicious": 2,
+                            "undetected": 28,
+                            "harmless": 45,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Certego",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Chong Lua Dao",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Guardpot",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "Sophos",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "VIPRE",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "phishing"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 10
+                        },
+                        "tags": [],
+                        "jarm": "3fd21b20d3fd3fd21c3fd21b21b3fd02f2ce530964392ff49a9ba1e4931ee9",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Guardpot",
+                                "title": "Widespread brute-force and service probing",
+                                "severity": "high"
+                            },
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
                                 "severity": "high"
                             }
                         ]
