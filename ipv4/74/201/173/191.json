@@ -224,11 +224,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-30T05:11:23Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T16:53:55Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:30:24Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T12:52:34Z",
@@ -294,6 +290,57 @@
                             {
                                 "port": 139,
                                 "transport": "tcp"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:30:24Z",
+                    "last_observed": "2026-12-27T14:30:24Z",
+                    "data": {
+                        "org": "Internap Holding LLC",
+                        "isp": "Internap Holding LLC",
+                        "asn": "AS32475",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 139,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "2a817de2dfe7cbc931dbdb1a34c18e18e5708dcf7a9c9f229e1ad44de77a43d8",
+                                "certificate_subject": "windows6.maaribtrading.com",
+                                "certificate_issuer": "windows6.maaribtrading.com"
                             },
                             {
                                 "port": 5985,

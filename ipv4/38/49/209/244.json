@@ -299,11 +299,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-14T18:00:20Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T06:08:50Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:29:53Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T18:00:20Z",
@@ -323,6 +319,43 @@
                                 "port": 3389,
                                 "transport": "tcp",
                                 "product": "Remote Desktop Protocol"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:29:53Z",
+                    "last_observed": "2026-12-27T14:29:53Z",
+                    "data": {
+                        "org": "Rica Web Services",
+                        "isp": "Rica Web Services",
+                        "asn": "AS26832",
+                        "os": "Linux",
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Ncat http proxy"
                             }
                         ]
                     }

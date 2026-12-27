@@ -1088,12 +1088,74 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-15T05:50:15Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T06:08:30Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-27T14:29:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:29:33Z",
+                    "last_observed": "2026-12-27T14:29:33Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [
+                            "shibuyav1.com"
+                        ],
+                        "domains": [
+                            "shibuyav1.com"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": " 301 Moved Permanently\r\n"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud",
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "http_title": "SHIBUYA",
+                                "jarm": "27d27d27d00027d00042d43d00041dba951fb796b4b956c9799ba19149e94a",
+                                "certificate_sha256": "5ab15746f9986fdcede7395535eb83bf13ed6139c0526de2440d1a93c2eac75a",
+                                "certificate_subject": "packer-6aea7ad0-8621-f703-886a-0afd9c9076d8",
+                                "certificate_organisation": "LiteSpeedCommunity",
+                                "certificate_issuer": "packer-6aea7ad0-8621-f703-886a-0afd9c9076d8"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "udp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-27T06:56:32Z",

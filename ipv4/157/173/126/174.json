@@ -205,11 +205,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-14T18:00:36Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T06:09:06Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:30:09Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T18:00:36Z",
@@ -271,6 +267,58 @@
                                 "transport": "tcp",
                                 "product": "n8n",
                                 "http_title": "n8n.io - Workflow Automation"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:30:09Z",
+                    "last_observed": "2026-12-27T14:30:09Z",
+                    "data": {
+                        "org": "Contabo GmbH",
+                        "isp": "Contabo GmbH",
+                        "asn": "AS51167",
+                        "os": "Ubuntu",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "b2b.bkstudio.sk",
+                            "vmi3209881.contaboserver.net"
+                        ],
+                        "domains": [
+                            "bkstudio.sk",
+                            "contaboserver.net"
+                        ],
+                        "tags": [
+                            "eol-product"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "B2B Kalkulácia — bkstudio",
+                                "jarm": "27d40d40d00040d00042d43d0000007d20e9b9a3e87aa1ec17cb4d646ce9a5",
+                                "certificate_sha256": "d931860b6b3bdd42d6534129b762100ef9b7966523364c4f680795e6761b5e15",
+                                "certificate_subject": "b2b.bkstudio.sk",
+                                "certificate_issuer": "YE2"
                             }
                         ]
                     }

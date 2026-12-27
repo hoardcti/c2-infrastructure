@@ -197,11 +197,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-15T00:29:49Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T06:08:32Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:29:35Z",
             "observations": [
                 {
                     "first_observed": "2026-10-15T00:29:49Z",
@@ -233,6 +229,50 @@
                                 "transport": "tcp",
                                 "tags": [
                                     "cloud"
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:29:35Z",
+                    "last_observed": "2026-12-27T14:29:35Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": "Linux",
+                        "country_code": "DE",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud",
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.0p2 Debian 7+deb13u4",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "cloud",
+                                    "eol-product"
                                 ]
                             }
                         ]

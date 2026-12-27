@@ -191,11 +191,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-21T04:07:32Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T16:54:31Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:31:01Z",
             "observations": [
                 {
                     "first_observed": "2026-10-21T04:07:32Z",
@@ -215,6 +211,42 @@
                                 "port": 5357,
                                 "transport": "tcp",
                                 "http_title": "Service Unavailable"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:31:01Z",
+                    "last_observed": "2026-12-27T14:31:01Z",
+                    "data": {
+                        "org": "Heymman Servers Corporation",
+                        "isp": "UnReal Servers, LLC",
+                        "asn": "AS64236",
+                        "os": "Windows 11 (build 10.0.26100)",
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.26100",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "14d14d00014d14d08c000000000000217f0fec773ec97f0b3fdd2de2993c31",
+                                "certificate_sha256": "b95f93120e089de463a78a59f7ed19a29dfa9e6da0624cf5284b90196c828cd2",
+                                "certificate_subject": "VPS-C3GYD2869",
+                                "certificate_issuer": "VPS-C3GYD2869"
                             }
                         ]
                     }

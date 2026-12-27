@@ -204,11 +204,60 @@
             ]
         },
         "shodan": {
-            "last_error": {
-                "occurred_at": "2026-12-19T06:09:08Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-27T14:30:11Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:30:11Z",
+                    "last_observed": "2026-12-27T14:30:11Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": "Linux",
+                        "country_code": "DE",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud",
+                            "pqc",
+                            "tor"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "Anyone Exit"
+                            },
+                            {
+                                "port": 9001,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud",
+                                    "tor"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad00042d42d000000332dc9cd7d90589195193c8bb05d84fa",
+                                "certificate_sha256": "983013bf1819d2ec8a8dab804a734805769d67584ef1ea595ce643cc78224dc8",
+                                "certificate_subject": "www.kiafnodlexiwh6k.net",
+                                "certificate_issuer": "www.pkqohr7l2x2.com"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-27T06:56:32Z",

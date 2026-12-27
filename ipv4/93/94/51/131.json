@@ -211,11 +211,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-14T12:52:38Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T16:53:59Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:30:29Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T12:52:38Z",
@@ -253,6 +249,38 @@
                                 "certificate_sha256": "18f90cf9504be2f2702415973caebdd47fe6eb99779063cb9945a8a0ab5ff2f5",
                                 "certificate_subject": "VM-09d5cb39-ecdf-49b3-be24-b360802c8668",
                                 "certificate_issuer": "VM-09d5cb39-ecdf-49b3-be24-b360802c8668"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:30:29Z",
+                    "last_observed": "2026-12-27T14:30:29Z",
+                    "data": {
+                        "org": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+                        "isp": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+                        "asn": "AS215540",
+                        "os": null,
+                        "country_code": "IQ",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
                             },
                             {
                                 "port": 5985,

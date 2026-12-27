@@ -151,11 +151,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-14T18:00:34Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T06:09:04Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:30:07Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T18:00:34Z",
@@ -186,6 +182,53 @@
                                 ],
                                 "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
                                 "certificate_sha256": "751834602c604d365a2fd6e0e4124df865e5eac406b4f4432d07aee4156ad991",
+                                "certificate_subject": "vmi3299785",
+                                "certificate_issuer": "vmi3299785"
+                            },
+                            {
+                                "port": 5357,
+                                "transport": "tcp",
+                                "http_title": "Service Unavailable"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:30:07Z",
+                    "last_observed": "2026-12-27T14:30:07Z",
+                    "data": {
+                        "org": "Contabo GmbH",
+                        "isp": "Contabo GmbH",
+                        "asn": "AS51167",
+                        "os": "Windows Server 2019 (version 1809) (build 10.0.17763)",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "vmi3299785.contaboserver.net"
+                        ],
+                        "domains": [
+                            "contaboserver.net"
+                        ],
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "2e507469de2d4f987ad831cefda58c8461cc34c1f48f6f0c6b99fc18621ff910",
                                 "certificate_subject": "vmi3299785",
                                 "certificate_issuer": "vmi3299785"
                             },

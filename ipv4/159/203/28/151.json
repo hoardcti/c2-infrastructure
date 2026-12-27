@@ -314,11 +314,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-29T08:37:20Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T06:08:34Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:29:37Z",
             "observations": [
                 {
                     "first_observed": "2026-11-06T15:00:26Z",
@@ -388,6 +384,60 @@
                                 "tags": [
                                     "cloud"
                                 ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:29:37Z",
+                    "last_observed": "2026-12-27T14:29:37Z",
+                    "data": {
+                        "org": "DigitalOcean, LLC",
+                        "isp": "DigitalOcean, LLC",
+                        "asn": "AS14061",
+                        "os": "Linux",
+                        "country_code": "CA",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "No website here"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud",
+                                    "self-signed"
+                                ],
+                                "http_title": "No website here",
+                                "jarm": "2ad2ad0002ad2ad00042d42d0000002059a3b916699461c5923779b77cf06b",
+                                "certificate_sha256": "c0472e7830770d332d06a90501fefd7c11aa622b6dcfb8cec04eddac5f282bfa",
+                                "certificate_subject": "localhost",
+                                "certificate_issuer": "localhost"
                             }
                         ]
                     }

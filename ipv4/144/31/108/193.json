@@ -161,11 +161,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-10T06:49:13Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T16:54:27Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:30:57Z",
             "observations": [
                 {
                     "first_observed": "2026-11-29T17:40:19Z",
@@ -239,6 +235,44 @@
                                 "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
                                 "certificate_sha256": "ed253f8ef58d29db804442ab31554b0a13bfb9545c70c85e6a838d30099ff769",
                                 "certificate_issuer": "YE1"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:30:57Z",
+                    "last_observed": "2026-12-27T14:30:57Z",
+                    "data": {
+                        "org": "SERV.HOST GROUP LTD",
+                        "isp": "SERV.HOST GROUP LTD",
+                        "asn": "AS207957",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "401 Authorization Required",
+                                "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "622885cec5824cdf7af1833789520e6b88c685cae4359a14d52c5b78fbe67e90",
+                                "certificate_issuer": "YE2"
                             }
                         ]
                     }

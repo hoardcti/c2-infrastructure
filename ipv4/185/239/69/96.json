@@ -1,0 +1,358 @@
+{
+    "schema_version": 2,
+    "ip": "185.239.69.96",
+    "first_seen": "2026-12-27T14:20:57Z",
+    "last_seen": "2026-12-27T14:20:57Z",
+    "flags": [
+        "loki (mythic)"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-27T14:23:54Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:23:54Z",
+                    "last_observed": "2026-12-27T14:23:54Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-10-05T04:00:38Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Cluster Logic Inc",
+                        "domain": "sioru.com",
+                        "country_code": "NL",
+                        "hostnames": [
+                            "185.239.69.96.16clouds.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-27T14:21:06Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:21:06Z",
+                    "last_observed": "2026-12-27T14:21:06Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            1080,
+                            1883,
+                            3001,
+                            3306,
+                            8080,
+                            8443,
+                            21116
+                        ],
+                        "hostnames": [
+                            "185.239.69.96.16clouds.com",
+                            "asdasd.qzz.io",
+                            "oeosr.dpdns.org"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:f5:nginx:1.18.0",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/a:oracle:mysql",
+                            "cpe:/a:rustdesk:rustdesk",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "database",
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-27T14:21:05Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:21:05Z",
+                    "last_observed": "2026-12-27T14:21:05Z",
+                    "data": {
+                        "asn": "AS25820",
+                        "as_name": "IT7 Networks Inc",
+                        "as_domain": "it7.net",
+                        "country_code": "NL",
+                        "country": "The Netherlands",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-27T14:25:12Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:25:12Z",
+                    "last_observed": "2026-12-27T14:25:12Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS25820 it7 networks inc",
+                        "country_code": "NL",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-27T14:29:13Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:29:13Z",
+                    "last_observed": "2026-12-27T14:29:13Z",
+                    "data": {
+                        "org": "IT7 Networks Inc",
+                        "isp": "IT7 Networks Inc",
+                        "asn": "AS25820",
+                        "os": null,
+                        "country_code": "NL",
+                        "hostnames": [
+                            "185.239.69.96.16clouds.com",
+                            "asdasd.qzz.io",
+                            "manjaro.kdns.fr"
+                        ],
+                        "domains": [
+                            "16clouds.com",
+                            "kdns.fr",
+                            "qzz.io"
+                        ],
+                        "tags": [
+                            "database",
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.16",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "401 Authorization Required",
+                                "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "12a67ff510a4a333cba4cfdfee848143b00e2e7ecfb4f664d23b34a6f3907c91",
+                                "certificate_subject": "manjaro.kdns.fr",
+                                "certificate_issuer": "YE2"
+                            },
+                            {
+                                "port": 1080,
+                                "transport": "tcp",
+                                "product": "SOCKS5 Proxy"
+                            },
+                            {
+                                "port": 1883,
+                                "transport": "tcp",
+                                "product": "MQTT"
+                            },
+                            {
+                                "port": 3000,
+                                "transport": "tcp",
+                                "http_title": "Error"
+                            },
+                            {
+                                "port": 3001,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3306,
+                                "transport": "tcp",
+                                "product": "MySQL",
+                                "tags": [
+                                    "database"
+                                ]
+                            },
+                            {
+                                "port": 3478,
+                                "transport": "udp"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.31.11",
+                                "http_title": "Minerva 控制台"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "御界 · 安卓AI远控系统",
+                                "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "50edeaf34ecba582abe6e553c8af9eae3feed5431bb525e52d7bbbad0fda3f75",
+                                "certificate_subject": "asdasd.qzz.io",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 21116,
+                                "transport": "tcp",
+                                "product": "RustDesk"
+                            },
+                            {
+                                "port": 21116,
+                                "transport": "udp",
+                                "product": "RustDesk"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-27T14:21:05Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-27T14:20:57Z",
+            "observations": [
+                {
+                    "key": "2125107",
+                    "first_observed": "2026-12-27T14:20:57Z",
+                    "last_observed": "2026-12-27T14:20:57Z",
+                    "flags": [
+                        "loki (mythic)"
+                    ],
+                    "data": {
+                        "ioc": "185.239.69.96:7443",
+                        "port": 7443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Loki (Mythic)",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.loki_mythic",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-27T11:03:53Z",
+                        "reference": null,
+                        "tags": [
+                            "Mythic",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-27T14:23:06Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-27T14:31:24Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T14:31:24Z",
+                    "last_observed": "2026-12-27T14:31:24Z",
+                    "data": {
+                        "as_owner": "IT7 Networks Inc",
+                        "asn": 25820,
+                        "network": "185.239.68.0/22",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 5,
+                            "suspicious": 3,
+                            "undetected": 35,
+                            "harmless": 49,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

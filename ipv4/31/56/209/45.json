@@ -277,11 +277,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-14T18:00:18Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T06:08:48Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T14:29:51Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T18:00:18Z",
@@ -329,6 +325,74 @@
                                 "certificate_sha256": "c6d9861a099fb32c300a13082b51d0242821934df2463d38f28659f531969942",
                                 "certificate_subject": "SERVER-SERVER",
                                 "certificate_issuer": "SERVER-SERVER"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T14:29:51Z",
+                    "last_observed": "2026-12-27T14:29:51Z",
+                    "data": {
+                        "org": "Gold IP L.L.C-FZ administers the IP address resource only.",
+                        "isp": "HOSTES LTD",
+                        "asn": "AS213915",
+                        "os": "Linux",
+                        "country_code": "GB",
+                        "hostnames": [
+                            "de.logpad.top"
+                        ],
+                        "domains": [
+                            "logpad.top"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "Logpad — быстрый обмен текстом и кодом",
+                                "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "a82680dcb63aacc3502819975f65ce51d7d2a24aa8e62cda9d247fed2cb68aaa",
+                                "certificate_subject": "de.logpad.top",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "Logpad — быстрый обмен текстом и кодом",
+                                "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "a82680dcb63aacc3502819975f65ce51d7d2a24aa8e62cda9d247fed2cb68aaa",
+                                "certificate_subject": "de.logpad.top",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 10443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "Logpad — быстрый обмен текстом и кодом",
+                                "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "a82680dcb63aacc3502819975f65ce51d7d2a24aa8e62cda9d247fed2cb68aaa",
+                                "certificate_subject": "de.logpad.top",
+                                "certificate_issuer": "YE1"
                             }
                         ]
                     }
