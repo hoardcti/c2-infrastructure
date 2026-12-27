@@ -1963,11 +1963,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-11-22T03:02:41Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T20:15:55Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-27T23:45:02Z",
             "observations": [
                 {
                     "first_observed": "2026-10-09T16:06:29Z",
@@ -2023,6 +2019,45 @@
                                 "port": 5985,
                                 "transport": "tcp",
                                 "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T23:45:02Z",
+                    "last_observed": "2026-12-27T23:45:02Z",
+                    "data": {
+                        "org": "hostbaltic UAB Host Baltic",
+                        "isp": "hostbaltic UAB Host Baltic",
+                        "asn": "AS209605",
+                        "os": "Windows (build 6.3.9600)",
+                        "country_code": "LT",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "eol-os",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "6.3.9600",
+                                "tags": [
+                                    "eol-os",
+                                    "self-signed"
+                                ],
+                                "jarm": "26d26d16d26d26d22c26d26d26d26dfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "0b39e441bbc206750a33f8285b5ce27b56a2244032c72cfd185656e3b6696ccf",
+                                "certificate_subject": "host-141-98-10-",
+                                "certificate_issuer": "host-141-98-10-"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
                                 "http_title": "Not Found"
                             }
                         ]

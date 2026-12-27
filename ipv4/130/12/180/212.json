@@ -3029,12 +3029,56 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-09T16:06:25Z",
-            "last_error": {
-                "occurred_at": "2026-12-19T20:15:51Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
-            "observations": []
+            "last_checked": "2026-12-27T23:44:58Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T23:44:58Z",
+                    "last_observed": "2026-12-27T23:44:58Z",
+                    "data": {
+                        "org": "Netiface LLC",
+                        "isp": "VPS Dedicated LLC",
+                        "asn": "AS197769",
+                        "os": null,
+                        "country_code": "",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052"
+                        ],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.7",
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 8005,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.7",
+                                "http_title": "401 Authorization Required"
+                            },
+                            {
+                                "port": 8089,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8123,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.7",
+                                "http_title": "401 Authorization Required"
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "spamhaus": {
             "last_checked": "2026-12-27T06:56:32Z",
