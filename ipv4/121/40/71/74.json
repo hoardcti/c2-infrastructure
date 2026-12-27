@@ -1,0 +1,203 @@
+{
+    "schema_version": 2,
+    "ip": "121.40.71.74",
+    "first_seen": "2026-12-27T00:27:08Z",
+    "last_seen": "2026-12-27T00:27:08Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-27T00:30:07Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T00:30:07Z",
+                    "last_observed": "2026-12-27T00:30:07Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Aliyun Computing Co., LTD",
+                        "domain": "alibabacloud.com",
+                        "country_code": "CN",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-27T00:27:16Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T00:27:16Z",
+                    "last_observed": "2026-12-27T00:27:16Z",
+                    "data": {
+                        "ports": [
+                            80
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx"
+                        ],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-27T00:27:15Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T00:27:15Z",
+                    "last_observed": "2026-12-27T00:27:15Z",
+                    "data": {
+                        "asn": "AS37963",
+                        "as_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "as_domain": "alibabagroup.com",
+                        "country_code": "CN",
+                        "country": "China",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-27T00:31:25Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T00:31:25Z",
+                    "last_observed": "2026-12-27T00:31:25Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS37963 hangzhou alibaba advertising co. ltd.",
+                        "country_code": "CN",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-27T00:34:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T00:34:43Z",
+                    "last_observed": "2026-12-27T00:34:43Z",
+                    "data": {
+                        "org": "Aliyun Computing Co., LTD",
+                        "isp": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "asn": "AS37963",
+                        "os": null,
+                        "country_code": "CN",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "没有找到站点"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-27T00:27:15Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-27T00:27:08Z",
+            "observations": [
+                {
+                    "key": "2125125",
+                    "first_observed": "2026-12-27T00:27:08Z",
+                    "last_observed": "2026-12-27T00:27:08Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "121.40.71.74:31337",
+                        "port": 31337,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-26T23:19:57Z",
+                        "reference": null,
+                        "tags": [
+                            "37963",
+                            "c2",
+                            "fofa",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-27T00:29:16Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-27T00:36:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-27T00:36:41Z",
+                    "last_observed": "2026-12-27T00:36:41Z",
+                    "data": {
+                        "as_owner": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "asn": 37963,
+                        "network": "121.40.0.0/14",
+                        "country": "CN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "21d14d00021d21d00042d43d00000091f9827a8676a9d9f27d421962a09b5d",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

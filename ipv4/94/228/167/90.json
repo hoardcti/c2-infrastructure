@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "94.228.167.90",
     "first_seen": "2026-11-26T23:35:25Z",
-    "last_seen": "2026-12-26T20:41:41Z",
+    "last_seen": "2026-12-27T00:27:08Z",
     "flags": [
         "unknown stealer"
     ],
@@ -85,11 +85,11 @@
             ]
         },
         "ipinfo": {
-            "last_checked": "2026-11-26T23:35:33Z",
+            "last_checked": "2026-12-27T00:27:15Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:35:33Z",
-                    "last_observed": "2026-11-26T23:35:33Z",
+                    "last_observed": "2026-12-27T00:27:15Z",
                     "data": {
                         "asn": "AS203273",
                         "as_name": "NetCrafters OU",
@@ -130,12 +130,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-26T20:41:41Z",
+            "last_checked": "2026-12-27T00:27:08Z",
             "observations": [
                 {
                     "key": "2054048",
                     "first_observed": "2026-11-26T23:35:25Z",
-                    "last_observed": "2026-12-26T20:41:41Z",
+                    "last_observed": "2026-12-27T00:27:08Z",
                     "flags": [
                         "unknown stealer"
                     ],
@@ -164,7 +164,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-26T23:45:45Z",
+            "last_checked": "2026-12-27T00:37:26Z",
             "observations": [
                 {
                     "first_observed": "2026-11-26T23:45:45Z",
@@ -185,6 +185,67 @@
                             "timeout": 0
                         },
                         "flagging_vendors": [
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "jarm": "2ad2ad0002ad2ad00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+                        "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-27T00:37:26Z",
+                    "last_observed": "2026-12-27T00:37:26Z",
+                    "data": {
+                        "as_owner": "NetCrafters OU",
+                        "asn": 203273,
+                        "network": "94.228.166.0/23",
+                        "country": "RU",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 2,
+                            "undetected": 37,
+                            "harmless": 49,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Dr.Web",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
                             {
                                 "vendor": "SOCRadar",
                                 "category": "suspicious",
