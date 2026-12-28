@@ -1,0 +1,443 @@
+{
+    "schema_version": 2,
+    "ip": "96.62.224.113",
+    "first_seen": "2026-12-28T15:56:36Z",
+    "last_seen": "2026-12-28T15:56:36Z",
+    "flags": [
+        "mirai"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-28T15:59:40Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-28T15:59:40Z",
+                    "last_observed": "2026-12-28T15:59:40Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "DEDIK SERVICES LIMITED",
+                        "domain": "dedik.io",
+                        "country_code": "DE",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-28T15:56:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-28T15:56:51Z",
+                    "last_observed": "2026-12-28T15:56:51Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            81,
+                            2222,
+                            4444
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.30.7",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-28T15:56:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-28T15:56:45Z",
+                    "last_observed": "2026-12-28T15:56:45Z",
+                    "data": {
+                        "asn": "AS207043",
+                        "as_name": "DEDIK SERVICES LIMITED",
+                        "as_domain": "dedik.io",
+                        "country_code": "DE",
+                        "country": "Germany",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-28T16:00:58Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-28T16:00:58Z",
+                    "last_observed": "2026-12-28T16:00:58Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS35908 krypt technologies",
+                        "country_code": "US",
+                        "pulse_count": 2,
+                        "pulses": [
+                            {
+                                "id": "6b30831458166001ca1e1792",
+                                "name": "Mirai distribution from 96.62.224[.]113",
+                                "created": "2026-12-27T03:16:36.715Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "mailcarrier-intel",
+                                    "malware",
+                                    "mirai"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b323d8c95a1fb7e143851c2",
+                                "name": "ThreatFix",
+                                "created": "2026-12-28T10:44:26.072Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "feed",
+                                    "window"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-28T16:04:16Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-28T16:04:16Z",
+                    "last_observed": "2026-12-28T16:04:16Z",
+                    "data": {
+                        "org": "DEDIK SERVICES LIMITED",
+                        "isp": "DEDIK-IO DEDIK SERVICES LIMITED",
+                        "asn": "AS207043",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.7"
+                            },
+                            {
+                                "port": 81,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 2222,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 4444,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-28T15:56:43Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-28T15:56:36Z",
+            "observations": [
+                {
+                    "key": "2127751",
+                    "first_observed": "2026-12-28T15:56:36Z",
+                    "last_observed": "2026-12-28T15:56:36Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "96.62.224.113:4129",
+                        "port": 4129,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 75,
+                        "first_seen": "2026-12-28T08:22:30Z",
+                        "reference": "https://www.virustotal.com/gui/file/247861a652e9f0b8a852df2d27b8b3f10ff3207bce2b7d4d085de7a4b381faff",
+                        "tags": [
+                            "Mirai",
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-28T15:58:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-28T15:58:51Z",
+                    "last_observed": "2026-12-28T15:58:51Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/96.62.224.113/",
+                        "first_seen": "2026-12-26T21:30:05Z",
+                        "url_count": 11,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "4351549",
+                                "url": "http://96.62.224.113/sizza/pipsa_arm7",
+                                "status": "offline",
+                                "date_added": "2026-12-26T21:30:12Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "32-bit",
+                                    "arm",
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4351649",
+                                "url": "http://96.62.224.113/sizza/pipsa_x86_64",
+                                "status": "offline",
+                                "date_added": "2026-12-26T22:35:07Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "64-bit",
+                                    "elf",
+                                    "mirai",
+                                    "x86",
+                                    "x86-64"
+                                ]
+                            },
+                            {
+                                "id": "4351650",
+                                "url": "http://96.62.224.113/sizza/pipsa_arm",
+                                "status": "offline",
+                                "date_added": "2026-12-26T22:35:07Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "32-bit",
+                                    "arm",
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4351651",
+                                "url": "http://96.62.224.113/sizza/pipsa_mips",
+                                "status": "online",
+                                "date_added": "2026-12-26T22:35:07Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "32-bit",
+                                    "elf",
+                                    "mips",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4351652",
+                                "url": "http://96.62.224.113/sizza/pipsa_m68k",
+                                "status": "online",
+                                "date_added": "2026-12-26T22:35:07Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "32-bit",
+                                    "elf",
+                                    "m68k",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4351653",
+                                "url": "http://96.62.224.113/sizza/pipsa_sh4",
+                                "status": "online",
+                                "date_added": "2026-12-26T22:35:11Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "32-bit",
+                                    "SuperH",
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4351654",
+                                "url": "http://96.62.224.113/sizza/pipsa_ppc",
+                                "status": "online",
+                                "date_added": "2026-12-26T22:36:14Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "32-bit",
+                                    "elf",
+                                    "mirai",
+                                    "ppc"
+                                ]
+                            },
+                            {
+                                "id": "4351655",
+                                "url": "http://96.62.224.113/sizza/pipsa_x86",
+                                "status": "online",
+                                "date_added": "2026-12-26T22:37:12Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "32-bit",
+                                    "elf",
+                                    "mirai",
+                                    "x86"
+                                ]
+                            },
+                            {
+                                "id": "4357981",
+                                "url": "http://96.62.224.113/sizza/pipsa_mpsl",
+                                "status": "offline",
+                                "date_added": "2026-12-27T11:21:08Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4358129",
+                                "url": "http://96.62.224.113/sizza/pipsa_arm5",
+                                "status": "offline",
+                                "date_added": "2026-12-27T11:21:42Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4358150",
+                                "url": "http://96.62.224.113/sizza/pipsa_arm6",
+                                "status": "online",
+                                "date_added": "2026-12-27T11:21:48Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "mirai"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "virustotal": {
+            "last_checked": "2026-12-28T16:06:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-28T16:06:27Z",
+                    "last_observed": "2026-12-28T16:06:27Z",
+                    "data": {
+                        "as_owner": "Dedik Services Limited",
+                        "asn": 207043,
+                        "network": "96.62.224.0/24",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 9,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 47,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Emsisoft",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

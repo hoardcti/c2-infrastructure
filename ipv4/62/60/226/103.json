@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "62.60.226.103",
     "first_seen": "2026-11-28T09:58:48Z",
-    "last_seen": "2026-12-28T05:31:19Z",
+    "last_seen": "2026-12-28T15:56:36Z",
     "flags": [
         "unknown malware"
     ],
@@ -94,7 +94,7 @@
             ]
         },
         "ipinfo": {
-            "last_checked": "2026-11-28T09:58:56Z",
+            "last_checked": "2026-12-28T15:56:46Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T09:58:56Z",
@@ -103,6 +103,19 @@
                         "asn": "AS214351",
                         "as_name": "Artur Vovk",
                         "as_domain": "as214351.com",
+                        "country_code": "DE",
+                        "country": "Germany",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                },
+                {
+                    "first_observed": "2026-12-28T15:56:46Z",
+                    "last_observed": "2026-12-28T15:56:46Z",
+                    "data": {
+                        "asn": "AS214351",
+                        "as_name": "Artur Vovk",
+                        "as_domain": "deavau.com",
                         "country_code": "DE",
                         "country": "Germany",
                         "continent_code": "EU",
@@ -301,7 +314,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-27T06:56:30Z",
+            "last_checked": "2026-12-28T15:56:44Z",
             "observations": [
                 {
                     "key": "62.60.226.0/24",
@@ -676,22 +689,32 @@
                 {
                     "key": "62.60.226.0/24",
                     "first_observed": "2026-12-27T06:56:30Z",
-                    "last_observed": "2026-12-27T06:56:30Z",
+                    "last_observed": "2026-12-28T15:56:44Z",
                     "data": {
                         "cidr": "62.60.226.0/24",
                         "sblid": "SBL671779",
+                        "rir": "ripencc"
+                    }
+                },
+                {
+                    "key": "62.60.226.0/24",
+                    "first_observed": "2026-12-28T15:56:44Z",
+                    "last_observed": "2026-12-28T15:56:44Z",
+                    "data": {
+                        "cidr": "62.60.226.0/24",
+                        "sblid": "SBL697779",
                         "rir": "ripencc"
                     }
                 }
             ]
         },
         "threatfox": {
-            "last_checked": "2026-12-28T05:31:19Z",
+            "last_checked": "2026-12-28T15:56:36Z",
             "observations": [
                 {
                     "key": "2056216",
                     "first_observed": "2026-11-28T09:58:48Z",
-                    "last_observed": "2026-12-28T05:31:19Z",
+                    "last_observed": "2026-12-28T15:56:36Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -718,7 +741,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-28T10:09:02Z",
+            "last_checked": "2026-12-28T16:07:42Z",
             "observations": [
                 {
                     "first_observed": "2026-11-28T10:09:02Z",
@@ -788,6 +811,126 @@
                                 "vendor": "Gridinsoft",
                                 "category": "suspicious",
                                 "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "VIPRE",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Viettel Threat Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "ViriBack",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Webroot",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "phishing"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "28d28d28d00028d1ec28d28d28d28d72c04583b922d2bc9c8c89c182379404",
+                        "crowdsourced_context": [
+                            {
+                                "source": "ViriBack",
+                                "title": "CnC Panel",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-28T16:07:42Z",
+                    "last_observed": "2026-12-28T16:07:42Z",
+                    "data": {
+                        "as_owner": "Artur Vovk",
+                        "asn": 214351,
+                        "network": "62.60.226.0/24",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 15,
+                            "suspicious": 2,
+                            "undetected": 31,
+                            "harmless": 44,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Dr.Web",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "ESET",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "phishing"
                             },
                             {
                                 "vendor": "SOCRadar",
