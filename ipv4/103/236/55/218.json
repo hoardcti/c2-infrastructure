@@ -8,7 +8,7 @@
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-21T04:51:52Z",
+            "last_checked": "2026-12-28T05:34:51Z",
             "observations": [
                 {
                     "first_observed": "2026-11-15T09:01:44Z",
@@ -30,7 +30,7 @@
                 },
                 {
                     "first_observed": "2026-11-29T17:33:49Z",
-                    "last_observed": "2026-12-21T04:51:52Z",
+                    "last_observed": "2026-12-28T05:34:51Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -49,7 +49,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-21T04:48:46Z",
+            "last_checked": "2026-12-28T05:31:45Z",
             "observations": [
                 {
                     "first_observed": "2026-11-15T08:58:56Z",
@@ -141,6 +141,39 @@
                             "CVE-2025-23419"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-28T05:31:45Z",
+                    "last_observed": "2026-12-28T05:31:45Z",
+                    "data": {
+                        "ports": [
+                            135,
+                            443,
+                            1027,
+                            3389,
+                            5357,
+                            5985,
+                            31337
+                        ],
+                        "hostnames": [
+                            "injecode.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
                 }
             ]
         },
@@ -163,7 +196,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-21T04:53:11Z",
+            "last_checked": "2026-12-28T05:36:09Z",
             "observations": [
                 {
                     "first_observed": "2026-11-15T09:03:02Z",
@@ -178,7 +211,7 @@
                 },
                 {
                     "first_observed": "2026-11-22T10:59:31Z",
-                    "last_observed": "2026-12-21T04:53:11Z",
+                    "last_observed": "2026-12-28T05:36:09Z",
                     "data": {
                         "reputation": 0,
                         "asn": "ASNone ",
@@ -210,6 +243,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-21T04:56:28Z",
+            "last_error": {
+                "occurred_at": "2026-12-28T05:39:27Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-15T09:06:34Z",
@@ -588,7 +625,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-21T04:51:04Z",
+            "last_checked": "2026-12-28T05:34:03Z",
             "observations": []
         },
         "virustotal": {
