@@ -1,0 +1,253 @@
+{
+    "schema_version": 2,
+    "ip": "46.17.42.41",
+    "first_seen": "2026-12-29T16:25:20Z",
+    "last_seen": "2026-12-29T16:25:20Z",
+    "flags": [
+        "mirai"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-29T16:28:21Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:28:21Z",
+                    "last_observed": "2026-12-29T16:28:21Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": "2026-09-18T01:47:08Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "LLC BAXET",
+                        "domain": "baxet.ru",
+                        "country_code": "RU",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-29T16:25:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:33Z",
+                    "last_observed": "2026-12-29T16:25:33Z",
+                    "data": {
+                        "ports": [
+                            500,
+                            1080,
+                            1723,
+                            10001
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [
+                            "vpn"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-29T16:25:32Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:32Z",
+                    "last_observed": "2026-12-29T16:25:32Z",
+                    "data": {
+                        "asn": "AS51659",
+                        "as_name": "LLC Baxet",
+                        "as_domain": "baxet.ru",
+                        "country_code": "RU",
+                        "country": "Russia",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-29T16:29:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:29:39Z",
+                    "last_observed": "2026-12-29T16:29:39Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS51659 llc baxet",
+                        "country_code": "RU",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-29T16:33:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:33:27Z",
+                    "last_observed": "2026-12-29T16:33:27Z",
+                    "data": {
+                        "org": "LLC BAXET",
+                        "isp": "LLC Baxet",
+                        "asn": "AS51659",
+                        "os": null,
+                        "country_code": "RU",
+                        "hostnames": [
+                            "klecker.debian.org"
+                        ],
+                        "domains": [
+                            "debian.org"
+                        ],
+                        "tags": [
+                            "mptcp",
+                            "pqc",
+                            "self-signed",
+                            "vpn"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "Apache httpd",
+                                "tags": [
+                                    "mptcp",
+                                    "pqc"
+                                ],
+                                "http_title": "Welcome to klecker!",
+                                "jarm": "15d3fd16d29d29d00042d43d000000f969de8346060623ff1a681e56326e65",
+                                "certificate_sha256": "04309826a65274263000d7429098d65b6168957d2bf6f5ebdc3f602087bf9f54",
+                                "certificate_subject": "klecker.debian.org",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 500,
+                                "transport": "udp",
+                                "tags": [
+                                    "vpn"
+                                ]
+                            },
+                            {
+                                "port": 1080,
+                                "transport": "tcp",
+                                "product": "SOCKS5 Proxy"
+                            },
+                            {
+                                "port": 1723,
+                                "transport": "tcp",
+                                "product": "PPTP",
+                                "tags": [
+                                    "vpn"
+                                ]
+                            },
+                            {
+                                "port": 10000,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "jarm": "3fd3fd00000000000043d43d00043de9480c702b80472d742fb4b3715a8cb1",
+                                "certificate_sha256": "2ab9c503d13c9e8f57f5f86a57c620f977820cce4f2b53d62d20dfd12be19f94",
+                                "certificate_subject": "46.17.42.41",
+                                "certificate_issuer": "46.17.42.41"
+                            },
+                            {
+                                "port": 10001,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-29T16:25:27Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-29T16:25:20Z",
+            "observations": [
+                {
+                    "key": "2130227",
+                    "first_observed": "2026-12-29T16:25:20Z",
+                    "last_observed": "2026-12-29T16:25:20Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "46.17.42.41:23",
+                        "port": 23,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-29T15:07:45Z",
+                        "reference": "https://bazaar.abuse.ch/sample/18ef3c10d72479ffca663e9c55b6ba1fb907da41bf8dc9222d6fdf1a30cb17cd/",
+                        "tags": [
+                            "Mirai",
+                            "botnet",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-29T16:27:33Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-29T16:35:25Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:35:25Z",
+                    "last_observed": "2026-12-29T16:35:25Z",
+                    "data": {
+                        "as_owner": "LLC Baxet",
+                        "asn": 51659,
+                        "network": "46.17.40.0/21",
+                        "country": "RU",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 0,
+                            "undetected": 37,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "07d19d1ad21d21d07c42d43d0000008b344ab0cd56e121a8185dc3054afa3b",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

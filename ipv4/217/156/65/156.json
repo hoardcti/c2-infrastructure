@@ -1,0 +1,447 @@
+{
+    "schema_version": 2,
+    "ip": "217.156.65.156",
+    "first_seen": "2026-12-29T16:25:20Z",
+    "last_seen": "2026-12-29T16:25:20Z",
+    "flags": [
+        "mirai"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-29T16:28:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:28:35Z",
+                    "last_observed": "2026-12-29T16:28:35Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "AlexHost SRL",
+                        "domain": "alexhost.com",
+                        "country_code": "MD",
+                        "hostnames": [
+                            "artexleprime"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-29T16:25:40Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:40Z",
+                    "last_observed": "2026-12-29T16:25:40Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            5432
+                        ],
+                        "hostnames": [
+                            "srv2-back"
+                        ],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "database",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-29T16:25:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:33Z",
+                    "last_observed": "2026-12-29T16:25:33Z",
+                    "data": {
+                        "asn": "AS200019",
+                        "as_name": "ALEXHOST S.R.L.",
+                        "as_domain": "alexhost.com",
+                        "country_code": "MD",
+                        "country": "Moldova",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-29T16:29:53Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:29:53Z",
+                    "last_observed": "2026-12-29T16:29:53Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "RO",
+                        "pulse_count": 1,
+                        "pulses": [
+                            {
+                                "id": "6b31ead81a84009a1f0192ff",
+                                "name": "URLHaus data - 27-12-2026 (Part 2)",
+                                "created": "2026-12-28T04:51:36.906Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "32-bit",
+                                    "DEVPOPPER",
+                                    "Mozi",
+                                    "PolinRider",
+                                    "SmartLoader",
+                                    "TxDataHiding",
+                                    "VSCode",
+                                    "arm",
+                                    "elf",
+                                    "github",
+                                    "hajime",
+                                    "honeypot",
+                                    "js",
+                                    "kitwatch",
+                                    "mips",
+                                    "mirai",
+                                    "phishing",
+                                    "py",
+                                    "telnet",
+                                    "unoarena.fun",
+                                    "zip"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-29T16:33:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:33:41Z",
+                    "last_observed": "2026-12-29T16:33:41Z",
+                    "data": {
+                        "org": "AlexHost SRL",
+                        "isp": "ALEXHOST S.R.L.",
+                        "asn": "AS200019",
+                        "os": null,
+                        "country_code": "MD",
+                        "hostnames": [
+                            "srv2-back"
+                        ],
+                        "domains": [
+                            "srv2-back"
+                        ],
+                        "tags": [
+                            "database",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 5432,
+                                "transport": "tcp",
+                                "product": "PostgreSQL",
+                                "tags": [
+                                    "database"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-29T16:25:27Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-29T16:25:20Z",
+            "observations": [
+                {
+                    "key": "2130226",
+                    "first_observed": "2026-12-29T16:25:20Z",
+                    "last_observed": "2026-12-29T16:25:20Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "217.156.65.156:12072",
+                        "port": 12072,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-29T15:07:46Z",
+                        "reference": "https://bazaar.abuse.ch/sample/3bf49d1d2c1eb17dbc7a8359c2631b7d3b77995e7e170086209611a0527e646a/",
+                        "tags": [
+                            "Mirai",
+                            "botnet",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                },
+                {
+                    "key": "2130225",
+                    "first_observed": "2026-12-29T16:25:20Z",
+                    "last_observed": "2026-12-29T16:25:20Z",
+                    "flags": [
+                        "mirai"
+                    ],
+                    "data": {
+                        "ioc": "217.156.65.156:23",
+                        "port": 23,
+                        "threat_type": "botnet_cc",
+                        "malware": "Mirai",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai",
+                        "confidence_level": 95,
+                        "first_seen": "2026-12-29T15:07:45Z",
+                        "reference": "https://bazaar.abuse.ch/sample/3bf49d1d2c1eb17dbc7a8359c2631b7d3b77995e7e170086209611a0527e646a/",
+                        "tags": [
+                            "Mirai",
+                            "botnet",
+                            "c2",
+                            "elf"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-29T16:27:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:27:47Z",
+                    "last_observed": "2026-12-29T16:27:47Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/217.156.65.156/",
+                        "first_seen": "2026-12-27T21:45:05Z",
+                        "url_count": 12,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "4367576",
+                                "url": "http://217.156.65.156/bins/sora.arm7",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367577",
+                                "url": "http://217.156.65.156/bins/sora.mips",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367578",
+                                "url": "http://217.156.65.156/bins/sora.arm",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367579",
+                                "url": "http://217.156.65.156/bins/sora.ppc",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367580",
+                                "url": "http://217.156.65.156/bins/sora.mpsl",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367581",
+                                "url": "http://217.156.65.156/bins/sora.i686",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367582",
+                                "url": "http://217.156.65.156/bins/sora.sh4",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367583",
+                                "url": "http://217.156.65.156/bins/sora.arm5",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367584",
+                                "url": "http://217.156.65.156/bins/sora.x86_64",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367585",
+                                "url": "http://217.156.65.156/bins/sora.x86",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367586",
+                                "url": "http://217.156.65.156/bins/sora.arm6",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            },
+                            {
+                                "id": "4367587",
+                                "url": "http://217.156.65.156/bins/sora.m68k",
+                                "status": "offline",
+                                "date_added": "2026-12-27T21:45:16Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "elf",
+                                    "mirai"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "virustotal": {
+            "last_checked": "2026-12-29T16:37:10Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:37:10Z",
+                    "last_observed": "2026-12-29T16:37:10Z",
+                    "data": {
+                        "as_owner": "Alexhost S.r.l.",
+                        "asn": 200019,
+                        "network": "217.156.64.0/23",
+                        "country": "MD",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 6,
+                            "suspicious": 0,
+                            "undetected": 35,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "3fd3fd0003fd3fd00042d42d0000002059a3b916699461c5923779b77cf06b",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

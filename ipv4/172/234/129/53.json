@@ -1,0 +1,170 @@
+{
+    "schema_version": 2,
+    "ip": "172.234.129.53",
+    "first_seen": "2026-12-29T16:25:20Z",
+    "last_seen": "2026-12-29T16:25:20Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-29T16:28:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:28:33Z",
+                    "last_observed": "2026-12-29T16:28:33Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Linode",
+                        "domain": "linode.com",
+                        "country_code": "US",
+                        "hostnames": [
+                            "172-234-129-53.ip.linodeusercontent.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-29T16:25:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:39Z",
+                    "last_observed": "2026-12-29T16:25:39Z",
+                    "data": {
+                        "ports": [
+                            9999
+                        ],
+                        "hostnames": [
+                            "172-234-129-53.ip.linodeusercontent.com"
+                        ],
+                        "cpes": [],
+                        "tags": [
+                            "cdn",
+                            "cloud"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-29T16:25:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:33Z",
+                    "last_observed": "2026-12-29T16:25:33Z",
+                    "data": {
+                        "asn": "AS63949",
+                        "as_name": "Akamai Connected Cloud",
+                        "as_domain": "linode.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-29T16:29:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:29:51Z",
+                    "last_observed": "2026-12-29T16:29:51Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS20940 akamai international b.v.",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-29T16:33:39Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-29T16:25:27Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-29T16:25:20Z",
+            "observations": [
+                {
+                    "key": "2129794",
+                    "first_observed": "2026-12-29T16:25:20Z",
+                    "last_observed": "2026-12-29T16:25:20Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "172.234.129.53:18770",
+                        "port": 18770,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 85,
+                        "first_seen": "2026-12-29T08:26:30Z",
+                        "reference": null,
+                        "tags": [
+                            "ADB",
+                            "IoT",
+                            "c2",
+                            "nbot"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-29T16:27:44Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-29T16:36:55Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:36:55Z",
+                    "last_observed": "2026-12-29T16:36:55Z",
+                    "data": {
+                        "as_owner": "Akamai Connected Cloud",
+                        "asn": 63949,
+                        "network": "172.234.0.0/16",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 0,
+                            "suspicious": 0,
+                            "undetected": 39,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "29d29d00029d29d00042d42d0000005d86ccb1a0567e012264097a0315d7a7",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

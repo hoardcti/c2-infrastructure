@@ -1,0 +1,319 @@
+{
+    "schema_version": 2,
+    "ip": "161.97.88.80",
+    "first_seen": "2026-12-29T16:25:20Z",
+    "last_seen": "2026-12-29T16:25:20Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-29T16:28:29Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:28:29Z",
+                    "last_observed": "2026-12-29T16:28:29Z",
+                    "data": {
+                        "abuse_confidence_score": 55,
+                        "total_reports": 36,
+                        "distinct_reporters": 31,
+                        "last_reported_at": "2026-12-12T17:01:53Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Contabo GmbH",
+                        "domain": "contabo.com",
+                        "country_code": "FR",
+                        "hostnames": [
+                            "vmi3625788.contaboserver.net"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-29T16:25:37Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:37Z",
+                    "last_observed": "2026-12-29T16:25:37Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            5432,
+                            8080,
+                            8081,
+                            8083
+                        ],
+                        "hostnames": [
+                            "mobit-inventario.duckdns.org",
+                            "vmi3625788.contaboserver.net"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "database",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-29T16:25:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:25:33Z",
+                    "last_observed": "2026-12-29T16:25:33Z",
+                    "data": {
+                        "asn": "AS51167",
+                        "as_name": "Contabo GmbH",
+                        "as_domain": "contabo.com",
+                        "country_code": "FR",
+                        "country": "France",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-29T16:29:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:29:47Z",
+                    "last_observed": "2026-12-29T16:29:47Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS51167 contabo gmbh",
+                        "country_code": "DE",
+                        "pulse_count": 2,
+                        "pulses": [
+                            {
+                                "id": "6ae6881330146288cb193a14",
+                                "name": "Honeypot Data – T-Pot - Sydney, Australia - November 2026",
+                                "created": "2026-11-01T00:30:11.248Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "cowrie",
+                                    "dionaea",
+                                    "fatt",
+                                    "honeypot",
+                                    "honeytrap",
+                                    "mailoney",
+                                    "p0f",
+                                    "sensor-tagged",
+                                    "sentrypeer",
+                                    "suricata",
+                                    "tanner",
+                                    "tpot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b2c81ae57e7fc5e24705d45",
+                                "name": "IOC - 一个AI小子把「作业机」挂上了公网，还没设密码",
+                                "created": "2026-12-24T02:21:34.589Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "ab ip",
+                                    "as43969 prinode",
+                                    "contabo",
+                                    "ionos"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-29T16:33:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:33:35Z",
+                    "last_observed": "2026-12-29T16:33:35Z",
+                    "data": {
+                        "org": "Contabo GmbH",
+                        "isp": "Contabo GmbH",
+                        "asn": "AS51167",
+                        "os": null,
+                        "country_code": "DE",
+                        "hostnames": [
+                            "mobit-inventario.duckdns.org",
+                            "vmi3625788.contaboserver.net"
+                        ],
+                        "domains": [
+                            "contaboserver.net",
+                            "duckdns.org"
+                        ],
+                        "tags": [
+                            "database",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "502 Bad Gateway",
+                                "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "e73f59f296f1dd1d8bef030d6851a594adfc1b2d851c3814202c64c9dbaf4546",
+                                "certificate_subject": "mobit-inventario.duckdns.org",
+                                "certificate_issuer": "YE2"
+                            },
+                            {
+                                "port": 5432,
+                                "transport": "tcp",
+                                "product": "PostgreSQL",
+                                "tags": [
+                                    "database",
+                                    "self-signed"
+                                ],
+                                "certificate_sha256": "62a3c9f4dbfaeed6b5a93ee344f7cb629bda78334cfb3085e96dff1c91a2bfbe",
+                                "certificate_subject": "vmi3625788.contaboserver.net",
+                                "certificate_issuer": "vmi3625788.contaboserver.net"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "http_title": "Executivo Mobit — Faturamento de Locação"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-29T16:25:27Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-29T16:25:20Z",
+            "observations": [
+                {
+                    "key": "2129947",
+                    "first_observed": "2026-12-29T16:25:20Z",
+                    "last_observed": "2026-12-29T16:25:20Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "161.97.88.80:28891",
+                        "port": 28891,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-29T08:26:11Z",
+                        "reference": null,
+                        "tags": [
+                            "botnet",
+                            "c2",
+                            "http"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-29T16:27:40Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-29T16:36:25Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T16:36:25Z",
+                    "last_observed": "2026-12-29T16:36:25Z",
+                    "data": {
+                        "as_owner": "Contabo GmbH",
+                        "asn": 51167,
+                        "network": "161.97.64.0/18",
+                        "country": "FR",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -12,
+                        "analysis_stats": {
+                            "malicious": 6,
+                            "suspicious": 1,
+                            "undetected": 34,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 2
+                        },
+                        "tags": [],
+                        "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
