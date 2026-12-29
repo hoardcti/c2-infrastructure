@@ -1,0 +1,292 @@
+{
+    "schema_version": 2,
+    "ip": "23.94.131.251",
+    "first_seen": "2026-12-29T00:34:28Z",
+    "last_seen": "2026-12-29T00:34:28Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-29T00:37:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T00:37:30Z",
+                    "last_observed": "2026-12-29T00:37:30Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 13,
+                        "distinct_reporters": 11,
+                        "last_reported_at": "2026-10-19T13:31:54Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "RackNerd LLC",
+                        "domain": "racknerd.com",
+                        "country_code": "US",
+                        "hostnames": [
+                            "23-94-131-251-host.colocrossing.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-29T00:34:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T00:34:41Z",
+                    "last_observed": "2026-12-29T00:34:41Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443
+                        ],
+                        "hostnames": [
+                            "23-94-131-251-host.colocrossing.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.18.0",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-29T00:34:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T00:34:35Z",
+                    "last_observed": "2026-12-29T00:34:35Z",
+                    "data": {
+                        "asn": "AS36352",
+                        "as_name": "HostPapa",
+                        "as_domain": "colocrossing.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-29T00:38:48Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T00:38:48Z",
+                    "last_observed": "2026-12-29T00:38:48Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS36352 colocrossing",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-29T00:42:48Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T00:42:48Z",
+                    "last_observed": "2026-12-29T00:42:48Z",
+                    "data": {
+                        "org": "RackNerd LLC",
+                        "isp": "HostPapa",
+                        "asn": "AS36352",
+                        "os": "Ubuntu",
+                        "country_code": "US",
+                        "hostnames": [
+                            "23-94-131-251-host.colocrossing.com"
+                        ],
+                        "domains": [
+                            "colocrossing.com"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "404 Not Found"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product",
+                                    "self-signed"
+                                ],
+                                "http_title": "404 Not Found",
+                                "jarm": "15d3fd16d29d29d00042d43d000000fbc10435df141b3459e26f69e76d5947",
+                                "certificate_sha256": "78b8dd4a44273846ffce8840a1992fcb2140a0d343d7437df090b3b5459d2aae",
+                                "certificate_subject": "invalid",
+                                "certificate_issuer": "invalid"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-29T00:34:35Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-29T00:34:28Z",
+            "observations": [
+                {
+                    "key": "2129373",
+                    "first_observed": "2026-12-29T00:34:28Z",
+                    "last_observed": "2026-12-29T00:34:28Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "23.94.131.251:80",
+                        "port": 80,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-28T23:17:59Z",
+                        "reference": null,
+                        "tags": [
+                            "36352",
+                            "DarkSword",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                },
+                {
+                    "key": "2129372",
+                    "first_observed": "2026-12-29T00:34:28Z",
+                    "last_observed": "2026-12-29T00:34:28Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "23.94.131.251:443",
+                        "port": 443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-28T23:17:58Z",
+                        "reference": null,
+                        "tags": [
+                            "36352",
+                            "DarkSword",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-29T00:36:42Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-29T00:44:59Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T00:44:59Z",
+                    "last_observed": "2026-12-29T00:44:59Z",
+                    "data": {
+                        "as_owner": "HostPapa",
+                        "asn": 36352,
+                        "network": "23.94.130.0/23",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 2,
+                            "undetected": 35,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "jarm": "15d3fd16d29d29d00042d43d000000fbc10435df141b3459e26f69e76d5947",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
