@@ -1,0 +1,263 @@
+{
+    "schema_version": 2,
+    "ip": "118.69.98.22",
+    "first_seen": "2026-12-29T22:37:38Z",
+    "last_seen": "2026-12-29T22:37:38Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-29T22:40:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T22:40:43Z",
+                    "last_observed": "2026-12-29T22:40:43Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Fixed Line ISP",
+                        "isp": "FPT Telecom",
+                        "domain": "fpttoanquoc.com",
+                        "country_code": "VN",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-29T22:37:49Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T22:37:49Z",
+                    "last_observed": "2026-12-29T22:37:49Z",
+                    "data": {
+                        "ports": [
+                            31337
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [
+                            "c2",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-29T22:37:45Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T22:37:45Z",
+                    "last_observed": "2026-12-29T22:37:45Z",
+                    "data": {
+                        "asn": "AS18403",
+                        "as_name": "FPT Telecom Company",
+                        "as_domain": "fpt.vn",
+                        "country_code": "VN",
+                        "country": "Vietnam",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-29T22:42:01Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T22:42:01Z",
+                    "last_observed": "2026-12-29T22:42:01Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS18403 fpt telecom company",
+                        "country_code": "VN",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-29T22:45:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T22:45:19Z",
+                    "last_observed": "2026-12-29T22:45:19Z",
+                    "data": {
+                        "org": "IP range for xDSL, IPTV, Fixed Phone service at HCMC",
+                        "isp": "FPT Telecom Company",
+                        "asn": "AS18403",
+                        "os": null,
+                        "country_code": "VN",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "pqc",
+                            "proxy"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.4p1 Debian 5+deb11u7"
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Đăng nhập — bestphone-pppoe"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 30123,
+                                "transport": "tcp",
+                                "tags": [
+                                    "proxy"
+                                ]
+                            },
+                            {
+                                "port": 31337,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "pqc"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "d34285a8460b2829345f1c6022e9c7d6b1d5d4a342f49a1845b617970e9c65b0",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-29T22:37:45Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-29T22:37:38Z",
+            "observations": [
+                {
+                    "key": "2130324",
+                    "first_observed": "2026-12-29T22:37:38Z",
+                    "last_observed": "2026-12-29T22:37:38Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "118.69.98.22:31337",
+                        "port": 31337,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 100,
+                        "first_seen": "2026-12-29T17:16:30Z",
+                        "reference": null,
+                        "tags": [
+                            "c2",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-29T22:39:51Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-29T22:47:56Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T22:47:56Z",
+                    "last_observed": "2026-12-29T22:47:56Z",
+                    "data": {
+                        "as_owner": "FPT Telecom Company",
+                        "asn": 18403,
+                        "network": "118.68.0.0/14",
+                        "country": "VN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 5,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 49,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
