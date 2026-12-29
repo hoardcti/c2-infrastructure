@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "8.222.238.217",
     "first_seen": "2026-12-14T22:07:10Z",
-    "last_seen": "2026-12-29T00:34:28Z",
+    "last_seen": "2026-12-29T07:57:59Z",
     "flags": [
         "cobalt strike"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-22T03:12:19Z",
+            "last_checked": "2026-12-29T08:01:03Z",
             "observations": [
                 {
                     "first_observed": "2026-12-14T22:10:23Z",
@@ -27,15 +27,33 @@
                         "country_code": "SG",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-29T08:01:03Z",
+                    "last_observed": "2026-12-29T08:01:03Z",
+                    "data": {
+                        "abuse_confidence_score": 2,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-12-26T12:03:05Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Alibaba Cloud (Singapore) Private Limited",
+                        "domain": "alibabacloud.com",
+                        "country_code": "SG",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-22T03:09:31Z",
+            "last_checked": "2026-12-29T07:58:07Z",
             "observations": [
                 {
                     "first_observed": "2026-12-22T03:09:31Z",
-                    "last_observed": "2026-12-22T03:09:31Z",
+                    "last_observed": "2026-12-29T07:58:07Z",
                     "data": {
                         "ports": [
                             80,
@@ -74,7 +92,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-22T03:13:37Z",
+            "last_checked": "2026-12-29T08:02:21Z",
             "observations": [
                 {
                     "first_observed": "2026-12-14T22:11:44Z",
@@ -86,15 +104,34 @@
                         "pulse_count": 0,
                         "pulses": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-29T08:02:21Z",
+                    "last_observed": "2026-12-29T08:02:21Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "SG",
+                        "pulse_count": 1,
+                        "pulses": [
+                            {
+                                "id": "6b323d8c95a1fb7e143851c2",
+                                "name": "ThreatFix",
+                                "created": "2026-12-28T10:44:26.072Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "feed",
+                                    "window"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-14T22:15:02Z",
-            "last_error": {
-                "occurred_at": "2026-12-22T03:17:13Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-29T08:05:39Z",
             "observations": [
                 {
                     "first_observed": "2026-12-14T22:15:02Z",
@@ -132,6 +169,66 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-29T08:05:39Z",
+                    "last_observed": "2026-12-29T08:05:39Z",
+                    "data": {
+                        "org": "Alibaba Cloud (Singapore) Private Limited",
+                        "isp": "Alibaba (US) Technology Co., Ltd.",
+                        "asn": "AS45102",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud",
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.2p1 Debian 2+deb12u5",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "Loading"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "cloud",
+                                    "mptcp",
+                                    "pqc"
+                                ],
+                                "http_title": "404 Not Found",
+                                "jarm": "29d29d00000000021c43d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "167d97dec5e8deec51cb47522e4f44355982f0d0bcb36057fdfc3b8cae571cb0"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -140,12 +237,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-29T00:34:28Z",
+            "last_checked": "2026-12-29T07:57:59Z",
             "observations": [
                 {
                     "key": "2095245",
                     "first_observed": "2026-12-14T22:07:10Z",
-                    "last_observed": "2026-12-29T00:34:28Z",
+                    "last_observed": "2026-12-29T07:57:59Z",
                     "flags": [
                         "cobalt strike"
                     ],
@@ -169,8 +266,74 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-22T03:11:31Z",
-            "observations": []
+            "last_checked": "2026-12-29T08:00:14Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-29T08:00:14Z",
+                    "last_observed": "2026-12-29T08:00:14Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/8.222.238.217/",
+                        "first_seen": "2026-12-26T08:28:10Z",
+                        "url_count": 6,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "4340728",
+                                "url": "http://8.222.238.217:18081/cc443.bin",
+                                "status": "online",
+                                "date_added": "2026-12-26T08:28:25Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4340782",
+                                "url": "http://8.222.238.217:18081/cc2-45",
+                                "status": "online",
+                                "date_added": "2026-12-26T08:28:41Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4342431",
+                                "url": "http://8.222.238.217:18081/cc2-def",
+                                "status": "online",
+                                "date_added": "2026-12-26T08:36:09Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4343234",
+                                "url": "http://8.222.238.217:18081/win-agent.exe",
+                                "status": "online",
+                                "date_added": "2026-12-26T08:39:38Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4344617",
+                                "url": "http://8.222.238.217:18081/cc2-beacon",
+                                "status": "online",
+                                "date_added": "2026-12-26T08:45:30Z",
+                                "threat": "malware_download",
+                                "tags": []
+                            },
+                            {
+                                "id": "4345242",
+                                "url": "http://8.222.238.217:18081/linux-agent",
+                                "status": "online",
+                                "date_added": "2026-12-26T08:48:32Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "AdaptixC2"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
         },
         "virustotal": {
             "last_checked": "2026-12-14T22:17:01Z",

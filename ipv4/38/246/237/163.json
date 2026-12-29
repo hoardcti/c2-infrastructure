@@ -2,17 +2,17 @@
     "schema_version": 2,
     "ip": "38.246.237.163",
     "first_seen": "2026-12-07T14:53:51Z",
-    "last_seen": "2026-12-29T00:34:28Z",
+    "last_seen": "2026-12-29T07:57:59Z",
     "flags": [
         "unknown malware"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-22T03:12:51Z",
+            "last_checked": "2026-12-29T08:01:35Z",
             "observations": [
                 {
                     "first_observed": "2026-12-07T14:56:48Z",
-                    "last_observed": "2026-12-22T03:12:51Z",
+                    "last_observed": "2026-12-29T08:01:35Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -31,7 +31,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-22T03:09:47Z",
+            "last_checked": "2026-12-29T07:58:23Z",
             "observations": [
                 {
                     "first_observed": "2026-12-07T14:54:00Z",
@@ -179,6 +179,36 @@
                             "CVE-2025-23419"
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-29T07:58:23Z",
+                    "last_observed": "2026-12-29T07:58:23Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            2000,
+                            8443,
+                            8883,
+                            18081
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
                 }
             ]
         },
@@ -201,11 +231,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-22T03:14:09Z",
+            "last_checked": "2026-12-29T08:02:53Z",
             "observations": [
                 {
                     "first_observed": "2026-12-07T14:58:06Z",
-                    "last_observed": "2026-12-22T03:14:09Z",
+                    "last_observed": "2026-12-29T08:02:53Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS174 cogent communications",
@@ -217,11 +247,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-14T22:15:34Z",
-            "last_error": {
-                "occurred_at": "2026-12-22T03:17:45Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-29T08:06:11Z",
             "observations": [
                 {
                     "first_observed": "2026-12-07T15:01:24Z",
@@ -482,6 +508,96 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-29T08:06:11Z",
+                    "last_observed": "2026-12-29T08:06:11Z",
+                    "data": {
+                        "org": "Cogent Communications, LLC",
+                        "isp": "Cogent Communications, LLC",
+                        "asn": "AS174",
+                        "os": "Ubuntu",
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "6b917c0979c4bfbeca97256ed7b3d4d708ca1c12dc3645a601286ba0333b7249",
+                                "certificate_issuer": "YE2"
+                            },
+                            {
+                                "port": 2000,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ]
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "DarkSword Admin",
+                                "jarm": "28d28d28d00028d00042d42d000000831b6af40378e2dd35eeac4e9311926e",
+                                "certificate_sha256": "97411553949c9263c1d559493f9c2185441152295f13fc7eb6cbdc30dfbbe395",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 8883,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 18081,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "wxa-runner"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -490,12 +606,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-29T00:34:28Z",
+            "last_checked": "2026-12-29T07:57:59Z",
             "observations": [
                 {
                     "key": "2079489",
                     "first_observed": "2026-12-07T14:53:51Z",
-                    "last_observed": "2026-12-29T00:34:28Z",
+                    "last_observed": "2026-12-29T07:57:59Z",
                     "flags": [
                         "unknown malware"
                     ],
@@ -519,7 +635,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-22T03:12:03Z",
+            "last_checked": "2026-12-29T08:00:47Z",
             "observations": []
         },
         "virustotal": {

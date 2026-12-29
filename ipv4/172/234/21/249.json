@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "172.234.21.249",
     "first_seen": "2026-12-14T22:07:10Z",
-    "last_seen": "2026-12-29T00:34:28Z",
+    "last_seen": "2026-12-29T07:57:59Z",
     "flags": [
         "loki (mythic)"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-22T03:12:39Z",
+            "last_checked": "2026-12-29T08:01:23Z",
             "observations": [
                 {
                     "first_observed": "2026-12-14T22:10:43Z",
@@ -47,11 +47,31 @@
                         "country_code": "US",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2026-12-29T08:01:23Z",
+                    "last_observed": "2026-12-29T08:01:23Z",
+                    "data": {
+                        "abuse_confidence_score": 2,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-12-24T22:14:36Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Linode",
+                        "domain": "linode.com",
+                        "country_code": "US",
+                        "hostnames": [
+                            "172-234-21-249.ip.linodeusercontent.com"
+                        ]
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-22T03:09:41Z",
+            "last_checked": "2026-12-29T07:58:17Z",
             "observations": [
                 {
                     "first_observed": "2026-12-14T22:07:46Z",
@@ -75,7 +95,7 @@
                 },
                 {
                     "first_observed": "2026-12-22T03:09:41Z",
-                    "last_observed": "2026-12-22T03:09:41Z",
+                    "last_observed": "2026-12-29T07:58:17Z",
                     "data": {
                         "ports": [
                             25,
@@ -126,11 +146,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-22T03:13:57Z",
+            "last_checked": "2026-12-29T08:02:41Z",
             "observations": [
                 {
                     "first_observed": "2026-12-14T22:12:04Z",
-                    "last_observed": "2026-12-22T03:13:57Z",
+                    "last_observed": "2026-12-29T08:02:41Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS20940 akamai international b.v.",
@@ -142,7 +162,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-22T03:17:33Z",
+            "last_checked": "2026-12-29T08:05:59Z",
             "observations": [
                 {
                     "first_observed": "2026-12-14T22:15:22Z",
@@ -370,6 +390,118 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2026-12-29T08:05:59Z",
+                    "last_observed": "2026-12-29T08:05:59Z",
+                    "data": {
+                        "org": "Linode",
+                        "isp": "Akamai Connected Cloud",
+                        "asn": "AS63949",
+                        "os": "Windows Server 2022 (build 10.0.20348)",
+                        "country_code": "US",
+                        "hostnames": [
+                            "172-234-21-249.ip.linodeusercontent.com",
+                            "box.hellshell.xyz",
+                            "c2.hellshell.xyz"
+                        ],
+                        "domains": [
+                            "hellshell.xyz",
+                            "linodeusercontent.com"
+                        ],
+                        "tags": [
+                            "c2",
+                            "cdn",
+                            "cloud",
+                            "pqc",
+                            "self-signed",
+                            "starttls"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 25,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cdn",
+                                    "cloud",
+                                    "pqc",
+                                    "self-signed",
+                                    "starttls"
+                                ],
+                                "certificate_sha256": "d8173a5dc74ac3fc7625bdce62281a875a088fc003989035264770d87e709bd9",
+                                "certificate_subject": "kali",
+                                "certificate_issuer": "kali"
+                            },
+                            {
+                                "port": 465,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cdn",
+                                    "cloud",
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "jarm": "07d19d1ad21d21d07c42d43d000000f50d155305214cf247147c43c0f1a823",
+                                "certificate_sha256": "d8173a5dc74ac3fc7625bdce62281a875a088fc003989035264770d87e709bd9",
+                                "certificate_subject": "kali",
+                                "certificate_issuer": "kali"
+                            },
+                            {
+                                "port": 993,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cdn",
+                                    "cloud",
+                                    "self-signed"
+                                ],
+                                "jarm": "00000000000000000000000000000000000000000000000000000000000000",
+                                "certificate_sha256": "d8173a5dc74ac3fc7625bdce62281a875a088fc003989035264770d87e709bd9",
+                                "certificate_subject": "kali",
+                                "certificate_issuer": "kali"
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.20348",
+                                "tags": [
+                                    "cdn",
+                                    "cloud",
+                                    "self-signed"
+                                ],
+                                "jarm": "14d14d16d14d14d08c14d14d14d14dfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "85001e013af95d4a66ca54fb95292562133ab89fd66c1978b71567f6ad44ad13",
+                                "certificate_subject": "ADMINAD-37BLM3S",
+                                "certificate_issuer": "ADMINAD-37BLM3S"
+                            },
+                            {
+                                "port": 7443,
+                                "transport": "tcp",
+                                "product": "Mythic",
+                                "tags": [
+                                    "c2",
+                                    "cdn",
+                                    "cloud",
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "http_title": "Mythic",
+                                "jarm": "21d19d00021d21d00042d43d0000005ad20eceaf7f71ae0887d2ff117bf97f",
+                                "certificate_sha256": "89f33323c649bb7e97534aac6ad8b1a0262006188a8075b0684a25cea9a3dfe1",
+                                "certificate_subject": "c2.hellshell.xyz",
+                                "certificate_issuer": "c2.hellshell.xyz"
+                            },
+                            {
+                                "port": 10256,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cdn",
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -378,12 +510,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-29T00:34:28Z",
+            "last_checked": "2026-12-29T07:57:59Z",
             "observations": [
                 {
                     "key": "2095040",
                     "first_observed": "2026-12-14T22:07:10Z",
-                    "last_observed": "2026-12-29T00:34:28Z",
+                    "last_observed": "2026-12-29T07:57:59Z",
                     "flags": [
                         "loki (mythic)"
                     ],
@@ -405,7 +537,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-22T03:11:51Z",
+            "last_checked": "2026-12-29T08:00:35Z",
             "observations": []
         },
         "virustotal": {
