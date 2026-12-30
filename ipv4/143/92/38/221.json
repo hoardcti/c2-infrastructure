@@ -302,11 +302,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-31T02:16:26Z",
-            "last_error": {
-                "occurred_at": "2026-12-20T20:05:35Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-30T03:28:59Z",
             "observations": [
                 {
                     "first_observed": "2026-10-14T21:35:29Z",
@@ -429,6 +425,72 @@
                                 "certificate_subject": "ManageEngine",
                                 "certificate_organisation": "Zoho Corporation",
                                 "certificate_issuer": "ManageEngineCA"
+                            },
+                            {
+                                "port": 18443,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-30T03:28:59Z",
+                    "last_observed": "2026-12-30T03:28:59Z",
+                    "data": {
+                        "org": "CTG Server Ltd.",
+                        "isp": "CTG Server Limited",
+                        "asn": "AS152194",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "eol-os",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 139,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 5357,
+                                "transport": "tcp",
+                                "http_title": "Service Unavailable"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "tags": [
+                                    "eol-os"
+                                ],
+                                "http_title": "Not Found"
+                            },
+                            {
+                                "port": 8383,
+                                "transport": "tcp",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad0002ad2ad0002ad2ad2ad2ada5fc7ec76b7ed0b839211317d3844486",
+                                "certificate_sha256": "226f3770ac56b1a84028c7f61e2478b87f3ac9ec16e4ef61ac88a19cacb300e2",
+                                "certificate_subject": "143.92.38.221",
+                                "certificate_organisation": "ManageEngine Endpoint Central",
+                                "certificate_issuer": "143.92.38.221"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "29d14d00029d29d00029d14d29d29de3c2cfe2a2540825b7b6488da7e43aca",
+                                "certificate_sha256": "226f3770ac56b1a84028c7f61e2478b87f3ac9ec16e4ef61ac88a19cacb300e2",
+                                "certificate_subject": "143.92.38.221",
+                                "certificate_organisation": "ManageEngine Endpoint Central",
+                                "certificate_issuer": "143.92.38.221"
                             },
                             {
                                 "port": 18443,

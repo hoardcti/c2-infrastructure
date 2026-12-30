@@ -1,0 +1,183 @@
+{
+    "schema_version": 2,
+    "ip": "39.100.92.17",
+    "first_seen": "2026-12-30T03:20:10Z",
+    "last_seen": "2026-12-30T03:20:10Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-30T03:23:15Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:23:15Z",
+                    "last_observed": "2026-12-30T03:23:15Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Aliyun Computing Co., LTD",
+                        "domain": "alibabacloud.com",
+                        "country_code": "CN",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-30T03:20:26Z",
+            "observations": []
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-30T03:20:17Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:20:17Z",
+                    "last_observed": "2026-12-30T03:20:17Z",
+                    "data": {
+                        "asn": "AS37963",
+                        "as_name": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "as_domain": "alibabagroup.com",
+                        "country_code": "CN",
+                        "country": "China",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-30T03:24:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:24:33Z",
+                    "last_observed": "2026-12-30T03:24:33Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS37963 hangzhou alibaba advertising co. ltd.",
+                        "country_code": "CN",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-30T03:27:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:27:51Z",
+                    "last_observed": "2026-12-30T03:27:51Z",
+                    "data": {
+                        "org": "Aliyun Computing Co., LTD",
+                        "isp": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "asn": "AS37963",
+                        "os": null,
+                        "country_code": "CN",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 7000,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-30T03:20:17Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-30T03:20:10Z",
+            "observations": [
+                {
+                    "key": "2131664",
+                    "first_observed": "2026-12-30T03:20:10Z",
+                    "last_observed": "2026-12-30T03:20:10Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "39.100.92.17:8080",
+                        "port": 8080,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-29T23:34:10Z",
+                        "reference": null,
+                        "tags": [
+                            "37963",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-30T03:22:27Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-30T03:30:16Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:30:16Z",
+                    "last_observed": "2026-12-30T03:30:16Z",
+                    "data": {
+                        "as_owner": "Hangzhou Alibaba Advertising Co.,Ltd.",
+                        "asn": 37963,
+                        "network": "39.100.0.0/14",
+                        "country": "CN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 1,
+                            "undetected": 38,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

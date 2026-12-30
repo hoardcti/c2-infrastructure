@@ -1,0 +1,221 @@
+{
+    "schema_version": 2,
+    "ip": "117.72.194.121",
+    "first_seen": "2026-12-30T03:20:10Z",
+    "last_seen": "2026-12-30T03:20:10Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-30T03:23:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:23:33Z",
+                    "last_observed": "2026-12-30T03:23:33Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Beijing Jingdong 360 Degree E-commerce Co., Ltd.",
+                        "domain": "jd.com",
+                        "country_code": "CN",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-30T03:20:34Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:20:34Z",
+                    "last_observed": "2026-12-30T03:20:34Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            18081
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-30T03:20:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:20:19Z",
+                    "last_observed": "2026-12-30T03:20:19Z",
+                    "data": {
+                        "asn": "AS141679",
+                        "as_name": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+                        "as_domain": "chinatelecom.cn",
+                        "country_code": "CN",
+                        "country": "China",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-30T03:24:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:24:51Z",
+                    "last_observed": "2026-12-30T03:24:51Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "CN",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-30T03:28:09Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:28:09Z",
+                    "last_observed": "2026-12-30T03:28:09Z",
+                    "data": {
+                        "org": "Beijing Jingdong 360 Degree E-commerce Co., Ltd.",
+                        "isp": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+                        "asn": "AS141679",
+                        "os": null,
+                        "country_code": "CN",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.5",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 18081,
+                                "transport": "tcp",
+                                "http_title": "ToShell C2"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-30T03:20:17Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-30T03:20:10Z",
+            "observations": [
+                {
+                    "key": "2131647",
+                    "first_observed": "2026-12-30T03:20:10Z",
+                    "last_observed": "2026-12-30T03:20:10Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "117.72.194.121:18081",
+                        "port": 18081,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-29T23:33:41Z",
+                        "reference": null,
+                        "tags": [
+                            "141679",
+                            "ToShell",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-30T03:22:45Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-30T03:32:31Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:32:31Z",
+                    "last_observed": "2026-12-30T03:32:31Z",
+                    "data": {
+                        "as_owner": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+                        "asn": 141679,
+                        "network": "117.72.192.0/19",
+                        "country": "CN",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

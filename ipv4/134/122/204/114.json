@@ -226,11 +226,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-10-31T02:16:24Z",
-            "last_error": {
-                "occurred_at": "2026-12-20T20:05:33Z",
-                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
-            },
+            "last_checked": "2026-12-30T03:28:57Z",
             "observations": [
                 {
                     "first_observed": "2026-10-31T02:16:24Z",
@@ -249,6 +245,48 @@
                             {
                                 "port": 8020,
                                 "transport": "tcp"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "jarm": "25d14d00025d25d00025d14d25d25de3c2cfe2a2540825b7b6488da7e43aca",
+                                "certificate_sha256": "2dc8f7277f4682cc8ba7d84b996199eae1c2550405f117eabe3254bfc934f8cd",
+                                "certificate_subject": "ManageEngine",
+                                "certificate_organisation": "Zoho Corporation",
+                                "certificate_issuer": "ManageEngineCA"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-30T03:28:57Z",
+                    "last_observed": "2026-12-30T03:28:57Z",
+                    "data": {
+                        "org": "CTG Server Ltd.",
+                        "isp": "CTG Server Limited",
+                        "asn": "AS152194",
+                        "os": "Windows Server (version 2004) (build 10.0.19041)",
+                        "country_code": "HK",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "eol-os"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "tags": [
+                                    "eol-os"
+                                ],
+                                "http_title": "Not Found"
+                            },
+                            {
+                                "port": 8020,
+                                "transport": "tcp",
+                                "http_title": "Central server - Insecure Access"
                             },
                             {
                                 "port": 8443,

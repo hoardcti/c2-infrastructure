@@ -1,0 +1,232 @@
+{
+    "schema_version": 2,
+    "ip": "210.16.67.178",
+    "first_seen": "2026-12-30T03:20:10Z",
+    "last_seen": "2026-12-30T03:20:10Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-30T03:23:57Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:23:57Z",
+                    "last_observed": "2026-12-30T03:23:57Z",
+                    "data": {
+                        "abuse_confidence_score": 1,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-12-10T22:28:58Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "SHOCK-SG",
+                        "domain": "shockhosting.com",
+                        "country_code": "SG",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-30T03:20:46Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:20:46Z",
+                    "last_observed": "2026-12-30T03:20:46Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            135,
+                            137,
+                            139,
+                            443,
+                            445,
+                            3130,
+                            3131,
+                            3306,
+                            3389,
+                            5985,
+                            8080
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:microsoft:asp.net",
+                            "cpe:/a:microsoft:internet_information_services",
+                            "cpe:/a:microsoft:internet_information_services:10.0",
+                            "cpe:/a:oracle:mysql",
+                            "cpe:/o:microsoft:windows"
+                        ],
+                        "tags": [
+                            "database",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-30T03:20:21Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:20:21Z",
+                    "last_observed": "2026-12-30T03:20:21Z",
+                    "data": {
+                        "asn": "AS395092",
+                        "as_name": "Shock Hosting LLC",
+                        "as_domain": "shockhosting.com",
+                        "country_code": "SG",
+                        "country": "Singapore",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-30T03:25:15Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:25:15Z",
+                    "last_observed": "2026-12-30T03:25:15Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "JP",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-30T03:28:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-30T03:28:33Z",
+                    "last_observed": "2026-12-30T03:28:33Z",
+                    "data": {
+                        "org": "SHOCK-SG",
+                        "isp": "Shock Hosting LLC",
+                        "asn": "AS395092",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "database",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "Microsoft IIS httpd",
+                                "version": "10.0",
+                                "http_title": "IIS Windows Server"
+                            },
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 137,
+                                "transport": "udp"
+                            },
+                            {
+                                "port": 139,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3130,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3131,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 3306,
+                                "transport": "tcp",
+                                "product": "MySQL",
+                                "tags": [
+                                    "database"
+                                ]
+                            },
+                            {
+                                "port": 3389,
+                                "transport": "tcp",
+                                "product": "Remote Desktop Protocol",
+                                "version": "10.0.17763",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "2ad2ad16d2ad2ad22c2ad2ad2ad2adfd9c9d14e4f4f67f94f0359f8b28f532",
+                                "certificate_sha256": "4af87c9aef5d566004f27eb7bde3d3aaf5f95a2f1f8bd9f8b6d5916604b5d2b2",
+                                "certificate_subject": "SYNERGY-4B6LDOA.synergy",
+                                "certificate_issuer": "SYNERGY-4B6LDOA.synergy"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "http_title": "Welcome to nginx!"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-30T03:20:17Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-30T03:20:10Z",
+            "observations": [
+                {
+                    "key": "2131662",
+                    "first_observed": "2026-12-30T03:20:10Z",
+                    "last_observed": "2026-12-30T03:20:10Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "210.16.67.178:8080",
+                        "port": 8080,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-29T23:34:07Z",
+                        "reference": null,
+                        "tags": [
+                            "395092",
+                            "Vshell",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-30T03:23:09Z",
+            "observations": []
+        }
+    }
+}
