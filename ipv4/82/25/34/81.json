@@ -1,0 +1,222 @@
+{
+    "schema_version": 2,
+    "ip": "82.25.34.81",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "havoc"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:33Z",
+                    "last_observed": "2026-12-31T01:01:33Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Internet Utilities Europe and Asia Limited",
+                        "domain": "netutils.io",
+                        "country_code": "NO",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:34Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:34Z",
+                    "last_observed": "2026-12-31T00:58:34Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            8443
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:27Z",
+                    "last_observed": "2026-12-31T00:56:27Z",
+                    "data": {
+                        "asn": "AS212238",
+                        "as_name": "Datacamp Limited",
+                        "as_domain": "datacamp.co.uk",
+                        "country_code": "NO",
+                        "country": "Norway",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:02:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:02:51Z",
+                    "last_observed": "2026-12-31T01:02:51Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS5089 virgin media limited",
+                        "country_code": "GB",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:06:09Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:06:09Z",
+                    "last_observed": "2026-12-31T01:06:09Z",
+                    "data": {
+                        "org": "Company 655e5fc8eNNWHV3A",
+                        "isp": "Datacamp Limited",
+                        "asn": "AS212238",
+                        "os": null,
+                        "country_code": "JP",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "http_title": "404 Not Found",
+                                "jarm": "3fd3fd00000000000043d3fd3fd43d79451d8c63b099acafdbabb24551d0e6",
+                                "certificate_sha256": "f2a76c6f1bb6592035c79e64fa314e6d6dc56487d4ef1c3717f44f9b4aa7b3a2",
+                                "certificate_subject": "0.0.0.0",
+                                "certificate_issuer": "0.0.0.0"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134303",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "havoc"
+                    ],
+                    "data": {
+                        "ioc": "82.25.34.81:8443",
+                        "port": 8443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Havoc",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.havoc",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:36Z",
+                        "reference": null,
+                        "tags": [
+                            "212238",
+                            "Havoc",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:00:45Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T01:09:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:09:51Z",
+                    "last_observed": "2026-12-31T01:09:51Z",
+                    "data": {
+                        "as_owner": "Datacamp Limited",
+                        "asn": 212238,
+                        "network": "82.25.34.0/24",
+                        "country": "NO",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 38,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "29d29d00029d29d00042d42d0000002059a3b916699461c5923779b77cf06b",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

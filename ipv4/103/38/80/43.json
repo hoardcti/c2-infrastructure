@@ -1,0 +1,287 @@
+{
+    "schema_version": 2,
+    "ip": "103.38.80.43",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:41Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:41Z",
+                    "last_observed": "2026-12-31T01:01:41Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "VAPELINE TECHNOLOGY(HK).,LIMITED",
+                        "domain": "vapeline-idc.com",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:38Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:38Z",
+                    "last_observed": "2026-12-31T00:58:38Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            3000,
+                            4433,
+                            8443
+                        ],
+                        "hostnames": [
+                            "shadowcloudtool.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:expressjs:express",
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:f5:nginx:1.18.0",
+                            "cpe:/a:nodejs:node.js",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:28Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:28Z",
+                    "last_observed": "2026-12-31T00:56:28Z",
+                    "data": {
+                        "asn": "AS401696",
+                        "as_name": "cognetcloud INC",
+                        "as_domain": "mytgts.com",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:02:59Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:02:59Z",
+                    "last_observed": "2026-12-31T01:02:59Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS399955 clouddata networks inc.",
+                        "country_code": "HK",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:06:17Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:06:17Z",
+                    "last_observed": "2026-12-31T01:06:17Z",
+                    "data": {
+                        "org": "VapeLine Technology (HK) Co., Limited",
+                        "isp": "cognetcloud INC",
+                        "asn": "AS401696",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [
+                            "shadowcloudtool.com"
+                        ],
+                        "domains": [
+                            "shadowcloudtool.com"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "ShadowCloud · The Lightest File Transfer Drive",
+                                "jarm": "15d3fd16d29d29d00042d43d000000fe02290512647416dcf0a400ccbc0b6b",
+                                "certificate_sha256": "f645c87b90c80833880e3a1e84509dc5b036f214f1dc8990c7581c77a710c875",
+                                "certificate_subject": "shadowcloudtool.com",
+                                "certificate_issuer": "YR1"
+                            },
+                            {
+                                "port": 3000,
+                                "transport": "tcp",
+                                "http_title": "ShadowCloud · The Lightest File Transfer Drive"
+                            },
+                            {
+                                "port": 4433,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "http_title": "ERROR 404 - Nothing Found",
+                                "jarm": "29d29d00000000021c43d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "ace66600c6fe39153b9f5e87a3c40cafe22b8490f6efe8316a742c8857726bb4",
+                                "certificate_subject": "localhost",
+                                "certificate_organisation": "Internet Widgits Pty Ltd",
+                                "certificate_issuer": "localhost"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "http_title": "Welcome",
+                                "jarm": "29d29d00000000000043d43d00043dc3b2afa8a5ec09b510a8559aff7899fb",
+                                "certificate_sha256": "4dd5789a8b2d2baef26b25ef96003d5439e021c42d5edf7214206d0b0955d395",
+                                "certificate_subject": "localhost",
+                                "certificate_issuer": "localhost"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134286",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "103.38.80.43:4433",
+                        "port": 4433,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:06Z",
+                        "reference": null,
+                        "tags": [
+                            "401696",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:00:53Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T01:10:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:10:51Z",
+                    "last_observed": "2026-12-31T01:10:51Z",
+                    "data": {
+                        "as_owner": "cognetcloud INC",
+                        "asn": 401696,
+                        "network": "103.38.80.0/22",
+                        "country": "HK",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "15d3fd16d29d29d00042d43d000000fe02290512647416dcf0a400ccbc0b6b",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

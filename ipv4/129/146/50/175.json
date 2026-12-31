@@ -1,0 +1,209 @@
+{
+    "schema_version": 2,
+    "ip": "129.146.50.175",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:43Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:43Z",
+                    "last_observed": "2026-12-31T01:01:43Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Oracle Corporation",
+                        "domain": "oracle.com",
+                        "country_code": "US",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:39Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:39Z",
+                    "last_observed": "2026-12-31T00:58:39Z",
+                    "data": {
+                        "ports": [
+                            22
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:28Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:28Z",
+                    "last_observed": "2026-12-31T00:56:28Z",
+                    "data": {
+                        "asn": "AS31898",
+                        "as_name": "Oracle Corporation",
+                        "as_domain": "oracle.com",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:03:01Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:03:01Z",
+                    "last_observed": "2026-12-31T01:03:01Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS31898 oracle corporation",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:06:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:06:19Z",
+                    "last_observed": "2026-12-31T01:06:19Z",
+                    "data": {
+                        "org": "Oracle Corporation",
+                        "isp": "Oracle Corporation",
+                        "asn": "AS31898",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 2061,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134287",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "129.146.50.175:31337",
+                        "port": 31337,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:09Z",
+                        "reference": null,
+                        "tags": [
+                            "31898",
+                            "c2",
+                            "fofa",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:00:54Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T01:11:06Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:11:06Z",
+                    "last_observed": "2026-12-31T01:11:06Z",
+                    "data": {
+                        "as_owner": "Oracle Corporation",
+                        "asn": 31898,
+                        "network": "129.146.0.0/16",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 0,
+                            "suspicious": 1,
+                            "undetected": 38,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

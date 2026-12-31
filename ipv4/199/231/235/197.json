@@ -1,0 +1,206 @@
+{
+    "schema_version": 2,
+    "ip": "199.231.235.197",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:57Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:57Z",
+                    "last_observed": "2026-12-31T01:01:57Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Privex Inc.",
+                        "domain": "privex.io",
+                        "country_code": "NL",
+                        "hostnames": [
+                            "199.231.235.197.static.privex.cc"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:46Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:46Z",
+                    "last_observed": "2026-12-31T00:58:46Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            8443,
+                            8888
+                        ],
+                        "hostnames": [
+                            "199.231.235.197.static.privex.cc",
+                            "tgei.st",
+                            "zei.tgei.st"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:30Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:30Z",
+                    "last_observed": "2026-12-31T00:56:30Z",
+                    "data": {
+                        "asn": "AS210083",
+                        "as_name": "Privex Inc.",
+                        "as_domain": "privex.io",
+                        "country_code": "NL",
+                        "country": "The Netherlands",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:03:15Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:03:15Z",
+                    "last_observed": "2026-12-31T01:03:15Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "ASNone ",
+                        "country_code": "NZ",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:06:33Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:06:33Z",
+                    "last_observed": "2026-12-31T01:06:33Z",
+                    "data": {
+                        "org": "Privex Inc.",
+                        "isp": "Privex Inc.",
+                        "asn": "AS210083",
+                        "os": null,
+                        "country_code": "NL",
+                        "hostnames": [
+                            "199.231.235.197.static.privex.cc",
+                            "tgei.st",
+                            "zei.tgei.st"
+                        ],
+                        "domains": [
+                            "privex.cc",
+                            "tgei.st"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.0p2 Debian 7+deb13u4",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "http_title": "Welcome to nginx!"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                                "certificate_sha256": "fb0a47af8918ceb15c254110f12f75a312925d6b96a82ed119d53f18015c70ba",
+                                "certificate_subject": "tgei.st",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134294",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "199.231.235.197:8888",
+                        "port": 8888,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:22Z",
+                        "reference": null,
+                        "tags": [
+                            "210083",
+                            "c2",
+                            "fofa",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:01:08Z",
+            "observations": []
+        }
+    }
+}

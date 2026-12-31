@@ -1,0 +1,256 @@
+{
+    "schema_version": 2,
+    "ip": "67.219.108.237",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:29Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:29Z",
+                    "last_observed": "2026-12-31T01:01:29Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "The Constant Company, LLC",
+                        "domain": "constant.com",
+                        "country_code": "AU",
+                        "hostnames": [
+                            "67.219.108.237.vultrusercontent.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:32Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:32Z",
+                    "last_observed": "2026-12-31T00:58:32Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            443,
+                            4444,
+                            8443
+                        ],
+                        "hostnames": [
+                            "67.219.108.237.vultrusercontent.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:10.5p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:27Z",
+                    "last_observed": "2026-12-31T00:56:27Z",
+                    "data": {
+                        "asn": "AS20473",
+                        "as_name": "The Constant Company, LLC",
+                        "as_domain": "vultr.com",
+                        "country_code": "AU",
+                        "country": "Australia",
+                        "continent_code": "OC",
+                        "continent": "Oceania"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:02:47Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:02:47Z",
+                    "last_observed": "2026-12-31T01:02:47Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS20473 the constant company  llc",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:06:05Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:06:05Z",
+                    "last_observed": "2026-12-31T01:06:05Z",
+                    "data": {
+                        "org": "The Constant Company, LLC",
+                        "isp": "The Constant Company, LLC",
+                        "asn": "AS20473",
+                        "os": "Linux",
+                        "country_code": "AU",
+                        "hostnames": [
+                            "67.219.108.237.vultrusercontent.com"
+                        ],
+                        "domains": [
+                            "vultrusercontent.com"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.5p1 Ubuntu 1ubuntu3.1",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud",
+                                    "mptcp",
+                                    "pqc"
+                                ],
+                                "jarm": "40d40d40d00040d00043d43d00043d3bef2bf79cd6719851e8198c1e8f9a14",
+                                "certificate_sha256": "e5af59275ad5e0489ccb530fa12c56b4c905910fb4d1644c38eb5e3491fca4fe",
+                                "certificate_subject": "67.219.108.237",
+                                "certificate_organisation": "Edge Network Services",
+                                "certificate_issuer": "Edge Root CA R3"
+                            },
+                            {
+                                "port": 4444,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "ERROR 404 - Nothing Found"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134300",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "67.219.108.237:8443",
+                        "port": 8443,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:31Z",
+                        "reference": null,
+                        "tags": [
+                            "20473",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:00:40Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T01:09:21Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:09:21Z",
+                    "last_observed": "2026-12-31T01:09:21Z",
+                    "data": {
+                        "as_owner": "The Constant Company, LLC",
+                        "asn": 20473,
+                        "network": "67.219.96.0/20",
+                        "country": "AU",
+                        "continent": "OC",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "40d40d40d00040d00043d43d00043d3bef2bf79cd6719851e8198c1e8f9a14",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

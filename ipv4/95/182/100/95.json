@@ -1,0 +1,229 @@
+{
+    "schema_version": 2,
+    "ip": "95.182.100.95",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:35Z",
+                    "last_observed": "2026-12-31T01:01:35Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "CGI GLOBAL LIMITED",
+                        "domain": "cloudbackbone.net",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:35Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:35Z",
+                    "last_observed": "2026-12-31T00:58:35Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            1443,
+                            8888
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:28Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:28Z",
+                    "last_observed": "2026-12-31T00:56:28Z",
+                    "data": {
+                        "asn": "AS56971",
+                        "as_name": "AS56971 Cloud",
+                        "as_domain": "hostvds.com",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:02:53Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:02:53Z",
+                    "last_observed": "2026-12-31T01:02:53Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS200509 solucions valencianes i noves tecnologies sl",
+                        "country_code": "ES",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:06:11Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:06:11Z",
+                    "last_observed": "2026-12-31T01:06:11Z",
+                    "data": {
+                        "org": "CGI GLOBAL LIMITED",
+                        "isp": "AS56971 CGI GLOBAL LIMITED",
+                        "asn": "AS56971",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.7",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 1443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "3fd3fd00000000000043d43d00043dc3b2afa8a5ec09b510a8559aff7899fb",
+                                "certificate_sha256": "a46051acd3a13ba6794ec5e93e29c696c363bf0d5cd2cdbaba5e5d4673fc7eed"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "404 - Page Not Found",
+                                "jarm": "29d29d00000000000043d43d00043dc3b2afa8a5ec09b510a8559aff7899fb",
+                                "certificate_sha256": "2c92ce46a6fefcb5f96c46827280674d340ccdfecdf902eeda269de3c00d6460",
+                                "certificate_organisation": "Internet Widgits Pty Ltd"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134304",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "95.182.100.95:8888",
+                        "port": 8888,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:39Z",
+                        "reference": null,
+                        "tags": [
+                            "56971",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:00:47Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T01:10:06Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:10:06Z",
+                    "last_observed": "2026-12-31T01:10:06Z",
+                    "data": {
+                        "as_owner": "Cgi Global Limited",
+                        "asn": 56971,
+                        "network": "95.182.100.0/23",
+                        "country": "HK",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 0,
+                            "suspicious": 2,
+                            "undetected": 36,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "spam"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

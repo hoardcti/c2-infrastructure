@@ -1,0 +1,258 @@
+{
+    "schema_version": 2,
+    "ip": "144.172.68.97",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:49Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:49Z",
+                    "last_observed": "2026-12-31T01:01:49Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "RouterHosting LLC",
+                        "domain": "cloudzy.com",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "97.68.172.144.static.cloudzy.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:42Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:42Z",
+                    "last_observed": "2026-12-31T00:58:42Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443
+                        ],
+                        "hostnames": [
+                            "97.68.172.144.static.cloudzy.com",
+                            "betgemzz.com",
+                            "www.betgemzz.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:29Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:29Z",
+                    "last_observed": "2026-12-31T00:56:29Z",
+                    "data": {
+                        "asn": "AS30823",
+                        "as_name": "aurologic GmbH",
+                        "as_domain": "aurologic.com",
+                        "country_code": "DE",
+                        "country": "Germany",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:03:07Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:03:07Z",
+                    "last_observed": "2026-12-31T01:03:07Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS40676 psychz networks",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:06:25Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:06:25Z",
+                    "last_observed": "2026-12-31T01:06:25Z",
+                    "data": {
+                        "org": "RouterHosting LLC",
+                        "isp": "aurologic GmbH",
+                        "asn": "AS30823",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "97.68.172.144.static.cloudzy.com",
+                            "kashlan.duckdns.org"
+                        ],
+                        "domains": [
+                            "cloudzy.com",
+                            "duckdns.org"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.0p2 Debian 7+deb13u4",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "1dd40d40d00040d00042d43d000000e1ea2a807a629b496b664cf07ad7c08d",
+                                "certificate_sha256": "ca88c0a47aa3bb29b62e4cd73e023c4a61d927f334f44fa540d2b7f3e194222b",
+                                "certificate_subject": "kashlan.duckdns.org",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134290",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "144.172.68.97:8888",
+                        "port": 8888,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:14Z",
+                        "reference": null,
+                        "tags": [
+                            "30823",
+                            "c2",
+                            "fofa",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:01:01Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T01:11:51Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:11:51Z",
+                    "last_observed": "2026-12-31T01:11:51Z",
+                    "data": {
+                        "as_owner": "aurologic GmbH",
+                        "asn": 30823,
+                        "network": "144.172.68.0/23",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "1dd40d40d00040d00042d43d000000e1ea2a807a629b496b664cf07ad7c08d",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

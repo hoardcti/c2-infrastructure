@@ -1,0 +1,299 @@
+{
+    "schema_version": 2,
+    "ip": "38.87.116.94",
+    "first_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T00:56:19Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T01:01:19Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:01:19Z",
+                    "last_observed": "2026-12-31T01:01:19Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Cogent Communications, LLC",
+                        "domain": "cogentco.com",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "94.116.87.38.in-addr.arpa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T00:58:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:58:27Z",
+                    "last_observed": "2026-12-31T00:58:27Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            111,
+                            443,
+                            4443,
+                            8443
+                        ],
+                        "hostnames": [
+                            "94.116.87.38.in-addr.arpa"
+                        ],
+                        "cpes": [
+                            "cpe:/a:apache:http_server",
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T00:56:26Z",
+                    "last_observed": "2026-12-31T00:56:26Z",
+                    "data": {
+                        "asn": "AS58087",
+                        "as_name": "Florian Kolb",
+                        "as_domain": "datalix.de",
+                        "country_code": "DE",
+                        "country": "Germany",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T01:02:37Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:02:37Z",
+                    "last_observed": "2026-12-31T01:02:37Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS174 cogent communications",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2026-12-31T01:05:55Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:05:55Z",
+                    "last_observed": "2026-12-31T01:05:55Z",
+                    "data": {
+                        "org": "Florian Kolb Einzelunternehmen",
+                        "isp": "FlorianKolb Florian Kolb",
+                        "asn": "AS58087",
+                        "os": null,
+                        "country_code": "US",
+                        "hostnames": [
+                            "94.116.87.38.in-addr.arpa"
+                        ],
+                        "domains": [
+                            "38.in-addr.arpa"
+                        ],
+                        "tags": [
+                            "mptcp",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.2p1 Ubuntu 2ubuntu3.8",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 111,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 111,
+                                "transport": "udp"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "mptcp",
+                                    "pqc"
+                                ],
+                                "http_title": "ERROR 404 - Nothing Found",
+                                "jarm": "29d29d00000000021c43d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                                "certificate_sha256": "14adf2dcc6e5fc98a2a9282df56a53fad0f0b496780ae73c6e01df1cbc959b60"
+                            },
+                            {
+                                "port": 4443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "3fd3fd0003fd3fd00043d43d00043d3bef2bf79cd6719851e8198c1e8f9a14",
+                                "certificate_sha256": "6957959db96ce267239706e92639e6a325b451fc24b21e5a55244ea7f8d774fc",
+                                "certificate_subject": "localhost",
+                                "certificate_issuer": "Test CA"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "404 Not Found",
+                                "jarm": "29d29d00000000000043d43d00043dc3b2afa8a5ec09b510a8559aff7899fb",
+                                "certificate_sha256": "6d6afdff477e57afc90a935ead60ea2512c5bd7c2fcba81d0be47239e9a32b22",
+                                "certificate_organisation": "Internet Widgits Pty Ltd"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T00:56:26Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T00:56:19Z",
+            "observations": [
+                {
+                    "key": "2134295",
+                    "first_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T00:56:19Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "38.87.116.94:8443",
+                        "port": 8443,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-30T23:22:24Z",
+                        "reference": null,
+                        "tags": [
+                            "58087",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T01:00:27Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T01:08:06Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T01:08:06Z",
+                    "last_observed": "2026-12-31T01:08:06Z",
+                    "data": {
+                        "as_owner": "Florian Kolb",
+                        "asn": 58087,
+                        "network": "38.87.116.0/23",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 8,
+                            "suspicious": 0,
+                            "undetected": 35,
+                            "harmless": 49,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [
+                            "self-signed"
+                        ],
+                        "jarm": "29d29d00000000021c43d43d00043d6aff5ab0f4fc31897186312c9e639319",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
