@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "13.210.138.138",
     "first_seen": "2026-11-30T20:58:55Z",
-    "last_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T07:49:15Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-23T19:54:55Z",
+            "last_checked": "2026-12-31T07:52:54Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:03:50Z",
@@ -18,6 +18,26 @@
                         "total_reports": 0,
                         "distinct_reporters": 0,
                         "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Amazon Corporate Services Pty Ltd",
+                        "domain": "amazon.com.au",
+                        "country_code": "AU",
+                        "hostnames": [
+                            "ec2-13-210-138-138.ap-southeast-2.compute.amazonaws.com"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-31T07:52:54Z",
+                    "last_observed": "2026-12-31T07:52:54Z",
+                    "data": {
+                        "abuse_confidence_score": 2,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-12-25T16:05:17Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -137,12 +157,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-31T00:56:19Z",
+            "last_checked": "2026-12-31T07:49:15Z",
             "observations": [
                 {
                     "key": "2061319",
                     "first_observed": "2026-11-30T20:58:55Z",
-                    "last_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T07:49:15Z",
                     "flags": [
                         "sliver"
                     ],
@@ -168,7 +188,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-30T21:11:09Z",
+            "last_checked": "2026-12-31T07:59:19Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:11:09Z",
@@ -196,6 +216,51 @@
                         "tags": [],
                         "jarm": "29d29d00029d29d00029d29d29d29da8f16e8f0a21d89b06fef5080cbd1b2a",
                         "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-31T07:59:19Z",
+                    "last_observed": "2026-12-31T07:59:19Z",
+                    "data": {
+                        "as_owner": "Amazon.com, Inc.",
+                        "asn": 16509,
+                        "network": "13.208.0.0/13",
+                        "country": "AU",
+                        "continent": "OC",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": -12,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 0,
+                            "undetected": 36,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 2
+                        },
+                        "tags": [],
+                        "jarm": "29d29d00029d29d00029d29d29d29da8f16e8f0a21d89b06fef5080cbd1b2a",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
                     }
                 }
             ]

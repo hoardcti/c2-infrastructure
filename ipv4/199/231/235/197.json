@@ -2,7 +2,7 @@
     "schema_version": 2,
     "ip": "199.231.235.197",
     "first_seen": "2026-12-31T00:56:19Z",
-    "last_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T07:49:15Z",
     "flags": [
         "sliver"
     ],
@@ -170,12 +170,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-31T00:56:19Z",
+            "last_checked": "2026-12-31T07:49:15Z",
             "observations": [
                 {
                     "key": "2134294",
                     "first_observed": "2026-12-31T00:56:19Z",
-                    "last_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T07:49:15Z",
                     "flags": [
                         "sliver"
                     ],
@@ -201,6 +201,66 @@
         "urlhaus": {
             "last_checked": "2026-12-31T01:01:08Z",
             "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T07:59:05Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T07:59:05Z",
+                    "last_observed": "2026-12-31T07:59:05Z",
+                    "data": {
+                        "as_owner": "Privex Inc.",
+                        "asn": 210083,
+                        "network": "199.231.235.0/24",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 2,
+                            "undetected": 36,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "27d40d40d00040d00042d43d000000d2e61cae37a985f75ecafb81b33ca523",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
         }
     }
 }

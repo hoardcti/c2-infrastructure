@@ -1,0 +1,277 @@
+{
+    "schema_version": 2,
+    "ip": "62.113.115.53",
+    "first_seen": "2026-12-31T07:49:15Z",
+    "last_seen": "2026-12-31T07:49:15Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2026-12-31T07:52:14Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T07:52:14Z",
+                    "last_observed": "2026-12-31T07:52:14Z",
+                    "data": {
+                        "abuse_confidence_score": 100,
+                        "total_reports": 29,
+                        "distinct_reporters": 26,
+                        "last_reported_at": "2026-12-31T05:30:13Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "VDSINA VDS Hosting",
+                        "domain": "vdsina.ru",
+                        "country_code": "RU",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2026-12-31T07:49:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T07:49:27Z",
+                    "last_observed": "2026-12-31T07:49:27Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80
+                        ],
+                        "hostnames": [
+                            "v3338437.hosted-by-vdsina.ru"
+                        ],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:10.2p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2026-12-31T07:49:22Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T07:49:22Z",
+                    "last_observed": "2026-12-31T07:49:22Z",
+                    "data": {
+                        "asn": "AS48282",
+                        "as_name": "Hosting technology LTD",
+                        "as_domain": "vdsina.ru",
+                        "country_code": "RU",
+                        "country": "Russia",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2026-12-31T07:53:32Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T07:53:32Z",
+                    "last_observed": "2026-12-31T07:53:32Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS48282 hosting technology ltd",
+                        "country_code": "RU",
+                        "pulse_count": 3,
+                        "pulses": [
+                            {
+                                "id": "6b323d8c95a1fb7e143851c2",
+                                "name": "ThreatFix",
+                                "created": "2026-12-28T10:44:26.072Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "feed",
+                                    "window"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b346cc12e796b1c0292bef2",
+                                "name": "Honeypot Data – T-Pot - Sydney, Australia - December 2026 (Part 7)",
+                                "created": "2026-12-30T02:30:25.746Z",
+                                "tlp": "green",
+                                "tags": [
+                                    "cowrie",
+                                    "dionaea",
+                                    "fatt",
+                                    "honeypot",
+                                    "honeytrap",
+                                    "mailoney",
+                                    "p0f",
+                                    "sensor-tagged",
+                                    "sentrypeer",
+                                    "suricata",
+                                    "tanner",
+                                    "tpot"
+                                ],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b34946148f97ab3f1660ffd",
+                                "name": "Malware Filter - Botnet List - 29-12-2026 (Part 5)",
+                                "created": "2026-12-30T05:19:29.062Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_error": {
+                "occurred_at": "2026-12-31T07:56:51Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
+            "observations": []
+        },
+        "spamhaus": {
+            "last_checked": "2026-12-31T07:49:22Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2026-12-31T07:49:15Z",
+            "observations": [
+                {
+                    "key": "2134422",
+                    "first_observed": "2026-12-31T07:49:15Z",
+                    "last_observed": "2026-12-31T07:49:15Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "62.113.115.53:18090",
+                        "port": 18090,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 75,
+                        "first_seen": "2026-12-31T01:48:41Z",
+                        "reference": "https://www.virustotal.com/gui/file/ce581b78cb838c32a7309da98b7d15c4b14bba7a6476626f557ca930a8a91df8",
+                        "tags": [
+                            "c2"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2026-12-31T07:51:27Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T07:51:27Z",
+                    "last_observed": "2026-12-31T07:51:27Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/62.113.115.53/",
+                        "first_seen": "2026-12-25T00:25:24Z",
+                        "url_count": 2,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "4309603",
+                                "url": "http://62.113.115.53/install.sh",
+                                "status": "offline",
+                                "date_added": "2026-12-25T00:25:35Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "honeypot sh",
+                                    "sh"
+                                ]
+                            },
+                            {
+                                "id": "4310137",
+                                "url": "http://62.113.115.53/agent.py",
+                                "status": "offline",
+                                "date_added": "2026-12-25T00:56:14Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "py"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "virustotal": {
+            "last_checked": "2026-12-31T07:58:50Z",
+            "observations": [
+                {
+                    "first_observed": "2026-12-31T07:58:50Z",
+                    "last_observed": "2026-12-31T07:58:50Z",
+                    "data": {
+                        "as_owner": "Hosting technology LTD",
+                        "asn": 48282,
+                        "network": "62.113.112.0/21",
+                        "country": "RU",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 5,
+                            "suspicious": 1,
+                            "undetected": 36,
+                            "harmless": 50,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "GreyNoise",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "2ad2ad20d2ad2ad22c2ad2ad2ad2ad8e917db1de9d33002d70770504a55ef7",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

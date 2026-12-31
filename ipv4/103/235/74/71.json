@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "103.235.74.71",
     "first_seen": "2026-11-17T12:54:58Z",
-    "last_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T07:49:15Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-24T07:14:17Z",
+            "last_checked": "2026-12-31T07:53:16Z",
             "observations": [
                 {
                     "first_observed": "2026-11-17T12:57:58Z",
@@ -110,6 +110,24 @@
                         "total_reports": 42,
                         "distinct_reporters": 29,
                         "last_reported_at": "2026-12-19T19:55:02Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "PT Ikubaru Indonesia",
+                        "domain": "ikubaru.co.id",
+                        "country_code": "ID",
+                        "hostnames": []
+                    }
+                },
+                {
+                    "first_observed": "2026-12-31T07:53:16Z",
+                    "last_observed": "2026-12-31T07:53:16Z",
+                    "data": {
+                        "abuse_confidence_score": 41,
+                        "total_reports": 27,
+                        "distinct_reporters": 24,
+                        "last_reported_at": "2026-12-27T02:01:29Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -955,6 +973,10 @@
         },
         "shodan": {
             "last_checked": "2026-12-23T19:59:42Z",
+            "last_error": {
+                "occurred_at": "2026-12-31T07:57:01Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": [
                 {
                     "first_observed": "2026-11-24T17:24:45Z",
@@ -1537,12 +1559,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-31T00:56:19Z",
+            "last_checked": "2026-12-31T07:49:15Z",
             "observations": [
                 {
                     "key": "2031878",
                     "first_observed": "2026-11-17T12:54:58Z",
-                    "last_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T07:49:15Z",
                     "flags": [
                         "sliver"
                     ],

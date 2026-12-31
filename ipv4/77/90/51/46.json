@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "77.90.51.46",
     "first_seen": "2026-11-30T20:58:55Z",
-    "last_seen": "2026-12-31T00:56:19Z",
+    "last_seen": "2026-12-31T07:49:15Z",
     "flags": [
         "sliver"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-23T19:54:57Z",
+            "last_checked": "2026-12-31T07:52:56Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:03:52Z",
@@ -18,6 +18,26 @@
                         "total_reports": 0,
                         "distinct_reporters": 0,
                         "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "GHOSTnet GmbH",
+                        "domain": "ghostnet.de",
+                        "country_code": "DE",
+                        "hostnames": [
+                            "46.51.90.77.hostbrr.com"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-31T07:52:56Z",
+                    "last_observed": "2026-12-31T07:52:56Z",
+                    "data": {
+                        "abuse_confidence_score": 2,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-12-25T16:17:23Z",
                         "max_age_in_days": 90,
                         "is_whitelisted": false,
                         "is_tor": false,
@@ -716,12 +736,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2026-12-31T00:56:19Z",
+            "last_checked": "2026-12-31T07:49:15Z",
             "observations": [
                 {
                     "key": "2061320",
                     "first_observed": "2026-11-30T20:58:55Z",
-                    "last_observed": "2026-12-31T00:56:19Z",
+                    "last_observed": "2026-12-31T07:49:15Z",
                     "flags": [
                         "sliver"
                     ],
@@ -747,7 +767,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-11-30T21:11:24Z",
+            "last_checked": "2026-12-31T07:59:34Z",
             "observations": [
                 {
                     "first_observed": "2026-11-30T21:11:24Z",
@@ -782,6 +802,101 @@
                                 "vendor": "SOCRadar",
                                 "category": "suspicious",
                                 "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 1
+                        },
+                        "tags": [],
+                        "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2026-12-31T07:59:34Z",
+                    "last_observed": "2026-12-31T07:59:34Z",
+                    "data": {
+                        "as_owner": "IP-Projects GmbH & Co. KG",
+                        "asn": 48314,
+                        "network": "77.90.51.0/24",
+                        "country": "DE",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": -11,
+                        "analysis_stats": {
+                            "malicious": 12,
+                            "suspicious": 0,
+                            "undetected": 34,
+                            "harmless": 46,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Chong Lua Dao",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "CyRadar",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
                             }
                         ],
                         "total_votes": {
