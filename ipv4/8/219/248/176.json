@@ -1,0 +1,239 @@
+{
+    "schema_version": 2,
+    "ip": "8.219.248.176",
+    "first_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T03:37:35Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-01T03:40:33Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:40:33Z",
+                    "last_observed": "2027-01-01T03:40:33Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Alibaba Cloud (Singapore) Private Limited",
+                        "domain": "alibabacloud.com",
+                        "country_code": "SG",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-01T03:37:45Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:45Z",
+                    "last_observed": "2027-01-01T03:37:45Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:9.6p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-01T03:37:42Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:42Z",
+                    "last_observed": "2027-01-01T03:37:42Z",
+                    "data": {
+                        "asn": "AS45102",
+                        "as_name": "Alibaba (US) Technology Co., Ltd.",
+                        "as_domain": "alibabagroup.com",
+                        "country_code": "SG",
+                        "country": "Singapore",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-01T03:41:51Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:41:51Z",
+                    "last_observed": "2027-01-01T03:41:51Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS45102 alibaba (us) technology co.  ltd.",
+                        "country_code": "SG",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-01T03:45:17Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:45:17Z",
+                    "last_observed": "2027-01-01T03:45:17Z",
+                    "data": {
+                        "org": "Alibaba Cloud (Singapore) Private Limited",
+                        "isp": "Alibaba (US) Technology Co., Ltd.",
+                        "asn": "AS45102",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "cloud",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "9.6p1 Ubuntu 3ubuntu13.20",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud",
+                                    "self-signed"
+                                ],
+                                "jarm": "3fd3fd20d3fd3fd21c43d43d00043d8ca0ed80110695458d8382a2423776bd",
+                                "certificate_sha256": "4ad6bbd65cd63eda24152d841baca31d4f241a52cca7e7449e55f1486e6bbb53",
+                                "certificate_subject": "njlFIcPT",
+                                "certificate_issuer": "njlFIcPT"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-01T03:37:42Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2027-01-01T03:37:35Z",
+            "observations": [
+                {
+                    "key": "2136410",
+                    "first_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T03:37:35Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "8.219.248.176:80",
+                        "port": 80,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-31T23:23:34Z",
+                        "reference": null,
+                        "tags": [
+                            "45102",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-01T03:39:45Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-01T03:47:16Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:47:16Z",
+                    "last_observed": "2027-01-01T03:47:16Z",
+                    "data": {
+                        "as_owner": "Alibaba (US) Technology Co., Ltd.",
+                        "asn": 45102,
+                        "network": "8.218.0.0/15",
+                        "country": "SG",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 1,
+                            "undetected": 36,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

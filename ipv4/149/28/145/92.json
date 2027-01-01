@@ -1,0 +1,322 @@
+{
+    "schema_version": 2,
+    "ip": "149.28.145.92",
+    "first_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T03:37:35Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-01T03:40:55Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:40:55Z",
+                    "last_observed": "2027-01-01T03:40:55Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Vultr Holdings, LLC",
+                        "domain": "vultr.com",
+                        "country_code": "SG",
+                        "hostnames": [
+                            "149.28.145.92.vultrusercontent.com"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-01T03:37:56Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:56Z",
+                    "last_observed": "2027-01-01T03:37:56Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            53,
+                            80,
+                            443,
+                            1080,
+                            8080,
+                            8443,
+                            8899,
+                            9001,
+                            9002
+                        ],
+                        "hostnames": [
+                            "149.28.145.92.vultrusercontent.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.30.4",
+                            "cpe:/a:openbsd:openssh:10.5p1",
+                            "cpe:/a:python:python:3.14.8",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "open-dir",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-01T03:37:44Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:44Z",
+                    "last_observed": "2027-01-01T03:37:44Z",
+                    "data": {
+                        "asn": "AS20473",
+                        "as_name": "The Constant Company, LLC",
+                        "as_domain": "vultr.com",
+                        "country_code": "SG",
+                        "country": "Singapore",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-01T03:42:13Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:42:13Z",
+                    "last_observed": "2027-01-01T03:42:13Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS20473 the constant company  llc",
+                        "country_code": "SG",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-01T03:45:39Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:45:39Z",
+                    "last_observed": "2027-01-01T03:45:39Z",
+                    "data": {
+                        "org": "Vultr Holdings, LLC",
+                        "isp": "The Constant Company, LLC",
+                        "asn": "AS20473",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [
+                            "149.28.145.92.vultrusercontent.com"
+                        ],
+                        "domains": [
+                            "vultrusercontent.com"
+                        ],
+                        "tags": [
+                            "cloud",
+                            "open-dir",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2009-2940",
+                            "CVE-2009-3720",
+                            "CVE-2020-29396",
+                            "CVE-2021-32052"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.5p1 Ubuntu 1ubuntu3.1",
+                                "tags": [
+                                    "cloud",
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 53,
+                                "transport": "udp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "SimpleHTTPServer",
+                                "version": "0.6",
+                                "tags": [
+                                    "cloud",
+                                    "open-dir"
+                                ],
+                                "http_title": "Directory listing for /"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.4",
+                                "tags": [
+                                    "cloud",
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "http_title": "Adobe Flash Player",
+                                "jarm": "21d19d00021d21d00042d43d000000ac10a3ae08ba15eb7f5f9d688617da42",
+                                "certificate_sha256": "025106bb3a1d2aeb2ed7e09418405f1ef0dbcbf7095b8bc88eab3c87ac726399",
+                                "certificate_subject": "Windows Network Diagnostics",
+                                "certificate_organisation": "Microsoft Corporation",
+                                "certificate_issuer": "Windows Network Diagnostics"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.30.4",
+                                "tags": [
+                                    "cloud"
+                                ],
+                                "http_title": "Adobe Flash Player"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 8899,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 9001,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud"
+                                ]
+                            },
+                            {
+                                "port": 9002,
+                                "transport": "tcp",
+                                "tags": [
+                                    "cloud",
+                                    "open-dir"
+                                ],
+                                "http_title": "Directory listing for /"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-01T03:37:42Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2027-01-01T03:37:35Z",
+            "observations": [
+                {
+                    "key": "2136397",
+                    "first_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T03:37:35Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "149.28.145.92:9001",
+                        "port": 9001,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-31T23:23:07Z",
+                        "reference": null,
+                        "tags": [
+                            "20473",
+                            "Vshell",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-01T03:40:07Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-01T03:50:01Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:50:01Z",
+                    "last_observed": "2027-01-01T03:50:01Z",
+                    "data": {
+                        "as_owner": "The Constant Company, LLC",
+                        "asn": 20473,
+                        "network": "149.28.128.0/17",
+                        "country": "SG",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 2,
+                            "suspicious": 1,
+                            "undetected": 37,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "21d19d00021d21d00042d43d000000ac10a3ae08ba15eb7f5f9d688617da42",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

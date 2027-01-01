@@ -1,0 +1,223 @@
+{
+    "schema_version": 2,
+    "ip": "111.91.22.160",
+    "first_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T03:37:35Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-01T03:40:51Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:40:51Z",
+                    "last_observed": "2027-01-01T03:40:51Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Huawei-Cloud-SG",
+                        "domain": "huawei.com",
+                        "country_code": "SG",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-01T03:37:54Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:54Z",
+                    "last_observed": "2027-01-01T03:37:54Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:10.0p2",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-01T03:37:44Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:44Z",
+                    "last_observed": "2027-01-01T03:37:44Z",
+                    "data": {
+                        "asn": "AS136907",
+                        "as_name": "HUAWEI CLOUDS",
+                        "as_domain": "huaweicloud.com",
+                        "country_code": "SG",
+                        "country": "Singapore",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-01T03:42:09Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:42:09Z",
+                    "last_observed": "2027-01-01T03:42:09Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS38457 honesty net solution",
+                        "country_code": "IN",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-01T03:45:35Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:45:35Z",
+                    "last_observed": "2027-01-01T03:45:35Z",
+                    "data": {
+                        "org": "Huawei-Cloud-SG",
+                        "isp": "HUAWEI CLOUDS",
+                        "asn": "AS136907",
+                        "os": null,
+                        "country_code": "SG",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "10.0p2 Ubuntu 5ubuntu5",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "http_title": "Welcome to nginx!"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-01T03:37:42Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2027-01-01T03:37:35Z",
+            "observations": [
+                {
+                    "key": "2136395",
+                    "first_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T03:37:35Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "111.91.22.160:80",
+                        "port": 80,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-31T23:22:51Z",
+                        "reference": null,
+                        "tags": [
+                            "136907",
+                            "Vshell",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-01T03:40:03Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-01T03:49:31Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:49:31Z",
+                    "last_observed": "2027-01-01T03:49:31Z",
+                    "data": {
+                        "as_owner": "HUAWEI CLOUDS",
+                        "asn": 136907,
+                        "network": "111.91.0.0/17",
+                        "country": "SG",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 2,
+                            "undetected": 36,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Criminal IP",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Fortinet",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

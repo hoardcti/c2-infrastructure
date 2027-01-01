@@ -1,0 +1,253 @@
+{
+    "schema_version": 2,
+    "ip": "45.9.148.239",
+    "first_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T03:37:35Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-01T03:40:41Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:40:41Z",
+                    "last_observed": "2027-01-01T03:40:41Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": "2025-04-27T00:44:47Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Nice IT Customers Network",
+                        "domain": "as49447.net",
+                        "country_code": "NL",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-01T03:37:49Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:49Z",
+                    "last_observed": "2027-01-01T03:37:49Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            80,
+                            443,
+                            8080
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:expressjs:express",
+                            "cpe:/a:f5:nginx:1.18.0",
+                            "cpe:/a:nodejs:node.js",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-01T03:37:43Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:43Z",
+                    "last_observed": "2027-01-01T03:37:43Z",
+                    "data": {
+                        "asn": "AS49447",
+                        "as_name": "Nice IT Services Group Inc.",
+                        "as_domain": "as49447.net",
+                        "country_code": "NL",
+                        "country": "The Netherlands",
+                        "continent_code": "EU",
+                        "continent": "Europe"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-01T03:41:59Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:41:59Z",
+                    "last_observed": "2027-01-01T03:41:59Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS49447 nice it services group inc.",
+                        "country_code": "NL",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-01T03:45:25Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:45:25Z",
+                    "last_observed": "2027-01-01T03:45:25Z",
+                    "data": {
+                        "org": "Nice IT Customers Network",
+                        "isp": "Nice IT Services Group Inc.",
+                        "asn": "AS49447",
+                        "os": null,
+                        "country_code": "NL",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "eol-product",
+                            "pqc"
+                        ],
+                        "vulns": [
+                            "CVE-2021-23017",
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 80,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.18.0",
+                                "tags": [
+                                    "eol-product"
+                                ],
+                                "http_title": "301 Moved Permanently"
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "http_title": "ERROR 404 - Nothing Found"
+                            },
+                            {
+                                "port": 8080,
+                                "transport": "tcp",
+                                "http_title": "Hub"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-01T03:37:42Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2027-01-01T03:37:35Z",
+            "observations": [
+                {
+                    "key": "2136407",
+                    "first_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T03:37:35Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "45.9.148.239:443",
+                        "port": 443,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-31T23:23:28Z",
+                        "reference": null,
+                        "tags": [
+                            "49447",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-01T03:39:53Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-01T03:48:16Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:48:16Z",
+                    "last_observed": "2027-01-01T03:48:16Z",
+                    "data": {
+                        "as_owner": "Nice IT Services Group Inc.",
+                        "asn": 49447,
+                        "network": "45.9.148.0/22",
+                        "country": "NL",
+                        "continent": "EU",
+                        "regional_internet_registry": "RIPE NCC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 1,
+                            "undetected": 33,
+                            "harmless": 55,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "ESET",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

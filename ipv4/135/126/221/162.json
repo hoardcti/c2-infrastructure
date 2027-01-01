@@ -1,0 +1,230 @@
+{
+    "schema_version": 2,
+    "ip": "135.126.221.162",
+    "first_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T03:37:35Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-01T03:40:53Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:40:53Z",
+                    "last_observed": "2027-01-01T03:40:53Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Interserver, Inc",
+                        "domain": "interserver.net",
+                        "country_code": "US",
+                        "hostnames": [
+                            "vps3978930.trouble-free.net"
+                        ]
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-01T03:37:55Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:55Z",
+                    "last_observed": "2027-01-01T03:37:55Z",
+                    "data": {
+                        "ports": [
+                            8443
+                        ],
+                        "hostnames": [
+                            "vps3978930.trouble-free.net"
+                        ],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.24.0",
+                            "cpe:/o:canonical:ubuntu_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-01T03:37:44Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:44Z",
+                    "last_observed": "2027-01-01T03:37:44Z",
+                    "data": {
+                        "asn": "AS19318",
+                        "as_name": "Interserver, Inc",
+                        "as_domain": "interserver.net",
+                        "country_code": "US",
+                        "country": "United States",
+                        "continent_code": "NA",
+                        "continent": "North America"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-01T03:42:11Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:42:11Z",
+                    "last_observed": "2027-01-01T03:42:11Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS14962 ncr corporation",
+                        "country_code": "US",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-01T03:45:37Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:45:37Z",
+                    "last_observed": "2027-01-01T03:45:37Z",
+                    "data": {
+                        "org": "Interserver, Inc",
+                        "isp": "Interserver, Inc",
+                        "asn": "AS19318",
+                        "os": "Ubuntu",
+                        "country_code": "US",
+                        "hostnames": [
+                            "vps3978930.trouble-free.net"
+                        ],
+                        "domains": [
+                            "trouble-free.net"
+                        ],
+                        "tags": [
+                            "eol-product",
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ],
+                        "services": [
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "version": "1.24.0",
+                                "tags": [
+                                    "eol-product",
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "http_title": "404 Not Found",
+                                "jarm": "29d29d00000000000043d43d00043dc3b2afa8a5ec09b510a8559aff7899fb",
+                                "certificate_sha256": "14fb78c868305eb60a436749ed4575094e9100ce20f420bd8ae7b8bb53dfe092",
+                                "certificate_subject": "135.126.221.162",
+                                "certificate_issuer": "135.126.221.162"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-01T03:37:42Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2027-01-01T03:37:35Z",
+            "observations": [
+                {
+                    "key": "2136396",
+                    "first_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T03:37:35Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "135.126.221.162:5002",
+                        "port": 5002,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-31T23:22:59Z",
+                        "reference": null,
+                        "tags": [
+                            "19318",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-01T03:40:05Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-01T03:49:46Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:49:46Z",
+                    "last_observed": "2027-01-01T03:49:46Z",
+                    "data": {
+                        "as_owner": "NCR Voyix Corporation",
+                        "asn": 14962,
+                        "network": "135.126.128.0/17",
+                        "country": "US",
+                        "continent": "NA",
+                        "regional_internet_registry": "ARIN",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 1,
+                            "suspicious": 1,
+                            "undetected": 38,
+                            "harmless": 52,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

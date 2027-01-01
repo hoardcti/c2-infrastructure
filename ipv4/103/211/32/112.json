@@ -1,0 +1,266 @@
+{
+    "schema_version": 2,
+    "ip": "103.211.32.112",
+    "first_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T03:37:35Z",
+    "flags": [
+        "unknown malware"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-01T03:40:49Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:40:49Z",
+                    "last_observed": "2027-01-01T03:40:49Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Global Network Transit Limited",
+                        "domain": "globalnetworkhk.com",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-01T03:37:53Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:53Z",
+                    "last_observed": "2027-01-01T03:37:53Z",
+                    "data": {
+                        "ports": [
+                            22,
+                            443,
+                            1443,
+                            2082
+                        ],
+                        "hostnames": [
+                            "103.211.32.112.layerdns.com",
+                            "shoplline.com",
+                            "www.cloudflare.com"
+                        ],
+                        "cpes": [
+                            "cpe:/a:cloudflare:cloudflare",
+                            "cpe:/a:openbsd:openssh:8.9p1",
+                            "cpe:/o:canonical:ubuntu_linux"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-01T03:37:44Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:37:44Z",
+                    "last_observed": "2027-01-01T03:37:44Z",
+                    "data": {
+                        "asn": "AS133380",
+                        "as_name": "Layerstack Limited",
+                        "as_domain": "layerstack.com",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-01T03:42:07Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:42:07Z",
+                    "last_observed": "2027-01-01T03:42:07Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS133380 layerstack limited",
+                        "country_code": "HK",
+                        "pulse_count": 1,
+                        "pulses": [
+                            {
+                                "id": "69fc6ce01c4e399cc77f826c",
+                                "name": "Malware Filter - Botnet List - 06-05-2026 (Part 1)",
+                                "created": "2026-05-07T10:43:44.494Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-01T03:45:33Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:45:33Z",
+                    "last_observed": "2027-01-01T03:45:33Z",
+                    "data": {
+                        "org": "Global Network Transit Limited",
+                        "isp": "Layerstack Limited",
+                        "asn": "AS133380",
+                        "os": null,
+                        "country_code": "HK",
+                        "hostnames": [
+                            "103.211.32.112.layerdns.com",
+                            "blog.api.www.cloudflare.com",
+                            "shoplline.com",
+                            "www.cloudflare.com"
+                        ],
+                        "domains": [
+                            "cloudflare.com",
+                            "layerdns.com",
+                            "shoplline.com"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 22,
+                                "transport": "tcp",
+                                "product": "OpenSSH",
+                                "version": "8.9p1 Ubuntu 3ubuntu0.18",
+                                "tags": [
+                                    "pqc"
+                                ]
+                            },
+                            {
+                                "port": 443,
+                                "transport": "tcp",
+                                "jarm": "3fd21b20d00000021c43d21b21b43de0a012c76cf078b8d06f4620c2286f5e",
+                                "certificate_sha256": "3af7135f353fd3eb447f85f37a8b5de3b8143d0ac077b4e829d5efd43551aeac",
+                                "certificate_subject": "CloudFlare Origin Certificate",
+                                "certificate_organisation": "CloudFlare, Inc."
+                            },
+                            {
+                                "port": 1443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "http_title": "403 Forbidden",
+                                "jarm": "27d40d40d00040d00042d43d00041df04c41293ba84f6efe3a613b22f983e6",
+                                "certificate_sha256": "a6a7fdc3c225122e4070f33d22b9a7687415fd90736a5da66ba3fc6d99902f3c",
+                                "certificate_subject": "www.cloudflare.com",
+                                "certificate_issuer": "YE1"
+                            },
+                            {
+                                "port": 2082,
+                                "transport": "tcp",
+                                "http_title": "Welcome to nginx!"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-01T03:37:42Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2027-01-01T03:37:35Z",
+            "observations": [
+                {
+                    "key": "2136394",
+                    "first_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T03:37:35Z",
+                    "flags": [
+                        "unknown malware"
+                    ],
+                    "data": {
+                        "ioc": "103.211.32.112:2082",
+                        "port": 2082,
+                        "threat_type": "botnet_cc",
+                        "malware": "Unknown malware",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown",
+                        "confidence_level": 50,
+                        "first_seen": "2026-12-31T23:22:42Z",
+                        "reference": null,
+                        "tags": [
+                            "133380",
+                            "Vshell",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-01T03:40:01Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-01T03:49:16Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-01T03:49:16Z",
+                    "last_observed": "2027-01-01T03:49:16Z",
+                    "data": {
+                        "as_owner": "Layerstack Limited",
+                        "asn": 133380,
+                        "network": "103.211.32.0/24",
+                        "country": "HK",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 3,
+                            "suspicious": 1,
+                            "undetected": 35,
+                            "harmless": 53,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Gridinsoft",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "3fd21b20d00000021c43d21b21b43de0a012c76cf078b8d06f4620c2286f5e",
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}
