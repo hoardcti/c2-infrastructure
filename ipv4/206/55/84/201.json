@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "206.55.84.201",
     "first_seen": "2026-12-03T09:59:33Z",
-    "last_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T12:21:21Z",
     "flags": [
         "meterpreter"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-25T10:05:00Z",
+            "last_checked": "2027-01-01T12:26:46Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:04:30Z",
@@ -30,7 +30,7 @@
                 },
                 {
                     "first_observed": "2026-12-10T23:55:23Z",
-                    "last_observed": "2026-12-25T10:05:00Z",
+                    "last_observed": "2027-01-01T12:26:46Z",
                     "data": {
                         "abuse_confidence_score": 0,
                         "total_reports": 0,
@@ -51,7 +51,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-25T10:01:59Z",
+            "last_checked": "2027-01-01T12:23:44Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:01:42Z",
@@ -98,7 +98,7 @@
                 },
                 {
                     "first_observed": "2026-12-18T04:41:22Z",
-                    "last_observed": "2026-12-25T10:01:59Z",
+                    "last_observed": "2027-01-01T12:23:44Z",
                     "data": {
                         "ports": [
                             135,
@@ -145,11 +145,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-25T10:06:18Z",
+            "last_checked": "2027-01-01T12:28:04Z",
             "observations": [
                 {
                     "first_observed": "2026-12-03T10:05:48Z",
-                    "last_observed": "2026-12-25T10:06:18Z",
+                    "last_observed": "2027-01-01T12:28:04Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS21548 beanfield technologies inc.",
@@ -207,7 +207,7 @@
             ]
         },
         "shodan": {
-            "last_checked": "2026-12-25T10:10:18Z",
+            "last_checked": "2027-01-01T12:31:31Z",
             "observations": [
                 {
                     "first_observed": "2026-12-18T04:49:03Z",
@@ -336,6 +336,76 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2027-01-01T12:31:31Z",
+                    "last_observed": "2027-01-01T12:31:31Z",
+                    "data": {
+                        "org": "Beanfield Technologies Inc.",
+                        "isp": "Beanfield Technologies Inc.",
+                        "asn": "AS21548",
+                        "os": null,
+                        "country_code": "CA",
+                        "hostnames": [
+                            "206-55-84-201.beanfield.net"
+                        ],
+                        "domains": [
+                            "beanfield.net"
+                        ],
+                        "tags": [
+                            "c2",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2020-0796"
+                        ],
+                        "services": [
+                            {
+                                "port": 135,
+                                "transport": "tcp",
+                                "product": "Microsoft RPC Endpoint Mapper"
+                            },
+                            {
+                                "port": 137,
+                                "transport": "udp"
+                            },
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 902,
+                                "transport": "tcp",
+                                "product": "VMware Authentication Daemon",
+                                "version": "1.10",
+                                "tags": [
+                                    "self-signed"
+                                ],
+                                "jarm": "00000000000000000000000000000000000000000000000000000000000000",
+                                "certificate_sha256": "fbc73d48f288ef47a53f1d1fe055f6befa7f5ff841319ced07a23d2f35440b6a",
+                                "certificate_subject": "VMware",
+                                "certificate_issuer": "VMware"
+                            },
+                            {
+                                "port": 3001,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 9080,
+                                "transport": "tcp",
+                                "product": "Metasploit",
+                                "tags": [
+                                    "c2"
+                                ],
+                                "http_title": "Metasploit",
+                                "jarm": "29d29d00029d29d00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+                                "certificate_sha256": "a62cb4debc43636f93ea6047adb5740b1728344c104bf40a40c8f6d72b1c0736",
+                                "certificate_subject": "localhost",
+                                "certificate_organisation": "Rapid7",
+                                "certificate_issuer": "MetasploitSelfSignedCA"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -344,12 +414,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2027-01-01T03:37:35Z",
+            "last_checked": "2027-01-01T12:21:21Z",
             "observations": [
                 {
                     "key": "2065646",
                     "first_observed": "2026-12-03T09:59:33Z",
-                    "last_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T12:21:21Z",
                     "flags": [
                         "meterpreter"
                     ],
@@ -371,7 +441,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-25T10:04:12Z",
+            "last_checked": "2027-01-01T12:26:02Z",
             "observations": []
         },
         "virustotal": {

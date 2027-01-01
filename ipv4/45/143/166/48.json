@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "45.143.166.48",
     "first_seen": "2026-12-10T23:52:10Z",
-    "last_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T12:21:21Z",
     "flags": [
         "cobalt strike"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-25T10:04:46Z",
+            "last_checked": "2027-01-01T12:26:32Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:55:09Z",
@@ -30,7 +30,7 @@
                 },
                 {
                     "first_observed": "2026-12-25T10:04:46Z",
-                    "last_observed": "2026-12-25T10:04:46Z",
+                    "last_observed": "2027-01-01T12:26:32Z",
                     "data": {
                         "abuse_confidence_score": 2,
                         "total_reports": 1,
@@ -49,7 +49,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-25T10:01:52Z",
+            "last_checked": "2027-01-01T12:23:37Z",
             "observations": [
                 {
                     "first_observed": "2026-12-25T10:01:52Z",
@@ -58,6 +58,32 @@
                         "ports": [
                             80,
                             8080,
+                            50050
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:f5:nginx:1.20.1"
+                        ],
+                        "tags": [
+                            "c2",
+                            "eol-product",
+                            "self-signed"
+                        ],
+                        "vulns": [
+                            "CVE-2021-3618",
+                            "CVE-2023-44487",
+                            "CVE-2025-23419"
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2027-01-01T12:23:37Z",
+                    "last_observed": "2027-01-01T12:23:37Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            8080,
+                            8443,
                             50050
                         ],
                         "hostnames": [],
@@ -97,11 +123,11 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-25T10:06:04Z",
+            "last_checked": "2027-01-01T12:27:50Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:56:27Z",
-                    "last_observed": "2026-12-25T10:06:04Z",
+                    "last_observed": "2027-01-01T12:27:50Z",
                     "data": {
                         "reputation": 0,
                         "asn": "AS210512 internet technologies llc",
@@ -163,7 +189,7 @@
         },
         "shodan": {
             "last_error": {
-                "occurred_at": "2026-12-25T10:10:04Z",
+                "occurred_at": "2027-01-01T12:31:17Z",
                 "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
             },
             "observations": []
@@ -173,12 +199,12 @@
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2027-01-01T03:37:35Z",
+            "last_checked": "2027-01-01T12:21:21Z",
             "observations": [
                 {
                     "key": "2086831",
                     "first_observed": "2026-12-10T23:52:10Z",
-                    "last_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T12:21:21Z",
                     "flags": [
                         "cobalt strike"
                     ],
@@ -202,11 +228,11 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-25T10:03:58Z",
+            "last_checked": "2027-01-01T12:25:48Z",
             "observations": [
                 {
                     "first_observed": "2026-12-10T23:54:21Z",
-                    "last_observed": "2026-12-25T10:03:58Z",
+                    "last_observed": "2027-01-01T12:25:48Z",
                     "data": {
                         "urlhaus_reference": "https://urlhaus.abuse.ch/host/45.143.166.48/",
                         "first_seen": "2024-10-21T17:17:04Z",

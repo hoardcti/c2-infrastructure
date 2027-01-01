@@ -2,13 +2,13 @@
     "schema_version": 2,
     "ip": "68.164.182.108",
     "first_seen": "2026-12-25T10:01:37Z",
-    "last_seen": "2027-01-01T03:37:35Z",
+    "last_seen": "2027-01-01T12:21:21Z",
     "flags": [
         "unknown rat"
     ],
     "sources": {
         "abuseipdb": {
-            "last_checked": "2026-12-25T10:04:34Z",
+            "last_checked": "2027-01-01T12:26:20Z",
             "observations": [
                 {
                     "first_observed": "2026-12-25T10:04:34Z",
@@ -27,11 +27,29 @@
                         "country_code": "NL",
                         "hostnames": []
                     }
+                },
+                {
+                    "first_observed": "2027-01-01T12:26:20Z",
+                    "last_observed": "2027-01-01T12:26:20Z",
+                    "data": {
+                        "abuse_confidence_score": 3,
+                        "total_reports": 1,
+                        "distinct_reporters": 1,
+                        "last_reported_at": "2026-12-28T00:59:41Z",
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Internet Utilities NA LLC",
+                        "domain": "iana.org",
+                        "country_code": "NL",
+                        "hostnames": []
+                    }
                 }
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-25T10:01:46Z",
+            "last_checked": "2027-01-01T12:23:31Z",
             "observations": []
         },
         "ipinfo": {
@@ -53,7 +71,7 @@
             ]
         },
         "otx": {
-            "last_checked": "2026-12-25T10:05:53Z",
+            "last_checked": "2027-01-01T12:27:38Z",
             "observations": [
                 {
                     "first_observed": "2026-12-25T10:05:53Z",
@@ -82,24 +100,87 @@
                             }
                         ]
                     }
+                },
+                {
+                    "first_observed": "2027-01-01T12:27:38Z",
+                    "last_observed": "2027-01-01T12:27:38Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS18566 megapath corporation",
+                        "country_code": "US",
+                        "pulse_count": 4,
+                        "pulses": [
+                            {
+                                "id": "6b2cbca8fb2bf2491ec15fb9",
+                                "name": "Twitter Feed - SquiblydooBlog - 23-12-2026",
+                                "created": "2026-12-24T06:33:12.423Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b2cbcb6dd310bd072859ae0",
+                                "name": "Malware Filter - Botnet List - 23-12-2026 (Part 5)",
+                                "created": "2026-12-24T06:33:26.772Z",
+                                "tlp": "green",
+                                "tags": [],
+                                "malware_families": []
+                            },
+                            {
+                                "id": "6b2eeef05b26bce42d6a8026",
+                                "name": "Azalea remote access trojan sent to Ukrainian government offices, December 2026",
+                                "created": "2026-12-25T22:32:16.329Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "azalea",
+                                    "azalea-agent",
+                                    "government",
+                                    "macro",
+                                    "nativeloader",
+                                    "rat",
+                                    "spearphishing",
+                                    "ukraine"
+                                ],
+                                "malware_families": [
+                                    "Azalea Agent",
+                                    "NativeLoader"
+                                ]
+                            },
+                            {
+                                "id": "6b323d8c95a1fb7e143851c2",
+                                "name": "ThreatFix",
+                                "created": "2026-12-28T10:44:26.072Z",
+                                "tlp": "white",
+                                "tags": [
+                                    "feed",
+                                    "window"
+                                ],
+                                "malware_families": []
+                            }
+                        ]
+                    }
                 }
             ]
         },
         "shodan": {
             "last_checked": "2026-12-25T10:09:52Z",
+            "last_error": {
+                "occurred_at": "2027-01-01T12:31:05Z",
+                "message": "querying Shodan: the upstream rejected this request: the key's plan doesn't include this host: \"{\\\"error\\\": \\\"Requires membership or higher to access\\\"}\""
+            },
             "observations": []
         },
         "spamhaus": {
-            "last_checked": "2026-12-31T07:49:22Z",
+            "last_checked": "2027-01-01T12:21:29Z",
             "observations": []
         },
         "threatfox": {
-            "last_checked": "2027-01-01T03:37:35Z",
+            "last_checked": "2027-01-01T12:21:21Z",
             "observations": [
                 {
                     "key": "2120112",
                     "first_observed": "2026-12-25T10:01:37Z",
-                    "last_observed": "2027-01-01T03:37:35Z",
+                    "last_observed": "2027-01-01T12:21:21Z",
                     "flags": [
                         "unknown rat"
                     ],
@@ -124,7 +205,7 @@
             ]
         },
         "urlhaus": {
-            "last_checked": "2026-12-25T10:03:46Z",
+            "last_checked": "2027-01-01T12:25:32Z",
             "observations": [
                 {
                     "first_observed": "2026-12-25T10:03:46Z",
@@ -168,6 +249,60 @@
                                 "id": "4325229",
                                 "url": "https://68.164.182.108/e93ece55-936d-4d1d-8cf9-fae8766210c6",
                                 "status": "online",
+                                "date_added": "2026-12-25T09:54:48Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "Azalea",
+                                    "AzaleaControl",
+                                    "UAC-0268",
+                                    "ukraine"
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "first_observed": "2027-01-01T12:25:32Z",
+                    "last_observed": "2027-01-01T12:25:32Z",
+                    "data": {
+                        "urlhaus_reference": "https://urlhaus.abuse.ch/host/68.164.182.108/",
+                        "first_seen": "2026-12-25T09:54:04Z",
+                        "url_count": 3,
+                        "blacklists": {
+                            "spamhaus_dbl": "not listed",
+                            "surbl": "not listed"
+                        },
+                        "urls": [
+                            {
+                                "id": "4325049",
+                                "url": "http://68.164.182.108:22766/7ad7047ac81c718",
+                                "status": "offline",
+                                "date_added": "2026-12-25T09:54:05Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "Azalea",
+                                    "AzaleaControl",
+                                    "UAC-0268",
+                                    "ukraine"
+                                ]
+                            },
+                            {
+                                "id": "4325227",
+                                "url": "http://68.164.182.108:44553/xthv2jmp0bf.exe",
+                                "status": "offline",
+                                "date_added": "2026-12-25T09:54:48Z",
+                                "threat": "malware_download",
+                                "tags": [
+                                    "Azalea",
+                                    "AzaleaControl",
+                                    "UAC-0268",
+                                    "ukraine"
+                                ]
+                            },
+                            {
+                                "id": "4325229",
+                                "url": "https://68.164.182.108/e93ece55-936d-4d1d-8cf9-fae8766210c6",
+                                "status": "offline",
                                 "date_added": "2026-12-25T09:54:48Z",
                                 "threat": "malware_download",
                                 "tags": [
