@@ -50,7 +50,7 @@
             ]
         },
         "internetdb": {
-            "last_checked": "2026-12-25T02:18:27Z",
+            "last_checked": "2027-01-02T01:52:57Z",
             "observations": [
                 {
                     "first_observed": "2026-10-01T13:44:59Z",
@@ -211,6 +211,28 @@
                             "cpe:/a:f5:nginx",
                             "cpe:/a:openbsd:openssh:9.2p1",
                             "cpe:/a:openresty:openresty",
+                            "cpe:/o:debian:debian_linux",
+                            "cpe:/o:linux:linux_kernel"
+                        ],
+                        "tags": [
+                            "pqc"
+                        ],
+                        "vulns": []
+                    }
+                },
+                {
+                    "first_observed": "2027-01-02T01:52:57Z",
+                    "last_observed": "2027-01-02T01:52:57Z",
+                    "data": {
+                        "ports": [
+                            80,
+                            443,
+                            873,
+                            17771
+                        ],
+                        "hostnames": [],
+                        "cpes": [
+                            "cpe:/a:openbsd:openssh:9.2p1",
                             "cpe:/o:debian:debian_linux",
                             "cpe:/o:linux:linux_kernel"
                         ],
@@ -437,7 +459,7 @@
             ]
         },
         "spamhaus": {
-            "last_checked": "2026-12-31T22:31:49Z",
+            "last_checked": "2027-01-02T01:52:00Z",
             "observations": []
         },
         "threatfox": {
@@ -529,7 +551,7 @@
             "observations": []
         },
         "virustotal": {
-            "last_checked": "2026-10-04T21:16:21Z",
+            "last_checked": "2027-01-02T02:05:10Z",
             "observations": [
                 {
                     "first_observed": "2026-10-04T21:16:21Z",
@@ -587,6 +609,86 @@
                         },
                         "tags": [],
                         "crowdsourced_context": []
+                    }
+                },
+                {
+                    "first_observed": "2027-01-02T02:05:10Z",
+                    "last_observed": "2027-01-02T02:05:10Z",
+                    "data": {
+                        "as_owner": "AROSSCLOUD INC.",
+                        "asn": 400619,
+                        "network": "179.199.192.0/18",
+                        "country": "HK",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 9,
+                            "suspicious": 0,
+                            "undetected": 32,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "CRDF",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "Kaspersky",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Lionic",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "malicious",
+                                "result": "phishing"
+                            },
+                            {
+                                "vendor": "alphaMountain.ai",
+                                "category": "malicious",
+                                "result": "malicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "25d3fd00025d25d00042d43d0000002059a3b916699461c5923779b77cf06b",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
                     }
                 }
             ]

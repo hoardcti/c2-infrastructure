@@ -1,0 +1,251 @@
+{
+    "schema_version": 2,
+    "ip": "134.122.196.179",
+    "first_seen": "2027-01-02T01:51:52Z",
+    "last_seen": "2027-01-02T01:51:52Z",
+    "flags": [
+        "adaptixc2"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-02T01:55:03Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:55:03Z",
+                    "last_observed": "2027-01-02T01:55:03Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "CTG Server Ltd.",
+                        "domain": "ctgserver.com",
+                        "country_code": "HK",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-02T01:52:09Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:52:09Z",
+                    "last_observed": "2027-01-02T01:52:09Z",
+                    "data": {
+                        "ports": [
+                            5985,
+                            8443
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-02T01:52:03Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:52:03Z",
+                    "last_observed": "2027-01-02T01:52:03Z",
+                    "data": {
+                        "asn": "AS152194",
+                        "as_name": "CTG Server Limited",
+                        "as_domain": "ctgserver.net",
+                        "country_code": "HK",
+                        "country": "Hong Kong",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-02T01:56:21Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:56:21Z",
+                    "last_observed": "2027-01-02T01:56:21Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS64050 bgpnet global asn",
+                        "country_code": "SG",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-02T01:59:39Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:59:39Z",
+                    "last_observed": "2027-01-02T01:59:39Z",
+                    "data": {
+                        "org": "CTG Server Ltd.",
+                        "isp": "CTG Server Limited",
+                        "asn": "AS152194",
+                        "os": "Windows Server 2016 Datacenter 14393",
+                        "country_code": "HK",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "pqc",
+                            "self-signed"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 445,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 4321,
+                                "transport": "tcp",
+                                "product": "nginx",
+                                "tags": [
+                                    "pqc",
+                                    "self-signed"
+                                ],
+                                "http_title": "404 - Page Not Found",
+                                "jarm": "29d29d00000000000043d43d00043dc3b2afa8a5ec09b510a8559aff7899fb",
+                                "certificate_sha256": "1a2307752a7f6be9892c68b3e2ea920d8d4e0b470e9fe6b82aac580439d9a76c",
+                                "certificate_subject": "localhost",
+                                "certificate_organisation": "FiendC2",
+                                "certificate_issuer": "localhost"
+                            },
+                            {
+                                "port": 5985,
+                                "transport": "tcp",
+                                "product": "WinRM",
+                                "http_title": "Not Found"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-02T01:52:00Z",
+            "observations": [
+                {
+                    "key": "134.122.128.0/17",
+                    "first_observed": "2027-01-02T01:52:00Z",
+                    "last_observed": "2027-01-02T01:52:00Z",
+                    "data": {
+                        "cidr": "134.122.128.0/17",
+                        "sblid": "SBL657510",
+                        "rir": "apnic"
+                    }
+                }
+            ]
+        },
+        "threatfox": {
+            "last_checked": "2027-01-02T01:51:52Z",
+            "observations": [
+                {
+                    "key": "2138612",
+                    "first_observed": "2027-01-02T01:51:52Z",
+                    "last_observed": "2027-01-02T01:51:52Z",
+                    "flags": [
+                        "adaptixc2"
+                    ],
+                    "data": {
+                        "ioc": "134.122.196.179:8443",
+                        "port": 8443,
+                        "threat_type": "botnet_cc",
+                        "malware": "AdaptixC2",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2",
+                        "confidence_level": 50,
+                        "first_seen": "2027-01-01T23:25:15Z",
+                        "reference": null,
+                        "tags": [
+                            "152194",
+                            "AdaptixC2",
+                            "c2",
+                            "fofa"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-02T01:54:15Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-02T02:02:55Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T02:02:55Z",
+                    "last_observed": "2027-01-02T02:02:55Z",
+                    "data": {
+                        "as_owner": "CTG Server Limited",
+                        "asn": 152194,
+                        "network": "134.122.192.0/18",
+                        "country": "JP",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 5,
+                            "suspicious": 1,
+                            "undetected": 32,
+                            "harmless": 54,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Forcepoint ThreatSeeker",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "MalwareURL",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "crowdsourced_context": []
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,245 @@
+{
+    "schema_version": 2,
+    "ip": "89.31.126.179",
+    "first_seen": "2027-01-02T01:51:52Z",
+    "last_seen": "2027-01-02T01:51:52Z",
+    "flags": [
+        "sliver"
+    ],
+    "sources": {
+        "abuseipdb": {
+            "last_checked": "2027-01-02T01:54:55Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:54:55Z",
+                    "last_observed": "2027-01-02T01:54:55Z",
+                    "data": {
+                        "abuse_confidence_score": 0,
+                        "total_reports": 0,
+                        "distinct_reporters": 0,
+                        "last_reported_at": null,
+                        "max_age_in_days": 90,
+                        "is_whitelisted": false,
+                        "is_tor": false,
+                        "usage_type": "Data Center/Web Hosting/Transit",
+                        "isp": "Think Huge Ltd",
+                        "domain": "thinkhuge.net",
+                        "country_code": "JP",
+                        "hostnames": []
+                    }
+                }
+            ]
+        },
+        "internetdb": {
+            "last_checked": "2027-01-02T01:52:05Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:52:05Z",
+                    "last_observed": "2027-01-02T01:52:05Z",
+                    "data": {
+                        "ports": [
+                            8888
+                        ],
+                        "hostnames": [],
+                        "cpes": [],
+                        "tags": [],
+                        "vulns": []
+                    }
+                }
+            ]
+        },
+        "ipinfo": {
+            "last_checked": "2027-01-02T01:52:02Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:52:02Z",
+                    "last_observed": "2027-01-02T01:52:02Z",
+                    "data": {
+                        "asn": "AS212238",
+                        "as_name": "Datacamp Limited",
+                        "as_domain": "datacamp.co.uk",
+                        "country_code": "JP",
+                        "country": "Japan",
+                        "continent_code": "AS",
+                        "continent": "Asia"
+                    }
+                }
+            ]
+        },
+        "otx": {
+            "last_checked": "2027-01-02T01:56:13Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:56:13Z",
+                    "last_observed": "2027-01-02T01:56:13Z",
+                    "data": {
+                        "reputation": 0,
+                        "asn": "AS9009 m247 ltd",
+                        "country_code": "JP",
+                        "pulse_count": 0,
+                        "pulses": []
+                    }
+                }
+            ]
+        },
+        "shodan": {
+            "last_checked": "2027-01-02T01:59:31Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T01:59:31Z",
+                    "last_observed": "2027-01-02T01:59:31Z",
+                    "data": {
+                        "org": "Think Huge Ltd",
+                        "isp": "Datacamp Limited",
+                        "asn": "AS212238",
+                        "os": null,
+                        "country_code": "JP",
+                        "hostnames": [],
+                        "domains": [],
+                        "tags": [
+                            "c2",
+                            "pqc"
+                        ],
+                        "vulns": [],
+                        "services": [
+                            {
+                                "port": 8080,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 8443,
+                                "transport": "tcp",
+                                "tags": [
+                                    "pqc"
+                                ],
+                                "jarm": "3fd3fd00000000000043d43d00043d32c43d8acf7f98719049050401317871",
+                                "certificate_sha256": "e90253908fa2729ee0ad6239c5cae3639072f82f202da34babcf907ba16f6b8d",
+                                "certificate_subject": "localhost",
+                                "certificate_organisation": "leaf, corporation"
+                            },
+                            {
+                                "port": 8888,
+                                "transport": "tcp"
+                            },
+                            {
+                                "port": 31337,
+                                "transport": "tcp",
+                                "product": "Sliver C2",
+                                "tags": [
+                                    "c2",
+                                    "pqc"
+                                ],
+                                "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+                                "certificate_sha256": "91711bf30433d1244c940fb8ef0d8655858cd95c9dd9feffd92c4e59058b5388",
+                                "certificate_subject": "multiplayer",
+                                "certificate_issuer": "operators"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "spamhaus": {
+            "last_checked": "2027-01-02T01:52:00Z",
+            "observations": []
+        },
+        "threatfox": {
+            "last_checked": "2027-01-02T01:51:52Z",
+            "observations": [
+                {
+                    "key": "2138617",
+                    "first_observed": "2027-01-02T01:51:52Z",
+                    "last_observed": "2027-01-02T01:51:52Z",
+                    "flags": [
+                        "sliver"
+                    ],
+                    "data": {
+                        "ioc": "89.31.126.179:8443",
+                        "port": 8443,
+                        "threat_type": "botnet_cc",
+                        "malware": "Sliver",
+                        "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver",
+                        "confidence_level": 50,
+                        "first_seen": "2027-01-01T23:25:32Z",
+                        "reference": null,
+                        "tags": [
+                            "212238",
+                            "c2",
+                            "fofa",
+                            "sliver"
+                        ]
+                    }
+                }
+            ]
+        },
+        "urlhaus": {
+            "last_checked": "2027-01-02T01:54:07Z",
+            "observations": []
+        },
+        "virustotal": {
+            "last_checked": "2027-01-02T02:01:55Z",
+            "observations": [
+                {
+                    "first_observed": "2027-01-02T02:01:55Z",
+                    "last_observed": "2027-01-02T02:01:55Z",
+                    "data": {
+                        "as_owner": "Datacamp Limited",
+                        "asn": 212238,
+                        "network": "89.31.124.0/22",
+                        "country": "JP",
+                        "continent": "AS",
+                        "regional_internet_registry": "APNIC",
+                        "reputation": 0,
+                        "analysis_stats": {
+                            "malicious": 4,
+                            "suspicious": 1,
+                            "undetected": 36,
+                            "harmless": 51,
+                            "timeout": 0
+                        },
+                        "flagging_vendors": [
+                            {
+                                "vendor": "AlphaSOC",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "BitDefender",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "G-Data",
+                                "category": "malicious",
+                                "result": "malware"
+                            },
+                            {
+                                "vendor": "Hunt.io Intelligence",
+                                "category": "malicious",
+                                "result": "malicious"
+                            },
+                            {
+                                "vendor": "SOCRadar",
+                                "category": "suspicious",
+                                "result": "suspicious"
+                            }
+                        ],
+                        "total_votes": {
+                            "harmless": 0,
+                            "malicious": 0
+                        },
+                        "tags": [],
+                        "jarm": "40d40d40d00000000043d40d40d43d912e1a518b9913033864abee8f1d33f4",
+                        "crowdsourced_context": [
+                            {
+                                "source": "Hunt.io Intelligence",
+                                "title": "Malicious activity",
+                                "severity": "high"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
